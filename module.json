@@ -1,8 +1,8 @@
 {
   "id": "classes-extras-t20",
   "title": "Classes e Extras (T20)",
-  "description": "Classes, distinções, raças variantes, origens, poderes, armas, itens mágicos, magias e conteúdo extra das Dragão Brasil (#211 a #233) e Revista Tormenta20 para o Tormenta20, com Active Effects automatizados. Classes: Sentinela, Comandante (DB #222), Cruzado, Capanga (DB #223), Miragem (DB #211/#231) e Místico (DB #233). Distinções: Campeão das Guildas, Centurião, Explorador Destemido (DB #215), Andarilho do Ocaso (DB #232), Gêmeo do Trovão, Retalhador Panzajiri, Senhor das Chamas (DB #233) e Cavaleiro Cerúleo (RT20 #6). Inclui 7 Raças Variantes (DB #224/#231), 38 Poderes de Combate (DB #227), Licantropia Artoniana (DB #232), 20 Divinas Organizações (DB #228), Arsenal da Alvorada (DB #221), As 10 Lâminas de Sir Duncan (DB #222), Bússola da Sina (DB #217), Origens de Halak-Tûr e Canção da Pedra (DB #231), condições automáticas + 28 condições extras e melhorias/encantos/maldições.",
-  "version": "0.15.0",
+  "description": "Classes, distinções, raças variantes, origens, poderes, armas, itens mágicos, magias e conteúdo extra exclusivo das Dragão Brasil (#211 a #233) para o Tormenta20, com Active Effects automatizados. Classes: Sentinela, Comandante (DB #222), Cruzado, Capanga (DB #223), Miragem (DB #211/#231) e Místico (DB #233). Distinções: Campeão das Guildas, Centurião, Explorador Destemido (DB #215), Andarilho do Ocaso (DB #232), Gêmeo do Trovão, Retalhador Panzajiri e Senhor das Chamas (DB #233). Inclui 8 Raças Variantes (DB #224/#231/#233), 38 Poderes de Combate (DB #227), Licantropia Artoniana (DB #232), 20 Divinas Organizações (DB #228), Arsenal da Alvorada (DB #221), As 10 Lâminas de Sir Duncan (DB #222), Bússola da Sina (DB #217), Origens de Halak-Tûr e Canção da Pedra (DB #231), condições automáticas + 28 condições extras e melhorias/encantos/maldições.",
+  "version": "0.15.1",
   "authors": [
     {
       "name": "ASCUNCAO"

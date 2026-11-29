@@ -172,3 +172,6 @@ Adaptação completa de todo o conteúdo jogável inédito das Dragão Brasil re
   - **3 Origens Regionais de Halak-Tûr** (DB #231, p. 17): *Criança do Crepúsculo*, *Nascido nas Estepes* e *Nômade Ferani*.
   - **Poderes Concedidos & Destino**: *Canção da Pedra* (DB #231), *Percepção de Masmorra*, *Certificado de Conclusão* e *Previdência da Vigília* (DB #228).
   - **3 Parceiros Especiais** (DB #228): *Allihennali*, *Guaxininjas* e *Reabilitador*.
+
+## v0.15.1: Separação de Conteúdo de Campanhas / Jornadas Heroicas
+- Todo o conteúdo proveniente da **Revista Tormenta20 #06 (*Duelo de Dragões*)** — a distinção *Cavaleiro Cerúleo*, a raça *Naidora* e os itens *Espada Enigma* e *Cetro do Poder Usurpado* — foi movido exclusivamente para o módulo **`duelo-de-dragoes-t20` (v1.2.0+)** com todas as automações e ícones preservados, eliminando qualquer duplicação quando ambos os módulos estão ativos no mesmo mundo.
