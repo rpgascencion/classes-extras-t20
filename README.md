@@ -152,5 +152,23 @@ Conferi os textos da wiki (encantos de armas, armaduras e escudos, esotéricos, 
   - **Espada Enigma** (arma exótica híbrida de uma mão, T$ 750, 1d6 corte, 19/x2, p. 23): propriedades ágil/alongada/híbrida/desbalanceada + efeitos para **Forma Escudo** (+1 Defesa), **Forma Lua** (arremesso/Pontaria alcance curto) e **Forma Pilar** (adaptável 1d8 perfuração).
   - **Cetro do Poder Usurpado** (acessório menor, T$ 9.000, p. 24): rolagem de **Raio Arcano** embutida (`max(1, @circulo)d8` essência, Ref CD Car/atributo-chave) + efeitos selecionáveis para quem já possui *Raio Arcano* (+1 passo), *Kallyanach* (+1 passo), *Feiticeiro Dracônico* (+2 CD) e *Devoto de Kallyadranoch* (*Raio Elemental* ácido/eletricidade/fogo/frio ou –1 PM).
 
-
-
+## v0.15.0: Pacotão Dragão Brasil (#215 a #232)
+Adaptação completa de todo o conteúdo jogável inédito das Dragão Brasil recentes que ainda não existia em módulos do Foundry VTT:
+- **Revisão da Classe Miragem (DB #231, p. 13–14)** em `packs/classes-v2`: custos e textos atualizados pela revisão oficial (*Dança da Areia* 1 PM com armas, *Cortina de Poeira* +3 PM camuflagem leve, *Mestre do Deserto* 2 PM RD 20 / 2 PM ataque extra).
+- **+4 Novas Distinções completas** em `packs/distincoes` (total **8 Distinções**, com `rolltags` e Active Effects):
+  - **Campeão das Guildas** (DB #215, p. 77–81 — *Insígnia das Guildas*, *Dádiva das Guildas* com todas as 8 guildas de Doherimm, *Mestre das Artes*, *Grão-Mestre por Aclamação*).
+  - **Centurião** (DB #215, p. 82–84 — *Escudo em Formação*, *Comandos Tapistanos*, *É Proibido Morrer*, *Falange Intrespassável*, *Liderar pelo Exemplo*, *Formação Inquebrável*).
+  - **Explorador Destemido** (DB #215, p. 85–88 — *Sobrevivência Garantida*, *À Prova de Tudo*, *Sai da Frente!*, *Amigo de Todos*, *Sempre Atento*, *Queixo de Pedra*).
+  - **Andarilho do Ocaso** (DB #232, p. 32–33 — *Transformação Indolor*, *Licantropo Verdadeiro*, *Caçador Noturno*, *Noite Imortal*, *Presas de Sombras*, *Sentidos do Predador*).
+- **Expansão de `packs/itens` (`Classes Extras – Itens, Raças e Magias`):**
+  - **Arsenal da Alvorada** (DB #221, p. 53): *Corrente Zarihr*, *Lâmina de Hallias* e *Revérbero Carmesim*.
+  - **As 10 Lâminas de Sir Duncan** (DB #222, p. 78–85): *Gládio da Alvorada*, *Lâmina dos Ossos*, *Rapieira do Destino*, *Delírio Escarlate*, *Perdição das Brumas*, *Língua do Trovão*, *Vingança Rubra*, *Alfange dos Milagres*, *Equilíbrio* e *Brilhante Feérica*.
+  - **Bússola da Sina** (DB #217, p. 81) + **13 Itens, Armas, Esotéricos e Alquímicos das Divinas Organizações** (DB #228: *Arco dos Arautos*, *Arma Silente*, *Chave Mestra*, *Bilhete de Valluk Delsori*, *Máscara do Sol Dourado*, *Pingente Rubro*, *Alma de Dragão*, *Âncora Naufragista*, *Cítola da Paz*, *Rosário da Vida*, *Bússola das Lágrimas*, *Corso Sombrio* e *Bomba de Tinta*).
+  - **Nova Magia Universal 2**: *Memorizar Conhecimento* (DB #228, p. 24).
+  - **7 Raças Variantes completas (`type: "race"` com `grants` automáticos + 21 habilidades raciais)** (DB #224 e DB #231): *Anão da Superfície*, *Elfo-do-Gelo Ω*, *Elfo-Sombrio Ω*, *Feérico* (com todas as 9 *Bênçãos das Fadas*), *Medusa Dracônica*, *Teju Ω* e *Sahiri*.
+- **Novo 5º Compêndio `packs/poderes` (`Classes Extras – Poderes e Origens (DB)`):**
+  - **38 Poderes Gerais de Combate** (*Poderes e Combos* — DB #227, p. 57–63), com Active Effects e rolagens prontas.
+  - **Licantropia Artoniana** (DB #232, p. 13–17): *Controlar Licantropia* (efeitos toggle de Forma Híbrida e Forma de Fera para Lobo, Onça, Rato, Selako e Texugo), *Maldição da Licantropia*, *Mordida de Licantropo* e *Garras de Licantropo*.
+  - **3 Origens Regionais de Halak-Tûr** (DB #231, p. 17): *Criança do Crepúsculo*, *Nascido nas Estepes* e *Nômade Ferani*.
+  - **Poderes Concedidos & Destino**: *Canção da Pedra* (DB #231), *Percepção de Masmorra*, *Certificado de Conclusão* e *Previdência da Vigília* (DB #228).
+  - **3 Parceiros Especiais** (DB #228): *Allihennali*, *Guaxininjas* e *Reabilitador*.

@@ -4131,7 +4131,7 @@
      "value": "<p>Miragens são combatentes praticantes da Dança da Areia, um estilo de luta criado pelos ferani, o povo réptil do Planalto de Sukala. Baseada em velocidade, furtividade e mobilidade, a Dança da Areia combina movimentos acrobáticos e técnicas de guerrilha em uma forma de combate única. Seus praticantes mesclam agilidade e magia para executar feitos marciais impressionantes que confundem, desorientam e surpreendem seus oponentes.</p><p><em>Classe variante do caçador: as habilidades aqui substituem as da classe básica, usa a mesma lista de poderes de classe e vale para pré-requisitos do caçador. Não é possível fazer multiclasse entre caçador e miragem.</em></p><h3>Características de Classe</h3><p><strong>Pontos de Vida.</strong> Como o caçador básico: 16 pontos de vida + Constituição e 4 PV + Constituição por nível.</p><p><strong>Pontos de Mana.</strong> 3 PM por nível.</p><p><strong>Perícias.</strong> Luta (For) ou Pontaria (Des), Sobrevivência (Des), mais 4 a sua escolha entre Acrobacia (Des), Atletismo (For), Fortitude (Con), Furtividade (Des), Guerra (Int), Iniciativa (Des), Intimidação (Car), Luta (For), Ofício (Int), Percepção (Sab), Pontaria (Des) e Reflexos (Des).</p><p><strong>Proficiências.</strong> Como o caçador básico.</p><h3>Tabela 1-1: O Miragem</h3><table><thead><tr><th>Nível</th><th>Habilidades de Classe</th></tr></thead><tbody><tr><td>1º</td><td>Dança da areia +1d4, rastreador</td></tr><tr><td>2º</td><td>Poder de caçador</td></tr><tr><td>3º</td><td>Explorador, poder de caçador</td></tr><tr><td>4º</td><td>Poder de caçador</td></tr><tr><td>5º</td><td>Caminho do explorador, dança da areia +1d6, poder de caçador</td></tr><tr><td>6º</td><td>Poder de caçador</td></tr><tr><td>7º</td><td>Cortina de poeira, poder de caçador</td></tr><tr><td>8º</td><td>Poder de caçador</td></tr><tr><td>9º</td><td>Dança da areia +1d8, passo do deserto, poder de caçador</td></tr><tr><td>10º</td><td>Poder de caçador</td></tr><tr><td>11º</td><td>Poder de caçador</td></tr><tr><td>12º</td><td>Poder de caçador</td></tr><tr><td>13º</td><td>Dança da areia +1d10, poder de caçador</td></tr><tr><td>14º</td><td>Poder de caçador</td></tr><tr><td>15º</td><td>Poder de caçador</td></tr><tr><td>16º</td><td>Poder de caçador</td></tr><tr><td>17º</td><td>Dança da areia +1d12, poder de caçador</td></tr><tr><td>18º</td><td>Poder de caçador</td></tr><tr><td>19º</td><td>Poder de caçador</td></tr><tr><td>20º</td><td>Mestre do deserto, poder de caçador</td></tr></tbody></table><hr><p><em>Automação (módulo): PV e PM por nível, perícias da classe e os poderes de classe (arraste os poderes da pasta Miragem › Habilidades de Classe do mesmo compêndio; Rastreador, Explorador e Caminho do Explorador são os do caçador básico). Os novos poderes de caçador estão na pasta Novos Poderes de Caçador.</em></p>",
      "unidentified": ""
     },
-    "source": "Dragão Brasil #211, p. 49-51",
+    "source": "Dragão Brasil #211, p. 49-51 / #231, p. 13-14",
     "niveis": 1,
     "pvPorNivel": 4,
     "pmPorNivel": 3,
@@ -4237,14 +4237,14 @@
    },
    "system": {
     "description": {
-     "value": "<p>Você pode gastar 2 PM para iniciar uma dança da areia. Enquanto executa essa dança, você recebe um bônus de +1d4 em suas rolagens de dano contra alvos em alcance curto. A cada quatro níveis, você pode gastar +1 PM para aumentar o dado de bônus de dano em um passo (de 1d4 para 1d6, por exemplo). A dança termina ao final da cena ou se você passar uma rodada sem percorrer pelo menos 6m sem passar pelo mesmo espaço duas vezes. Esta habilidade exige liberdade de movimentos; você não pode usá-la se estiver de armadura pesada ou na condição imóvel.</p><hr><p><em>Automação (módulo): ao usar, soma o dado de dano da dança (1d4 no 1º nível, 1d6 no 5º, 1d8 no 9º, 1d10 no 13º e 1d12 no 17º, já sem o PM extra de aumento do dado) em todas as suas rolagens de dano durante a cena. O limite de alcance curto, a exigência de se mover 6m por rodada e a restrição de armadura pesada são por sua conta. O custo de 2 PM é descontado ao usar.</em></p>",
+     "value": "<p>Você pode gastar <strong>1 PM</strong> para iniciar uma dança da areia. Enquanto executa essa dança, você recebe um bônus de <strong>+1d4</strong> em suas rolagens de dano <strong>com armas</strong> contra alvos em alcance curto. A cada quatro níveis, você pode gastar +1 PM para aumentar o dado de bônus de dano em um passo (1d6 no 5º, 1d8 no 9º, 1d10 no 13º, 1d12 no 17º). A dança termina ao final da cena ou se você passar uma rodada sem percorrer pelo menos 6m sem passar pelo mesmo espaço duas vezes. Esta habilidade exige liberdade de movimentos; você não pode usá-la se estiver de armadura pesada ou na condição imóvel.</p><hr><p><em>Atualizado pela revisão da DB #231 (p. 13): custo base reduzido de 2 PM para 1 PM.</em></p>",
      "chat": "",
      "unidentified": ""
     },
-    "source": "Dragão Brasil #211, p. 49-51",
+    "source": "Dragão Brasil #211, p. 49-51 / #231, p. 13-14",
     "ativacao": {
      "execucao": "action",
-     "custo": 2,
+     "custo": 1,
      "qtd": "",
      "condicao": "",
      "special": ""
@@ -4325,7 +4325,7 @@
      "chat": "",
      "unidentified": ""
     },
-    "source": "Dragão Brasil #211, p. 49-51",
+    "source": "Dragão Brasil #211, p. 49-51 / #231, p. 13-14",
     "ativacao": {
      "execucao": "passive",
      "custo": 0,
@@ -4409,7 +4409,7 @@
      "chat": "",
      "unidentified": ""
     },
-    "source": "Dragão Brasil #211, p. 49-51",
+    "source": "Dragão Brasil #211, p. 49-51 / #231, p. 13-14",
     "ativacao": {
      "execucao": "passive",
      "custo": 0,
@@ -4493,7 +4493,7 @@
      "chat": "",
      "unidentified": ""
     },
-    "source": "Dragão Brasil #211, p. 49-51",
+    "source": "Dragão Brasil #211, p. 49-51 / #231, p. 13-14",
     "ativacao": {
      "execucao": "passive",
      "custo": 0,
@@ -4573,14 +4573,14 @@
    },
    "system": {
     "description": {
-     "value": "<p>No 7º nível, você usa sua velocidade para criar uma nuvem de terra ou outros detritos para obscurecer a visão de seus inimigos. Quando usa Dança da Areia, você pode gastar +2 PM para receber camuflagem enquanto sua dança estiver ativa.</p><hr><p><em>Automação (módulo): não automático: a camuflagem é uma condição que você aplica na ficha enquanto a dança durar. O texto da revista diz “+2 PE”; tratado aqui como PM.</em></p>",
+     "value": "<p>No 7º nível, você usa sua velocidade para criar uma nuvem de terra ou outros detritos para obscurecer a visão de seus inimigos. Quando usa <em>Dança da Areia</em>, você pode gastar <strong>+3 PM</strong> para receber <strong>camuflagem leve</strong> enquanto sua dança estiver ativa.</p><hr><p><em>Atualizado pela revisão da DB #231 (p. 14).</em></p>",
      "chat": "",
      "unidentified": ""
     },
-    "source": "Dragão Brasil #211, p. 49-51",
+    "source": "Dragão Brasil #211, p. 49-51 / #231, p. 13-14",
     "ativacao": {
      "execucao": "free",
-     "custo": 2,
+     "custo": 3,
      "qtd": "",
      "condicao": "Ao usar Dança da Areia",
      "special": ""
@@ -4661,7 +4661,7 @@
      "chat": "",
      "unidentified": ""
     },
-    "source": "Dragão Brasil #211, p. 49-51",
+    "source": "Dragão Brasil #211, p. 49-51 / #231, p. 13-14",
     "ativacao": {
      "execucao": "free",
      "custo": 3,
@@ -4801,14 +4801,14 @@
    },
    "system": {
     "description": {
-     "value": "<p>No 20º nível, enquanto estiver usando Dança da Areia, quando sofre dano você pode gastar 1 PM para receber RD 20 contra esse dano. Além disso, quando usa a ação agredir durante uma Dança da Areia, você pode gastar 1 PM para fazer um ataque adicional.</p><hr><p><em>Automação (módulo): ao usar, aplica RD 20 até o fim da cena (desligue o efeito depois de absorver o dano). O ataque adicional é feito na ficha.</em></p>",
+     "value": "<p>No 20º nível, enquanto estiver usando <em>Dança da Areia</em>, quando sofre dano você pode gastar <strong>2 PM</strong> para receber <strong>RD 20</strong> contra esse dano. Além disso, quando usa a ação agredir durante a <em>Dança da Areia</em>, você pode gastar <strong>2 PM</strong> para fazer um ataque adicional.</p><hr><p><em>Atualizado pela revisão da DB #231 (p. 14). Ao usar, aplica RD 20 até o fim da cena (desligue após absorver o dano).</em></p>",
      "chat": "",
      "unidentified": ""
     },
-    "source": "Dragão Brasil #211, p. 49-51",
+    "source": "Dragão Brasil #211, p. 49-51 / #231, p. 13-14",
     "ativacao": {
      "execucao": "reaction",
-     "custo": 1,
+     "custo": 2,
      "qtd": "",
      "condicao": "Ao sofrer dano durante uma Dança da Areia",
      "special": ""
@@ -4884,7 +4884,7 @@
      "chat": "",
      "unidentified": ""
     },
-    "source": "Dragão Brasil #211, p. 49-51",
+    "source": "Dragão Brasil #211, p. 49-51 / #231, p. 13-14",
     "ativacao": {
      "execucao": "passive",
      "custo": 0,
@@ -4963,7 +4963,7 @@
      "chat": "",
      "unidentified": ""
     },
-    "source": "Dragão Brasil #211, p. 49-51",
+    "source": "Dragão Brasil #211, p. 49-51 / #231, p. 13-14",
     "ativacao": {
      "execucao": "passive",
      "custo": 0,
@@ -5042,7 +5042,7 @@
      "chat": "",
      "unidentified": ""
     },
-    "source": "Dragão Brasil #211, p. 49-51",
+    "source": "Dragão Brasil #211, p. 49-51 / #231, p. 13-14",
     "ativacao": {
      "execucao": "passive",
      "custo": 0,
@@ -5121,7 +5121,7 @@
      "chat": "",
      "unidentified": ""
     },
-    "source": "Dragão Brasil #211, p. 49-51",
+    "source": "Dragão Brasil #211, p. 49-51 / #231, p. 13-14",
     "ativacao": {
      "execucao": "free",
      "custo": 2,
@@ -5200,7 +5200,7 @@
      "chat": "",
      "unidentified": ""
     },
-    "source": "Dragão Brasil #211, p. 49-51",
+    "source": "Dragão Brasil #211, p. 49-51 / #231, p. 13-14",
     "ativacao": {
      "execucao": "passive",
      "custo": 0,
@@ -5279,7 +5279,7 @@
      "chat": "",
      "unidentified": ""
     },
-    "source": "Dragão Brasil #211, p. 49-51",
+    "source": "Dragão Brasil #211, p. 49-51 / #231, p. 13-14",
     "ativacao": {
      "execucao": "passive",
      "custo": 0,
