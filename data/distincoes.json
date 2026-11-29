@@ -87,6 +87,110 @@
     "exportSource": null,
     "compendiumSource": null
    }
+  },
+  {
+   "_id": "gVzs7jrpTDjAr3lV",
+   "name": "Campeão das Guildas",
+   "type": "Item",
+   "folder": null,
+   "sorting": "a",
+   "sort": 500,
+   "color": null,
+   "flags": {
+    "classes-extras-t20": {
+     "v015-db": true
+    }
+   },
+   "description": "",
+   "_stats": {
+    "systemId": "tormenta20",
+    "systemVersion": "1.5.025",
+    "coreVersion": "13.344",
+    "createdTime": 1795920000000,
+    "modifiedTime": 1795920000000,
+    "lastModifiedBy": "t20builder000000",
+    "duplicateSource": null,
+    "exportSource": null,
+    "compendiumSource": null
+   }
+  },
+  {
+   "_id": "643r15PuZN1fc0Am",
+   "name": "Centurião",
+   "type": "Item",
+   "folder": null,
+   "sorting": "a",
+   "sort": 600,
+   "color": null,
+   "flags": {
+    "classes-extras-t20": {
+     "v015-db": true
+    }
+   },
+   "description": "",
+   "_stats": {
+    "systemId": "tormenta20",
+    "systemVersion": "1.5.025",
+    "coreVersion": "13.344",
+    "createdTime": 1795920000000,
+    "modifiedTime": 1795920000000,
+    "lastModifiedBy": "t20builder000000",
+    "duplicateSource": null,
+    "exportSource": null,
+    "compendiumSource": null
+   }
+  },
+  {
+   "_id": "KaRkxljtv98DEZJI",
+   "name": "Explorador Destemido",
+   "type": "Item",
+   "folder": null,
+   "sorting": "a",
+   "sort": 700,
+   "color": null,
+   "flags": {
+    "classes-extras-t20": {
+     "v015-db": true
+    }
+   },
+   "description": "",
+   "_stats": {
+    "systemId": "tormenta20",
+    "systemVersion": "1.5.025",
+    "coreVersion": "13.344",
+    "createdTime": 1795920000000,
+    "modifiedTime": 1795920000000,
+    "lastModifiedBy": "t20builder000000",
+    "duplicateSource": null,
+    "exportSource": null,
+    "compendiumSource": null
+   }
+  },
+  {
+   "_id": "LC21sbTs2Zpgo15T",
+   "name": "Andarilho do Ocaso",
+   "type": "Item",
+   "folder": null,
+   "sorting": "a",
+   "sort": 800,
+   "color": null,
+   "flags": {
+    "classes-extras-t20": {
+     "v015-db": true
+    }
+   },
+   "description": "",
+   "_stats": {
+    "systemId": "tormenta20",
+    "systemVersion": "1.5.025",
+    "coreVersion": "13.344",
+    "createdTime": 1795920000000,
+    "modifiedTime": 1795920000000,
+    "lastModifiedBy": "t20builder000000",
+    "duplicateSource": null,
+    "exportSource": null,
+    "compendiumSource": null
+   }
   }
  ],
  "items": [
@@ -5386,6 +5490,3052 @@
     "coreVersion": "13.344",
     "createdTime": 1795740000000,
     "modifiedTime": 1795740000000,
+    "lastModifiedBy": "t20builder000000",
+    "duplicateSource": null,
+    "exportSource": null,
+    "compendiumSource": null
+   }
+  },
+  {
+   "_id": "4xhPqr3Scdlt70Hc",
+   "name": "Insígnia das Guildas (Marca)",
+   "type": "poder",
+   "img": "modules/classes-extras-t20/icons/campeao-das-guildas.webp",
+   "effects": [
+    {
+     "_id": "C2gnwmLiL2a7wH9V",
+     "name": "Insígnia das Guildas (+2 Dip/Intu/Inti vs anões e guildas)",
+     "img": "modules/classes-extras-t20/icons/campeao-das-guildas.webp",
+     "type": "base",
+     "system": {},
+     "origin": "Compendium.classes-extras-t20.distincoes.Item.4xhPqr3Scdlt70Hc",
+     "tint": "#ffffff",
+     "flags": {
+      "tormenta20": {
+       "onuse": true,
+       "durationScene": false,
+       "self": false,
+       "attack": false,
+       "skill": true,
+       "ability": false,
+       "power": false,
+       "equipment": false,
+       "spell": false,
+       "consumable": false,
+       "items": "Diplomacia,Intuição,Intimidação",
+       "aumenta": false,
+       "custo": ""
+      }
+     },
+     "duration": {
+      "startTime": null,
+      "combat": null,
+      "seconds": null,
+      "rounds": null,
+      "turns": null,
+      "startRound": null,
+      "startTurn": null
+     },
+     "disabled": true,
+     "changes": [
+      {
+       "key": "roll",
+       "mode": 2,
+       "value": "2",
+       "priority": null
+      }
+     ],
+     "description": "",
+     "transfer": true,
+     "statuses": [],
+     "sort": 0,
+     "_stats": {
+      "coreVersion": "13.344",
+      "systemId": null,
+      "systemVersion": null,
+      "createdTime": null,
+      "modifiedTime": null,
+      "lastModifiedBy": null,
+      "compendiumSource": null,
+      "duplicateSource": null,
+      "exportSource": null
+     }
+    }
+   ],
+   "folder": "gVzs7jrpTDjAr3lV",
+   "sort": 100,
+   "flags": {
+    "classes-extras-t20": {
+     "v015-db": true
+    }
+   },
+   "ownership": {
+    "default": 0
+   },
+   "system": {
+    "description": {
+     "value": "<p><strong>Admissão:</strong> Ser membro oficial e respeitado de uma das guildas de Doherimm, realizar um feito verdadeiramente marcante no seu ofício sem violar a tradição anã e repetir todo o processo em uma <em>segunda guilda</em> diferente.</p><p><strong>Marca da Distinção — Insígnia das Guildas:</strong> Você recebe um conjunto de insígnias das guildas de Doherimm (vestuário que não ocupa espaço nem conta no limite de itens vestidos). Enquanto usa as insígnias, recebe <strong>+2 em Diplomacia, Intuição e Intimidação</strong> contra anões e membros de guildas de outras raças (substituição: 1 dia e T$ 100).</p>",
+     "unidentified": ""
+    },
+    "source": "Dragão Brasil #215, p. 77-81",
+    "ativacao": {
+     "execucao": "passive",
+     "custo": 0,
+     "qtd": "",
+     "condicao": "",
+     "special": ""
+    },
+    "duracao": {
+     "value": 0,
+     "units": "",
+     "special": ""
+    },
+    "target": {
+     "value": null,
+     "width": null,
+     "units": "",
+     "type": ""
+    },
+    "range": {
+     "value": null,
+     "units": ""
+    },
+    "consume": {
+     "type": "",
+     "target": "",
+     "amount": null,
+     "mpMultiplier": false
+    },
+    "efeito": "",
+    "alcance": "none",
+    "alvo": "",
+    "area": "",
+    "resistencia": {
+     "pericia": "",
+     "atributo": "",
+     "bonus": 0,
+     "txt": ""
+    },
+    "rolls": [],
+    "tipo": "distincao",
+    "subtipo": "Campeão das Guildas",
+    "chatFlavor": "",
+    "origin": "",
+    "tags": [
+     "Campeão das Guildas",
+     "Marca da Distinção"
+    ],
+    "rolltags": [],
+    "automationtags": [],
+    "chatGif": ""
+   },
+   "_stats": {
+    "systemId": "tormenta20",
+    "systemVersion": "1.5.025",
+    "coreVersion": "13.344",
+    "createdTime": 1795920000000,
+    "modifiedTime": 1795920000000,
+    "lastModifiedBy": "t20builder000000",
+    "duplicateSource": null,
+    "exportSource": null,
+    "compendiumSource": null
+   }
+  },
+  {
+   "_id": "jtWJVxXwjz4BDyWq",
+   "name": "Dádiva das Guildas",
+   "type": "poder",
+   "img": "modules/classes-extras-t20/icons/campeao-das-guildas.webp",
+   "effects": [
+    {
+     "_id": "fzRKfchtyo7ZYgbV",
+     "name": "Guilda dos Guerreiros (RD com armadura pesada: 2 + floor/2)",
+     "img": "modules/classes-extras-t20/icons/campeao-das-guildas.webp",
+     "type": "base",
+     "system": {},
+     "origin": "Compendium.classes-extras-t20.distincoes.Item.jtWJVxXwjz4BDyWq",
+     "tint": "#ffffff",
+     "flags": {
+      "tormenta20": {
+       "onuse": false,
+       "durationScene": false,
+       "self": false,
+       "attack": false,
+       "skill": false,
+       "ability": false,
+       "power": false,
+       "equipment": false,
+       "spell": false,
+       "consumable": false,
+       "items": "",
+       "aumenta": false,
+       "custo": ""
+      }
+     },
+     "duration": {
+      "startTime": null,
+      "combat": null,
+      "seconds": null,
+      "rounds": null,
+      "turns": null,
+      "startRound": null,
+      "startTurn": null
+     },
+     "disabled": true,
+     "changes": [
+      {
+       "key": "system.tracos.resistencias.dano.value",
+       "mode": 2,
+       "value": "2 + 1 * floor(@CampeaoDasGuildas / 2)",
+       "priority": null
+      }
+     ],
+     "description": "",
+     "transfer": true,
+     "statuses": [],
+     "sort": 0,
+     "_stats": {
+      "coreVersion": "13.344",
+      "systemId": null,
+      "systemVersion": null,
+      "createdTime": null,
+      "modifiedTime": null,
+      "lastModifiedBy": null,
+      "compendiumSource": null,
+      "duplicateSource": null,
+      "exportSource": null
+     }
+    },
+    {
+     "_id": "LYG4G3Rb2HmKWnES",
+     "name": "Guilda dos Mineradores (+2 perícias no subterrâneo)",
+     "img": "modules/classes-extras-t20/icons/campeao-das-guildas.webp",
+     "type": "base",
+     "system": {},
+     "origin": "Compendium.classes-extras-t20.distincoes.Item.jtWJVxXwjz4BDyWq",
+     "tint": "#ffffff",
+     "flags": {
+      "tormenta20": {
+       "onuse": true,
+       "durationScene": false,
+       "self": false,
+       "attack": false,
+       "skill": true,
+       "ability": false,
+       "power": false,
+       "equipment": false,
+       "spell": false,
+       "consumable": false,
+       "items": "",
+       "aumenta": false,
+       "custo": ""
+      }
+     },
+     "duration": {
+      "startTime": null,
+      "combat": null,
+      "seconds": null,
+      "rounds": null,
+      "turns": null,
+      "startRound": null,
+      "startTurn": null
+     },
+     "disabled": true,
+     "changes": [
+      {
+       "key": "roll",
+       "mode": 2,
+       "value": "2",
+       "priority": null
+      }
+     ],
+     "description": "",
+     "transfer": true,
+     "statuses": [],
+     "sort": 10,
+     "_stats": {
+      "coreVersion": "13.344",
+      "systemId": null,
+      "systemVersion": null,
+      "createdTime": null,
+      "modifiedTime": null,
+      "lastModifiedBy": null,
+      "compendiumSource": null,
+      "duplicateSource": null,
+      "exportSource": null
+     }
+    },
+    {
+     "_id": "4cAfcigsqq2MR1A6",
+     "name": "Guilda dos Nobres (aliados +2 próximo teste — 1 PM)",
+     "img": "modules/classes-extras-t20/icons/campeao-das-guildas.webp",
+     "type": "base",
+     "system": {},
+     "origin": "Compendium.classes-extras-t20.distincoes.Item.jtWJVxXwjz4BDyWq",
+     "tint": "#ffffff",
+     "flags": {
+      "tormenta20": {
+       "onuse": true,
+       "durationScene": false,
+       "self": false,
+       "attack": false,
+       "skill": true,
+       "ability": false,
+       "power": false,
+       "equipment": false,
+       "spell": false,
+       "consumable": false,
+       "items": "",
+       "aumenta": false,
+       "custo": "1"
+      }
+     },
+     "duration": {
+      "startTime": null,
+      "combat": null,
+      "seconds": null,
+      "rounds": null,
+      "turns": null,
+      "startRound": null,
+      "startTurn": null
+     },
+     "disabled": true,
+     "changes": [
+      {
+       "key": "roll",
+       "mode": 2,
+       "value": "2",
+       "priority": null
+      }
+     ],
+     "description": "",
+     "transfer": true,
+     "statuses": [],
+     "sort": 20,
+     "_stats": {
+      "coreVersion": "13.344",
+      "systemId": null,
+      "systemVersion": null,
+      "createdTime": null,
+      "modifiedTime": null,
+      "lastModifiedBy": null,
+      "compendiumSource": null,
+      "duplicateSource": null,
+      "exportSource": null
+     }
+    }
+   ],
+   "folder": "gVzs7jrpTDjAr3lV",
+   "sort": 200,
+   "flags": {
+    "classes-extras-t20": {
+     "v015-db": true
+    }
+   },
+   "ownership": {
+    "default": 0
+   },
+   "system": {
+    "description": {
+     "value": "<p>Escolha <strong>duas guildas</strong> às quais você pertence (pode escolher este poder até <strong>4 vezes</strong> para receber dádivas de outras guildas, atendendo aos pré-requisitos de perícia):</p><ul><li><strong>Armeiros</strong> (Ofício armeiro): fabrica armas, armaduras e escudos superiores com +1 melhoria (máx. 4). <em>Avançado:</em> fabrica com 2 melhorias, 1 não conta no limite.</li><li><strong>Cervejeiros</strong> (Ofício cozinheiro): usa Ofício (cozinheiro) para preparar poções de 1º círculo em forma de bebidas (ação padrão para beber; +5 CD se bebida especial). <em>Avançado:</em> até 2º círculo.</li><li><strong>Construtores</strong> (Ofício engenheiro): usa Ofício (engenheiro) para analisar terreno (Guerra) em construções. <em>Avançado:</em> usa no lugar de Investigação/Ladinagem para armadilhas.</li><li><strong>Guerreiros</strong> (Luta ou Guerra): vestindo armadura pesada recebe <strong>RD 2</strong> (+1 a cada 2 poderes de Campeão das Guildas). <em>Avançado:</em> 2 PM concede sua RD a aliados adjacentes na cena.</li><li><strong>Mineradores</strong> (Ofício minerador): deslocamento de escavação igual à metade do básico e <strong>+2 em perícias no subterrâneo</strong> (exceto Luta/Pontaria). <em>Avançado:</em> 1/dia 2 PM encontra riqueza menor no sustento.</li><li><strong>Nobres</strong> (Nobreza): padrão + 1 PM, teste de Nobreza (CD 20) concede a aliados em alcance curto <strong>+2 no próximo teste</strong> (+1 a cada 10 acima da CD; <em>Avançado:</em> a cada 5).</li><li><strong>Pensadores</strong> (Atuação, Conhecimento ou Religião): 1/cena, 2 PM ao falhar em perícia (exceto resistências/Luta/Pontaria) substitui por outra perícia treinada. <em>Avançado:</em> inclui resistências, Luta e Pontaria.</li><li><strong>Provedores</strong> (outro Ofício): sustento rende TO 1 (+TO 1 por ponto acima da CD). <em>Avançado:</em> TO 5 (+TO 5 por ponto).</li></ul><p><em>Ligue abaixo apenas os efeitos das guildas escolhidas.</em></p>",
+     "unidentified": ""
+    },
+    "source": "Dragão Brasil #215, p. 77-81",
+    "ativacao": {
+     "execucao": "passive",
+     "custo": 0,
+     "qtd": "",
+     "condicao": "",
+     "special": ""
+    },
+    "duracao": {
+     "value": 0,
+     "units": "",
+     "special": ""
+    },
+    "target": {
+     "value": null,
+     "width": null,
+     "units": "",
+     "type": ""
+    },
+    "range": {
+     "value": null,
+     "units": ""
+    },
+    "consume": {
+     "type": "",
+     "target": "",
+     "amount": null,
+     "mpMultiplier": false
+    },
+    "efeito": "",
+    "alcance": "none",
+    "alvo": "",
+    "area": "",
+    "resistencia": {
+     "pericia": "",
+     "atributo": "",
+     "bonus": 0,
+     "txt": ""
+    },
+    "rolls": [],
+    "tipo": "distincao",
+    "subtipo": "Campeão das Guildas",
+    "chatFlavor": "",
+    "origin": "",
+    "tags": [
+     "Campeão das Guildas"
+    ],
+    "rolltags": [
+     "CampeaoDasGuildas"
+    ],
+    "automationtags": [],
+    "chatGif": ""
+   },
+   "_stats": {
+    "systemId": "tormenta20",
+    "systemVersion": "1.5.025",
+    "coreVersion": "13.344",
+    "createdTime": 1795920000000,
+    "modifiedTime": 1795920000000,
+    "lastModifiedBy": "t20builder000000",
+    "duplicateSource": null,
+    "exportSource": null,
+    "compendiumSource": null
+   }
+  },
+  {
+   "_id": "RsSuZt1w7M4VQMJT",
+   "name": "Mestre das Artes",
+   "type": "poder",
+   "img": "modules/classes-extras-t20/icons/campeao-das-guildas.webp",
+   "effects": [],
+   "folder": "gVzs7jrpTDjAr3lV",
+   "sort": 300,
+   "flags": {
+    "classes-extras-t20": {
+     "v015-db": true
+    }
+   },
+   "ownership": {
+    "default": 0
+   },
+   "system": {
+    "description": {
+     "value": "<p>Você recebe o <strong>benefício avançado</strong> de todas as <em>Dádivas das Guildas</em> que possuir.</p>",
+     "unidentified": ""
+    },
+    "source": "Dragão Brasil #215, p. 77-81",
+    "ativacao": {
+     "execucao": "passive",
+     "custo": 0,
+     "qtd": "",
+     "condicao": "",
+     "special": ""
+    },
+    "duracao": {
+     "value": 0,
+     "units": "",
+     "special": ""
+    },
+    "target": {
+     "value": null,
+     "width": null,
+     "units": "",
+     "type": ""
+    },
+    "range": {
+     "value": null,
+     "units": ""
+    },
+    "consume": {
+     "type": "",
+     "target": "",
+     "amount": null,
+     "mpMultiplier": false
+    },
+    "efeito": "",
+    "alcance": "none",
+    "alvo": "",
+    "area": "",
+    "resistencia": {
+     "pericia": "",
+     "atributo": "",
+     "bonus": 0,
+     "txt": ""
+    },
+    "rolls": [],
+    "tipo": "distincao",
+    "subtipo": "Campeão das Guildas",
+    "chatFlavor": "",
+    "origin": "",
+    "tags": [
+     "Campeão das Guildas"
+    ],
+    "rolltags": [
+     "CampeaoDasGuildas"
+    ],
+    "automationtags": [],
+    "chatGif": ""
+   },
+   "_stats": {
+    "systemId": "tormenta20",
+    "systemVersion": "1.5.025",
+    "coreVersion": "13.344",
+    "createdTime": 1795920000000,
+    "modifiedTime": 1795920000000,
+    "lastModifiedBy": "t20builder000000",
+    "duplicateSource": null,
+    "exportSource": null,
+    "compendiumSource": null
+   }
+  },
+  {
+   "_id": "1Lcyy19vqp5o8xat",
+   "name": "Grão-Mestre por Aclamação",
+   "type": "poder",
+   "img": "modules/classes-extras-t20/icons/campeao-das-guildas.webp",
+   "effects": [
+    {
+     "_id": "2CVju7jXy68gC8Ja",
+     "name": "Grão-Mestre Anão (+1 Constituição)",
+     "img": "modules/classes-extras-t20/icons/campeao-das-guildas.webp",
+     "type": "base",
+     "system": {},
+     "origin": "Compendium.classes-extras-t20.distincoes.Item.1Lcyy19vqp5o8xat",
+     "tint": "#ffffff",
+     "flags": {
+      "tormenta20": {
+       "onuse": false,
+       "durationScene": false,
+       "self": false,
+       "attack": false,
+       "skill": false,
+       "ability": false,
+       "power": false,
+       "equipment": false,
+       "spell": false,
+       "consumable": false,
+       "items": "",
+       "aumenta": false,
+       "custo": ""
+      }
+     },
+     "duration": {
+      "startTime": null,
+      "combat": null,
+      "seconds": null,
+      "rounds": null,
+      "turns": null,
+      "startRound": null,
+      "startTurn": null
+     },
+     "disabled": true,
+     "changes": [
+      {
+       "key": "system.atributos.con.bonus",
+       "mode": 2,
+       "value": "1",
+       "priority": null
+      }
+     ],
+     "description": "",
+     "transfer": true,
+     "statuses": [],
+     "sort": 0,
+     "_stats": {
+      "coreVersion": "13.344",
+      "systemId": null,
+      "systemVersion": null,
+      "createdTime": null,
+      "modifiedTime": null,
+      "lastModifiedBy": null,
+      "compendiumSource": null,
+      "duplicateSource": null,
+      "exportSource": null
+     }
+    },
+    {
+     "_id": "yFJkwBZ08ONMEnW2",
+     "name": "Grão-Mestre Anão (+2 dano machados/martelos/marretas/picaretas)",
+     "img": "modules/classes-extras-t20/icons/campeao-das-guildas.webp",
+     "type": "base",
+     "system": {},
+     "origin": "Compendium.classes-extras-t20.distincoes.Item.1Lcyy19vqp5o8xat",
+     "tint": "#ffffff",
+     "flags": {
+      "tormenta20": {
+       "onuse": true,
+       "durationScene": false,
+       "self": false,
+       "attack": true,
+       "skill": false,
+       "ability": false,
+       "power": false,
+       "equipment": false,
+       "spell": false,
+       "consumable": false,
+       "items": "",
+       "aumenta": false,
+       "custo": ""
+      }
+     },
+     "duration": {
+      "startTime": null,
+      "combat": null,
+      "seconds": null,
+      "rounds": null,
+      "turns": null,
+      "startRound": null,
+      "startTurn": null
+     },
+     "disabled": true,
+     "changes": [
+      {
+       "key": "dano",
+       "mode": 2,
+       "value": "2",
+       "priority": null
+      }
+     ],
+     "description": "",
+     "transfer": true,
+     "statuses": [],
+     "sort": 10,
+     "_stats": {
+      "coreVersion": "13.344",
+      "systemId": null,
+      "systemVersion": null,
+      "createdTime": null,
+      "modifiedTime": null,
+      "lastModifiedBy": null,
+      "compendiumSource": null,
+      "duplicateSource": null,
+      "exportSource": null
+     }
+    }
+   ],
+   "folder": "gVzs7jrpTDjAr3lV",
+   "sort": 400,
+   "flags": {
+    "classes-extras-t20": {
+     "v015-db": true
+    }
+   },
+   "ownership": {
+    "default": 0
+   },
+   "system": {
+    "description": {
+     "value": "<p>Você recebe uma habilidade racial de anão à sua escolha (<em>Tormenta20</em>, p. 20). Se já for um anão, em vez disso recebe <strong>+1 em Constituição</strong> e <strong>+2 nas rolagens de dano</strong> com machados, martelos, marretas e picaretas.</p><p><strong>Pré-requisitos:</strong> Mestre das Artes, dádivas de oito guildas.</p>",
+     "unidentified": ""
+    },
+    "source": "Dragão Brasil #215, p. 77-81",
+    "ativacao": {
+     "execucao": "passive",
+     "custo": 0,
+     "qtd": "",
+     "condicao": "",
+     "special": ""
+    },
+    "duracao": {
+     "value": 0,
+     "units": "",
+     "special": ""
+    },
+    "target": {
+     "value": null,
+     "width": null,
+     "units": "",
+     "type": ""
+    },
+    "range": {
+     "value": null,
+     "units": ""
+    },
+    "consume": {
+     "type": "",
+     "target": "",
+     "amount": null,
+     "mpMultiplier": false
+    },
+    "efeito": "",
+    "alcance": "none",
+    "alvo": "",
+    "area": "",
+    "resistencia": {
+     "pericia": "",
+     "atributo": "",
+     "bonus": 0,
+     "txt": ""
+    },
+    "rolls": [],
+    "tipo": "distincao",
+    "subtipo": "Campeão das Guildas",
+    "chatFlavor": "",
+    "origin": "",
+    "tags": [
+     "Campeão das Guildas"
+    ],
+    "rolltags": [
+     "CampeaoDasGuildas"
+    ],
+    "automationtags": [],
+    "chatGif": ""
+   },
+   "_stats": {
+    "systemId": "tormenta20",
+    "systemVersion": "1.5.025",
+    "coreVersion": "13.344",
+    "createdTime": 1795920000000,
+    "modifiedTime": 1795920000000,
+    "lastModifiedBy": "t20builder000000",
+    "duplicateSource": null,
+    "exportSource": null,
+    "compendiumSource": null
+   }
+  },
+  {
+   "_id": "givH0CSpPe8eg3TT",
+   "name": "Escudo em Formação (Marca)",
+   "type": "poder",
+   "img": "modules/classes-extras-t20/icons/centuriao.webp",
+   "effects": [
+    {
+     "_id": "gvQiS0e2Ru8fmuRu",
+     "name": "Escudo em Formação (+2 Defesa com aliado adjacente)",
+     "img": "modules/classes-extras-t20/icons/centuriao.webp",
+     "type": "base",
+     "system": {},
+     "origin": "Compendium.classes-extras-t20.distincoes.Item.givH0CSpPe8eg3TT",
+     "tint": "#ffffff",
+     "flags": {
+      "tormenta20": {
+       "onuse": false,
+       "durationScene": true,
+       "self": false,
+       "attack": false,
+       "skill": false,
+       "ability": false,
+       "power": false,
+       "equipment": false,
+       "spell": false,
+       "consumable": false,
+       "items": "",
+       "aumenta": false,
+       "custo": ""
+      }
+     },
+     "duration": {
+      "startTime": null,
+      "combat": null,
+      "seconds": null,
+      "rounds": null,
+      "turns": null,
+      "startRound": null,
+      "startTurn": null
+     },
+     "disabled": true,
+     "changes": [
+      {
+       "key": "system.attributes.defesa.bonus",
+       "mode": 2,
+       "value": "2",
+       "priority": null
+      }
+     ],
+     "description": "",
+     "transfer": true,
+     "statuses": [],
+     "sort": 0,
+     "_stats": {
+      "coreVersion": "13.344",
+      "systemId": null,
+      "systemVersion": null,
+      "createdTime": null,
+      "modifiedTime": null,
+      "lastModifiedBy": null,
+      "compendiumSource": null,
+      "duplicateSource": null,
+      "exportSource": null
+     }
+    }
+   ],
+   "folder": "643r15PuZN1fc0Am",
+   "sort": 100,
+   "flags": {
+    "classes-extras-t20": {
+     "v015-db": true
+    }
+   },
+   "ownership": {
+    "default": 0
+   },
+   "system": {
+    "description": {
+     "value": "<p><strong>Admissão:</strong> Alistar-se nas legiões do Império de Tauron, provar disciplina, força e lealdade em campo de batalha seguindo a Tarvica de Goratikis, servir como assistente de um centurião veterano e receber o comando da centúria.</p><p><strong>Marca da Distinção — Escudo em Formação:</strong> Se tiver um aliado tapistano ou um aliado portando um escudo adjacente, você recebe <strong>+2 na Defesa</strong>.</p>",
+     "unidentified": ""
+    },
+    "source": "Dragão Brasil #215, p. 82-84",
+    "ativacao": {
+     "execucao": "passive",
+     "custo": 0,
+     "qtd": "",
+     "condicao": "",
+     "special": ""
+    },
+    "duracao": {
+     "value": 0,
+     "units": "",
+     "special": ""
+    },
+    "target": {
+     "value": null,
+     "width": null,
+     "units": "",
+     "type": ""
+    },
+    "range": {
+     "value": null,
+     "units": ""
+    },
+    "consume": {
+     "type": "",
+     "target": "",
+     "amount": null,
+     "mpMultiplier": false
+    },
+    "efeito": "",
+    "alcance": "none",
+    "alvo": "",
+    "area": "",
+    "resistencia": {
+     "pericia": "",
+     "atributo": "",
+     "bonus": 0,
+     "txt": ""
+    },
+    "rolls": [],
+    "tipo": "distincao",
+    "subtipo": "Centurião",
+    "chatFlavor": "",
+    "origin": "",
+    "tags": [
+     "Centurião",
+     "Marca da Distinção"
+    ],
+    "rolltags": [],
+    "automationtags": [],
+    "chatGif": ""
+   },
+   "_stats": {
+    "systemId": "tormenta20",
+    "systemVersion": "1.5.025",
+    "coreVersion": "13.344",
+    "createdTime": 1795920000000,
+    "modifiedTime": 1795920000000,
+    "lastModifiedBy": "t20builder000000",
+    "duplicateSource": null,
+    "exportSource": null,
+    "compendiumSource": null
+   }
+  },
+  {
+   "_id": "eCb0lAhnf3s5FfaZ",
+   "name": "Comandos Tapistanos",
+   "type": "poder",
+   "img": "modules/classes-extras-t20/icons/centuriao.webp",
+   "effects": [
+    {
+     "_id": "No0yA6wUFUJGUseM",
+     "name": "Comandos Tapistanos (bônus extra em Comandar + aplica em dano)",
+     "img": "modules/classes-extras-t20/icons/centuriao.webp",
+     "type": "base",
+     "system": {},
+     "origin": "Compendium.classes-extras-t20.distincoes.Item.eCb0lAhnf3s5FfaZ",
+     "tint": "#ffffff",
+     "flags": {
+      "tormenta20": {
+       "onuse": true,
+       "durationScene": false,
+       "self": false,
+       "attack": true,
+       "skill": true,
+       "ability": false,
+       "power": false,
+       "equipment": false,
+       "spell": false,
+       "consumable": false,
+       "items": "",
+       "aumenta": false,
+       "custo": ""
+      }
+     },
+     "duration": {
+      "startTime": null,
+      "combat": null,
+      "seconds": null,
+      "rounds": null,
+      "turns": null,
+      "startRound": null,
+      "startTurn": null
+     },
+     "disabled": true,
+     "changes": [
+      {
+       "key": "roll",
+       "mode": 2,
+       "value": "1 + 1 * floor((@Centuriao - 1) / 2)",
+       "priority": null
+      },
+      {
+       "key": "dano",
+       "mode": 2,
+       "value": "2 + 1 * floor((@Centuriao - 1) / 2)",
+       "priority": null
+      }
+     ],
+     "description": "",
+     "transfer": true,
+     "statuses": [],
+     "sort": 0,
+     "_stats": {
+      "coreVersion": "13.344",
+      "systemId": null,
+      "systemVersion": null,
+      "createdTime": null,
+      "modifiedTime": null,
+      "lastModifiedBy": null,
+      "compendiumSource": null,
+      "duplicateSource": null,
+      "exportSource": null
+     }
+    }
+   ],
+   "folder": "643r15PuZN1fc0Am",
+   "sort": 200,
+   "flags": {
+    "classes-extras-t20": {
+     "v015-db": true
+    }
+   },
+   "ownership": {
+    "default": 0
+   },
+   "system": {
+    "description": {
+     "value": "<p>Quando usa o poder <em>Comandar</em>, seu bônus aumenta em <strong>+1</strong>, e <strong>+1 adicional para cada dois outros poderes de Centurião</strong>. Além disso, o bônus fornecido por <em>Comandar</em> se aplica também a <strong>rolagens de dano</strong>.</p><p><strong>Pré-requisitos:</strong> Comandar, treinado em Luta.</p>",
+     "unidentified": ""
+    },
+    "source": "Dragão Brasil #215, p. 82-84",
+    "ativacao": {
+     "execucao": "passive",
+     "custo": 0,
+     "qtd": "",
+     "condicao": "",
+     "special": ""
+    },
+    "duracao": {
+     "value": 0,
+     "units": "",
+     "special": ""
+    },
+    "target": {
+     "value": null,
+     "width": null,
+     "units": "",
+     "type": ""
+    },
+    "range": {
+     "value": null,
+     "units": ""
+    },
+    "consume": {
+     "type": "",
+     "target": "",
+     "amount": null,
+     "mpMultiplier": false
+    },
+    "efeito": "",
+    "alcance": "none",
+    "alvo": "",
+    "area": "",
+    "resistencia": {
+     "pericia": "",
+     "atributo": "",
+     "bonus": 0,
+     "txt": ""
+    },
+    "rolls": [],
+    "tipo": "distincao",
+    "subtipo": "Centurião",
+    "chatFlavor": "",
+    "origin": "",
+    "tags": [
+     "Centurião"
+    ],
+    "rolltags": [
+     "Centuriao"
+    ],
+    "automationtags": [],
+    "chatGif": ""
+   },
+   "_stats": {
+    "systemId": "tormenta20",
+    "systemVersion": "1.5.025",
+    "coreVersion": "13.344",
+    "createdTime": 1795920000000,
+    "modifiedTime": 1795920000000,
+    "lastModifiedBy": "t20builder000000",
+    "duplicateSource": null,
+    "exportSource": null,
+    "compendiumSource": null
+   }
+  },
+  {
+   "_id": "lIKr2cjWcodMlSBV",
+   "name": "É Proibido Morrer",
+   "type": "poder",
+   "img": "modules/classes-extras-t20/icons/centuriao.webp",
+   "effects": [],
+   "folder": "643r15PuZN1fc0Am",
+   "sort": 300,
+   "flags": {
+    "classes-extras-t20": {
+     "v015-db": true
+    }
+   },
+   "ownership": {
+    "default": 0
+   },
+   "system": {
+    "description": {
+     "value": "<p>Uma vez por rodada, quando um aliado em alcance curto sofre dano que o levaria a <strong>0 PV ou menos</strong>, você pode gastar <strong>2 PM como reação</strong> para fazer um teste de <strong>Guerra ou Intimidação</strong> e subtrair o resultado do dano sofrido.</p><p><strong>Pré-requisitos:</strong> Comandos Tapistanos, treinado em Guerra ou Intimidação.</p>",
+     "unidentified": ""
+    },
+    "source": "Dragão Brasil #215, p. 82-84",
+    "ativacao": {
+     "execucao": "reaction",
+     "custo": 2,
+     "qtd": "",
+     "condicao": "",
+     "special": ""
+    },
+    "duracao": {
+     "value": 0,
+     "units": "",
+     "special": ""
+    },
+    "target": {
+     "value": null,
+     "width": null,
+     "units": "",
+     "type": ""
+    },
+    "range": {
+     "value": null,
+     "units": ""
+    },
+    "consume": {
+     "type": "",
+     "target": "",
+     "amount": null,
+     "mpMultiplier": false
+    },
+    "efeito": "",
+    "alcance": "short",
+    "alvo": "1 aliado",
+    "area": "",
+    "resistencia": {
+     "pericia": "",
+     "atributo": "",
+     "bonus": 0,
+     "txt": ""
+    },
+    "rolls": [
+     {
+      "name": "Redução de Dano (Guerra)",
+      "key": "formula0",
+      "type": "formula",
+      "parts": [
+       [
+        "1d20 + @pericias.guer.value",
+        "",
+        ""
+       ]
+      ],
+      "adaptavel": "",
+      "versatil": ""
+     },
+     {
+      "name": "Redução de Dano (Intimidação)",
+      "key": "formula1",
+      "type": "formula",
+      "parts": [
+       [
+        "1d20 + @pericias.inti.value",
+        "",
+        ""
+       ]
+      ],
+      "adaptavel": "",
+      "versatil": ""
+     }
+    ],
+    "tipo": "distincao",
+    "subtipo": "Centurião",
+    "chatFlavor": "",
+    "origin": "",
+    "tags": [
+     "Centurião"
+    ],
+    "rolltags": [
+     "Centuriao"
+    ],
+    "automationtags": [],
+    "chatGif": ""
+   },
+   "_stats": {
+    "systemId": "tormenta20",
+    "systemVersion": "1.5.025",
+    "coreVersion": "13.344",
+    "createdTime": 1795920000000,
+    "modifiedTime": 1795920000000,
+    "lastModifiedBy": "t20builder000000",
+    "duplicateSource": null,
+    "exportSource": null,
+    "compendiumSource": null
+   }
+  },
+  {
+   "_id": "ksfZ5tl0jBDhmuQ6",
+   "name": "Falange Intrespassável",
+   "type": "poder",
+   "img": "modules/classes-extras-t20/icons/centuriao.webp",
+   "effects": [
+    {
+     "_id": "zyoZzppCgK7xklss",
+     "name": "Falange Intrespassável (aliado adjacente: +2 Defesa de escudo pesado)",
+     "img": "modules/classes-extras-t20/icons/centuriao.webp",
+     "type": "base",
+     "system": {},
+     "origin": "Compendium.classes-extras-t20.distincoes.Item.ksfZ5tl0jBDhmuQ6",
+     "tint": "#ffffff",
+     "flags": {
+      "tormenta20": {
+       "onuse": false,
+       "durationScene": true,
+       "self": false,
+       "attack": false,
+       "skill": false,
+       "ability": false,
+       "power": false,
+       "equipment": false,
+       "spell": false,
+       "consumable": false,
+       "items": "",
+       "aumenta": false,
+       "custo": ""
+      }
+     },
+     "duration": {
+      "startTime": null,
+      "combat": null,
+      "seconds": null,
+      "rounds": null,
+      "turns": null,
+      "startRound": null,
+      "startTurn": null
+     },
+     "disabled": true,
+     "changes": [
+      {
+       "key": "system.attributes.defesa.bonus",
+       "mode": 2,
+       "value": "2",
+       "priority": null
+      }
+     ],
+     "description": "",
+     "transfer": false,
+     "statuses": [],
+     "sort": 0,
+     "_stats": {
+      "coreVersion": "13.344",
+      "systemId": null,
+      "systemVersion": null,
+      "createdTime": null,
+      "modifiedTime": null,
+      "lastModifiedBy": null,
+      "compendiumSource": null,
+      "duplicateSource": null,
+      "exportSource": null
+     }
+    }
+   ],
+   "folder": "643r15PuZN1fc0Am",
+   "sort": 400,
+   "flags": {
+    "classes-extras-t20": {
+     "v015-db": true
+    }
+   },
+   "ownership": {
+    "default": 0
+   },
+   "system": {
+    "description": {
+     "value": "<p>Se estiver empunhando um escudo, seus <strong>aliados adjacentes</strong> recebem o bônus de Defesa e qualquer outro efeito fornecido pelo seu escudo.</p><p><strong>Pré-requisitos:</strong> dois outros poderes de Centurião, proficiência em escudos.</p>",
+     "unidentified": ""
+    },
+    "source": "Dragão Brasil #215, p. 82-84",
+    "ativacao": {
+     "execucao": "passive",
+     "custo": 0,
+     "qtd": "",
+     "condicao": "",
+     "special": ""
+    },
+    "duracao": {
+     "value": 0,
+     "units": "",
+     "special": ""
+    },
+    "target": {
+     "value": null,
+     "width": null,
+     "units": "",
+     "type": ""
+    },
+    "range": {
+     "value": null,
+     "units": ""
+    },
+    "consume": {
+     "type": "",
+     "target": "",
+     "amount": null,
+     "mpMultiplier": false
+    },
+    "efeito": "",
+    "alcance": "none",
+    "alvo": "",
+    "area": "",
+    "resistencia": {
+     "pericia": "",
+     "atributo": "",
+     "bonus": 0,
+     "txt": ""
+    },
+    "rolls": [],
+    "tipo": "distincao",
+    "subtipo": "Centurião",
+    "chatFlavor": "",
+    "origin": "",
+    "tags": [
+     "Centurião"
+    ],
+    "rolltags": [
+     "Centuriao"
+    ],
+    "automationtags": [],
+    "chatGif": ""
+   },
+   "_stats": {
+    "systemId": "tormenta20",
+    "systemVersion": "1.5.025",
+    "coreVersion": "13.344",
+    "createdTime": 1795920000000,
+    "modifiedTime": 1795920000000,
+    "lastModifiedBy": "t20builder000000",
+    "duplicateSource": null,
+    "exportSource": null,
+    "compendiumSource": null
+   }
+  },
+  {
+   "_id": "VOE6ybIb4Aeo4zcg",
+   "name": "Liderar pelo Exemplo",
+   "type": "poder",
+   "img": "modules/classes-extras-t20/icons/centuriao.webp",
+   "effects": [],
+   "folder": "643r15PuZN1fc0Am",
+   "sort": 500,
+   "flags": {
+    "classes-extras-t20": {
+     "v015-db": true
+    }
+   },
+   "ownership": {
+    "default": 0
+   },
+   "system": {
+    "description": {
+     "value": "<p>Uma vez por rodada, quando um aliado em alcance curto falha em um teste, você pode gastar <strong>2 PM como reação</strong> para fazer um teste de <strong>Guerra</strong>, que substitui o teste original do seu aliado.</p><p><strong>Pré-requisitos:</strong> Comandos Tapistanos, treinado em Guerra.</p>",
+     "unidentified": ""
+    },
+    "source": "Dragão Brasil #215, p. 82-84",
+    "ativacao": {
+     "execucao": "reaction",
+     "custo": 2,
+     "qtd": "",
+     "condicao": "",
+     "special": ""
+    },
+    "duracao": {
+     "value": 0,
+     "units": "",
+     "special": ""
+    },
+    "target": {
+     "value": null,
+     "width": null,
+     "units": "",
+     "type": ""
+    },
+    "range": {
+     "value": null,
+     "units": ""
+    },
+    "consume": {
+     "type": "",
+     "target": "",
+     "amount": null,
+     "mpMultiplier": false
+    },
+    "efeito": "",
+    "alcance": "short",
+    "alvo": "1 aliado",
+    "area": "",
+    "resistencia": {
+     "pericia": "",
+     "atributo": "",
+     "bonus": 0,
+     "txt": ""
+    },
+    "rolls": [
+     {
+      "name": "Teste Substituto (Guerra)",
+      "key": "formula0",
+      "type": "formula",
+      "parts": [
+       [
+        "1d20 + @pericias.guer.value",
+        "",
+        ""
+       ]
+      ],
+      "adaptavel": "",
+      "versatil": ""
+     }
+    ],
+    "tipo": "distincao",
+    "subtipo": "Centurião",
+    "chatFlavor": "",
+    "origin": "",
+    "tags": [
+     "Centurião"
+    ],
+    "rolltags": [
+     "Centuriao"
+    ],
+    "automationtags": [],
+    "chatGif": ""
+   },
+   "_stats": {
+    "systemId": "tormenta20",
+    "systemVersion": "1.5.025",
+    "coreVersion": "13.344",
+    "createdTime": 1795920000000,
+    "modifiedTime": 1795920000000,
+    "lastModifiedBy": "t20builder000000",
+    "duplicateSource": null,
+    "exportSource": null,
+    "compendiumSource": null
+   }
+  },
+  {
+   "_id": "tQYRQmwaIRgYwasH",
+   "name": "Formação Inquebrável",
+   "type": "poder",
+   "img": "modules/classes-extras-t20/icons/centuriao.webp",
+   "effects": [],
+   "folder": "643r15PuZN1fc0Am",
+   "sort": 600,
+   "flags": {
+    "classes-extras-t20": {
+     "v015-db": true
+    }
+   },
+   "ownership": {
+    "default": 0
+   },
+   "system": {
+    "description": {
+     "value": "<p>No início do dia, escolha um número de aliados até seu valor de <strong>Int ou Car</strong> (o que for maior). Até o final do dia, você e esses aliados <strong>compartilham um total único de PV</strong> igual à soma dos PV de cada um. Dano, recuperação e perda de vida são aplicados a esse total (após RD e habilidades do alvo original). Se o total chegar a 0 PV, todos sofrem os efeitos de 0 PV ou menos (cada um ainda morre no seu limite individual).</p><p><strong>Pré-requisitos:</strong> outros quatro poderes de Centurião.</p>",
+     "unidentified": ""
+    },
+    "source": "Dragão Brasil #215, p. 82-84",
+    "ativacao": {
+     "execucao": "free",
+     "custo": 0,
+     "qtd": "",
+     "condicao": "",
+     "special": ""
+    },
+    "duracao": {
+     "value": 0,
+     "units": "day",
+     "special": ""
+    },
+    "target": {
+     "value": null,
+     "width": null,
+     "units": "",
+     "type": ""
+    },
+    "range": {
+     "value": null,
+     "units": ""
+    },
+    "consume": {
+     "type": "",
+     "target": "",
+     "amount": null,
+     "mpMultiplier": false
+    },
+    "efeito": "",
+    "alcance": "none",
+    "alvo": "",
+    "area": "",
+    "resistencia": {
+     "pericia": "",
+     "atributo": "",
+     "bonus": 0,
+     "txt": ""
+    },
+    "rolls": [],
+    "tipo": "distincao",
+    "subtipo": "Centurião",
+    "chatFlavor": "",
+    "origin": "",
+    "tags": [
+     "Centurião"
+    ],
+    "rolltags": [
+     "Centuriao"
+    ],
+    "automationtags": [],
+    "chatGif": ""
+   },
+   "_stats": {
+    "systemId": "tormenta20",
+    "systemVersion": "1.5.025",
+    "coreVersion": "13.344",
+    "createdTime": 1795920000000,
+    "modifiedTime": 1795920000000,
+    "lastModifiedBy": "t20builder000000",
+    "duplicateSource": null,
+    "exportSource": null,
+    "compendiumSource": null
+   }
+  },
+  {
+   "_id": "b9BxOdaBcPvXCP9x",
+   "name": "Sobrevivência Garantida (Marca)",
+   "type": "poder",
+   "img": "modules/classes-extras-t20/icons/explorador-destemido.webp",
+   "effects": [
+    {
+     "_id": "YAuABMEOqTHNKSwU",
+     "name": "Sobrevivência Garantida (+@ExploradorDestemido em Sobrevivência)",
+     "img": "modules/classes-extras-t20/icons/explorador-destemido.webp",
+     "type": "base",
+     "system": {},
+     "origin": "Compendium.classes-extras-t20.distincoes.Item.b9BxOdaBcPvXCP9x",
+     "tint": "#ffffff",
+     "flags": {
+      "tormenta20": {
+       "onuse": false,
+       "durationScene": false,
+       "self": false,
+       "attack": false,
+       "skill": false,
+       "ability": false,
+       "power": false,
+       "equipment": false,
+       "spell": false,
+       "consumable": false,
+       "items": "",
+       "aumenta": false,
+       "custo": ""
+      }
+     },
+     "duration": {
+      "startTime": null,
+      "combat": null,
+      "seconds": null,
+      "rounds": null,
+      "turns": null,
+      "startRound": null,
+      "startTurn": null
+     },
+     "disabled": false,
+     "changes": [
+      {
+       "key": "system.pericias.sobr.bonus",
+       "mode": 2,
+       "value": "@ExploradorDestemido",
+       "priority": null
+      }
+     ],
+     "description": "",
+     "transfer": true,
+     "statuses": [],
+     "sort": 0,
+     "_stats": {
+      "coreVersion": "13.344",
+      "systemId": null,
+      "systemVersion": null,
+      "createdTime": null,
+      "modifiedTime": null,
+      "lastModifiedBy": null,
+      "compendiumSource": null,
+      "duplicateSource": null,
+      "exportSource": null
+     }
+    }
+   ],
+   "folder": "KaRkxljtv98DEZJI",
+   "sort": 100,
+   "flags": {
+    "classes-extras-t20": {
+     "v015-db": true
+    }
+   },
+   "ownership": {
+    "default": 0
+   },
+   "system": {
+    "description": {
+     "value": "<p><strong>Admissão:</strong> (1) Abandonar sua zona de conforto e viver por pelo menos 1 mês com um povo desconhecido; (2) explorar sozinho uma ruína secular ou zona não mapeada e retornar com prova; (3) guiar um grupo por pelo menos 2 semanas nas profundezas de Galrasia com ao menos metade dos protegidos voltando viva.</p><p><strong>Marca da Distinção — Sobrevivência Garantida:</strong> Você sempre pode escolher 10 em testes de Sobrevivência em ambientes naturais ou ruínas. Além disso, recebe <strong>+1 em Sobrevivência para cada poder de Explorador Destemido</strong> que possuir.</p>",
+     "unidentified": ""
+    },
+    "source": "Dragão Brasil #215, p. 85-88",
+    "ativacao": {
+     "execucao": "passive",
+     "custo": 0,
+     "qtd": "",
+     "condicao": "",
+     "special": ""
+    },
+    "duracao": {
+     "value": 0,
+     "units": "",
+     "special": ""
+    },
+    "target": {
+     "value": null,
+     "width": null,
+     "units": "",
+     "type": ""
+    },
+    "range": {
+     "value": null,
+     "units": ""
+    },
+    "consume": {
+     "type": "",
+     "target": "",
+     "amount": null,
+     "mpMultiplier": false
+    },
+    "efeito": "",
+    "alcance": "none",
+    "alvo": "",
+    "area": "",
+    "resistencia": {
+     "pericia": "",
+     "atributo": "",
+     "bonus": 0,
+     "txt": ""
+    },
+    "rolls": [],
+    "tipo": "distincao",
+    "subtipo": "Explorador Destemido",
+    "chatFlavor": "",
+    "origin": "",
+    "tags": [
+     "Explorador Destemido",
+     "Marca da Distinção"
+    ],
+    "rolltags": [],
+    "automationtags": [],
+    "chatGif": ""
+   },
+   "_stats": {
+    "systemId": "tormenta20",
+    "systemVersion": "1.5.025",
+    "coreVersion": "13.344",
+    "createdTime": 1795920000000,
+    "modifiedTime": 1795920000000,
+    "lastModifiedBy": "t20builder000000",
+    "duplicateSource": null,
+    "exportSource": null,
+    "compendiumSource": null
+   }
+  },
+  {
+   "_id": "QFGJSEwtbmoAukHy",
+   "name": "À Prova de Tudo",
+   "type": "poder",
+   "img": "modules/classes-extras-t20/icons/explorador-destemido.webp",
+   "effects": [],
+   "folder": "KaRkxljtv98DEZJI",
+   "sort": 200,
+   "flags": {
+    "classes-extras-t20": {
+     "v015-db": true
+    }
+   },
+   "ownership": {
+    "default": 0
+   },
+   "system": {
+    "description": {
+     "value": "<p>Quando usa Sobrevivência para acampamento, você pode lançar <strong>Suporte Ambiental</strong> como uma magia simulada (habilidade não mágica proveniente de técnicas de sobrevivência; <em>Heróis de Arton</em>, p. 44).</p><p><strong>Pré-requisito:</strong> treinado em Sobrevivência.</p>",
+     "unidentified": ""
+    },
+    "source": "Dragão Brasil #215, p. 85-88",
+    "ativacao": {
+     "execucao": "passive",
+     "custo": 0,
+     "qtd": "",
+     "condicao": "",
+     "special": ""
+    },
+    "duracao": {
+     "value": 0,
+     "units": "",
+     "special": ""
+    },
+    "target": {
+     "value": null,
+     "width": null,
+     "units": "",
+     "type": ""
+    },
+    "range": {
+     "value": null,
+     "units": ""
+    },
+    "consume": {
+     "type": "",
+     "target": "",
+     "amount": null,
+     "mpMultiplier": false
+    },
+    "efeito": "",
+    "alcance": "none",
+    "alvo": "",
+    "area": "",
+    "resistencia": {
+     "pericia": "",
+     "atributo": "",
+     "bonus": 0,
+     "txt": ""
+    },
+    "rolls": [],
+    "tipo": "distincao",
+    "subtipo": "Explorador Destemido",
+    "chatFlavor": "",
+    "origin": "",
+    "tags": [
+     "Explorador Destemido"
+    ],
+    "rolltags": [
+     "ExploradorDestemido"
+    ],
+    "automationtags": [],
+    "chatGif": ""
+   },
+   "_stats": {
+    "systemId": "tormenta20",
+    "systemVersion": "1.5.025",
+    "coreVersion": "13.344",
+    "createdTime": 1795920000000,
+    "modifiedTime": 1795920000000,
+    "lastModifiedBy": "t20builder000000",
+    "duplicateSource": null,
+    "exportSource": null,
+    "compendiumSource": null
+   }
+  },
+  {
+   "_id": "T5txRmzeSfQoNmzL",
+   "name": "Sai da Frente!",
+   "type": "poder",
+   "img": "modules/classes-extras-t20/icons/explorador-destemido.webp",
+   "effects": [],
+   "folder": "KaRkxljtv98DEZJI",
+   "sort": 300,
+   "flags": {
+    "classes-extras-t20": {
+     "v015-db": true
+    }
+   },
+   "ownership": {
+    "default": 0
+   },
+   "system": {
+    "description": {
+     "value": "<p>Você <strong>não é afetado por terreno difícil</strong>. Além disso, quando sofre um efeito que permite um teste de Reflexos para reduzir o dano à metade, você não sofre dano algum se passar e sofre apenas metade do dano se falhar (Evasão Aprimorada). Exige liberdade de movimentos (não funciona de armadura pesada ou sem poder se mover).</p><p><strong>Pré-requisitos:</strong> À Prova de Tudo, treinado em Reflexos.</p>",
+     "unidentified": ""
+    },
+    "source": "Dragão Brasil #215, p. 85-88",
+    "ativacao": {
+     "execucao": "passive",
+     "custo": 0,
+     "qtd": "",
+     "condicao": "",
+     "special": ""
+    },
+    "duracao": {
+     "value": 0,
+     "units": "",
+     "special": ""
+    },
+    "target": {
+     "value": null,
+     "width": null,
+     "units": "",
+     "type": ""
+    },
+    "range": {
+     "value": null,
+     "units": ""
+    },
+    "consume": {
+     "type": "",
+     "target": "",
+     "amount": null,
+     "mpMultiplier": false
+    },
+    "efeito": "",
+    "alcance": "none",
+    "alvo": "",
+    "area": "",
+    "resistencia": {
+     "pericia": "",
+     "atributo": "",
+     "bonus": 0,
+     "txt": ""
+    },
+    "rolls": [],
+    "tipo": "distincao",
+    "subtipo": "Explorador Destemido",
+    "chatFlavor": "",
+    "origin": "",
+    "tags": [
+     "Explorador Destemido"
+    ],
+    "rolltags": [
+     "ExploradorDestemido"
+    ],
+    "automationtags": [],
+    "chatGif": ""
+   },
+   "_stats": {
+    "systemId": "tormenta20",
+    "systemVersion": "1.5.025",
+    "coreVersion": "13.344",
+    "createdTime": 1795920000000,
+    "modifiedTime": 1795920000000,
+    "lastModifiedBy": "t20builder000000",
+    "duplicateSource": null,
+    "exportSource": null,
+    "compendiumSource": null
+   }
+  },
+  {
+   "_id": "JPtwhe8g4pPyMWGO",
+   "name": "Amigo de Todos",
+   "type": "poder",
+   "img": "modules/classes-extras-t20/icons/explorador-destemido.webp",
+   "effects": [],
+   "folder": "KaRkxljtv98DEZJI",
+   "sort": 400,
+   "flags": {
+    "classes-extras-t20": {
+     "v015-db": true
+    }
+   },
+   "ownership": {
+    "default": 0
+   },
+   "system": {
+    "description": {
+     "value": "<p>Você pode usar <strong>Sobrevivência</strong> para testes de Diplomacia com povos que vivem nos ermos. Além disso, ao usar Sobrevivência para mudar atitude, passar por 5 acima da CD melhora a atitude em <strong>duas categorias</strong>, e passar por 10 melhora em até <strong>três categorias</strong>.</p><p><strong>Pré-requisitos:</strong> À Prova de Tudo, Car 1.</p>",
+     "unidentified": ""
+    },
+    "source": "Dragão Brasil #215, p. 85-88",
+    "ativacao": {
+     "execucao": "passive",
+     "custo": 0,
+     "qtd": "",
+     "condicao": "",
+     "special": ""
+    },
+    "duracao": {
+     "value": 0,
+     "units": "",
+     "special": ""
+    },
+    "target": {
+     "value": null,
+     "width": null,
+     "units": "",
+     "type": ""
+    },
+    "range": {
+     "value": null,
+     "units": ""
+    },
+    "consume": {
+     "type": "",
+     "target": "",
+     "amount": null,
+     "mpMultiplier": false
+    },
+    "efeito": "",
+    "alcance": "none",
+    "alvo": "",
+    "area": "",
+    "resistencia": {
+     "pericia": "",
+     "atributo": "",
+     "bonus": 0,
+     "txt": ""
+    },
+    "rolls": [],
+    "tipo": "distincao",
+    "subtipo": "Explorador Destemido",
+    "chatFlavor": "",
+    "origin": "",
+    "tags": [
+     "Explorador Destemido"
+    ],
+    "rolltags": [
+     "ExploradorDestemido"
+    ],
+    "automationtags": [],
+    "chatGif": ""
+   },
+   "_stats": {
+    "systemId": "tormenta20",
+    "systemVersion": "1.5.025",
+    "coreVersion": "13.344",
+    "createdTime": 1795920000000,
+    "modifiedTime": 1795920000000,
+    "lastModifiedBy": "t20builder000000",
+    "duplicateSource": null,
+    "exportSource": null,
+    "compendiumSource": null
+   }
+  },
+  {
+   "_id": "yVf8QRmAcgTfuTYp",
+   "name": "Sempre Atento",
+   "type": "poder",
+   "img": "modules/classes-extras-t20/icons/explorador-destemido.webp",
+   "effects": [
+    {
+     "_id": "anwe471ITZE6RLI7",
+     "name": "Sempre Atento (–1 PM em Detectar Ameaça)",
+     "img": "modules/classes-extras-t20/icons/explorador-destemido.webp",
+     "type": "base",
+     "system": {},
+     "origin": "Compendium.classes-extras-t20.distincoes.Item.yVf8QRmAcgTfuTYp",
+     "tint": "#ffffff",
+     "flags": {
+      "tormenta20": {
+       "onuse": true,
+       "durationScene": false,
+       "self": false,
+       "attack": false,
+       "skill": false,
+       "ability": false,
+       "power": false,
+       "equipment": false,
+       "spell": true,
+       "consumable": false,
+       "items": "Detectar Ameaça",
+       "aumenta": false,
+       "custo": "-1"
+      }
+     },
+     "duration": {
+      "startTime": null,
+      "combat": null,
+      "seconds": null,
+      "rounds": null,
+      "turns": null,
+      "startRound": null,
+      "startTurn": null
+     },
+     "disabled": true,
+     "changes": [],
+     "description": "",
+     "transfer": true,
+     "statuses": [],
+     "sort": 0,
+     "_stats": {
+      "coreVersion": "13.344",
+      "systemId": null,
+      "systemVersion": null,
+      "createdTime": null,
+      "modifiedTime": null,
+      "lastModifiedBy": null,
+      "compendiumSource": null,
+      "duplicateSource": null,
+      "exportSource": null
+     }
+    }
+   ],
+   "folder": "KaRkxljtv98DEZJI",
+   "sort": 500,
+   "flags": {
+    "classes-extras-t20": {
+     "v015-db": true
+    }
+   },
+   "ownership": {
+    "default": 0
+   },
+   "system": {
+    "description": {
+     "value": "<p>Você pode lançar <strong>Detectar Ameaça</strong> como magia simulada em ambientes naturais ou ruínas (se aprender novamente, seu custo diminui em <strong>–1 PM</strong>). Além disso, pode usar <strong>Sobrevivência</strong> para encontrar armadilhas no lugar de Investigação.</p><p><strong>Pré-requisitos:</strong> outros dois poderes de Explorador Destemido.</p>",
+     "unidentified": ""
+    },
+    "source": "Dragão Brasil #215, p. 85-88",
+    "ativacao": {
+     "execucao": "passive",
+     "custo": 0,
+     "qtd": "",
+     "condicao": "",
+     "special": ""
+    },
+    "duracao": {
+     "value": 0,
+     "units": "",
+     "special": ""
+    },
+    "target": {
+     "value": null,
+     "width": null,
+     "units": "",
+     "type": ""
+    },
+    "range": {
+     "value": null,
+     "units": ""
+    },
+    "consume": {
+     "type": "",
+     "target": "",
+     "amount": null,
+     "mpMultiplier": false
+    },
+    "efeito": "",
+    "alcance": "none",
+    "alvo": "",
+    "area": "",
+    "resistencia": {
+     "pericia": "",
+     "atributo": "",
+     "bonus": 0,
+     "txt": ""
+    },
+    "rolls": [],
+    "tipo": "distincao",
+    "subtipo": "Explorador Destemido",
+    "chatFlavor": "",
+    "origin": "",
+    "tags": [
+     "Explorador Destemido"
+    ],
+    "rolltags": [
+     "ExploradorDestemido"
+    ],
+    "automationtags": [],
+    "chatGif": ""
+   },
+   "_stats": {
+    "systemId": "tormenta20",
+    "systemVersion": "1.5.025",
+    "coreVersion": "13.344",
+    "createdTime": 1795920000000,
+    "modifiedTime": 1795920000000,
+    "lastModifiedBy": "t20builder000000",
+    "duplicateSource": null,
+    "exportSource": null,
+    "compendiumSource": null
+   }
+  },
+  {
+   "_id": "LbbVghCgbXCmTxJy",
+   "name": "Queixo de Pedra",
+   "type": "poder",
+   "img": "modules/classes-extras-t20/icons/explorador-destemido.webp",
+   "effects": [],
+   "folder": "KaRkxljtv98DEZJI",
+   "sort": 600,
+   "flags": {
+    "classes-extras-t20": {
+     "v015-db": true
+    }
+   },
+   "ownership": {
+    "default": 0
+   },
+   "system": {
+    "description": {
+     "value": "<p>Uma vez por rodada, quando sofrer dano de algum <strong>perigo</strong> (não de ataques), pode gastar <strong>2 PM</strong> para fazer um teste de <strong>Sobrevivência</strong> e subtrair o resultado do dano sofrido.</p><p><strong>Pré-requisitos:</strong> quatro outros poderes de Explorador Destemido.</p>",
+     "unidentified": ""
+    },
+    "source": "Dragão Brasil #215, p. 85-88",
+    "ativacao": {
+     "execucao": "reaction",
+     "custo": 2,
+     "qtd": "",
+     "condicao": "",
+     "special": ""
+    },
+    "duracao": {
+     "value": 0,
+     "units": "",
+     "special": ""
+    },
+    "target": {
+     "value": null,
+     "width": null,
+     "units": "",
+     "type": ""
+    },
+    "range": {
+     "value": null,
+     "units": ""
+    },
+    "consume": {
+     "type": "",
+     "target": "",
+     "amount": null,
+     "mpMultiplier": false
+    },
+    "efeito": "",
+    "alcance": "none",
+    "alvo": "",
+    "area": "",
+    "resistencia": {
+     "pericia": "",
+     "atributo": "",
+     "bonus": 0,
+     "txt": ""
+    },
+    "rolls": [
+     {
+      "name": "Redução de Dano (Sobrevivência)",
+      "key": "formula0",
+      "type": "formula",
+      "parts": [
+       [
+        "1d20 + @pericias.sobr.value",
+        "",
+        ""
+       ]
+      ],
+      "adaptavel": "",
+      "versatil": ""
+     }
+    ],
+    "tipo": "distincao",
+    "subtipo": "Explorador Destemido",
+    "chatFlavor": "",
+    "origin": "",
+    "tags": [
+     "Explorador Destemido"
+    ],
+    "rolltags": [
+     "ExploradorDestemido"
+    ],
+    "automationtags": [],
+    "chatGif": ""
+   },
+   "_stats": {
+    "systemId": "tormenta20",
+    "systemVersion": "1.5.025",
+    "coreVersion": "13.344",
+    "createdTime": 1795920000000,
+    "modifiedTime": 1795920000000,
+    "lastModifiedBy": "t20builder000000",
+    "duplicateSource": null,
+    "exportSource": null,
+    "compendiumSource": null
+   }
+  },
+  {
+   "_id": "neJoLAd41aRkfheB",
+   "name": "Transformação Indolor (Marca)",
+   "type": "poder",
+   "img": "modules/classes-extras-t20/icons/andarilho-do-ocaso.webp",
+   "effects": [
+    {
+     "_id": "NfldPdwTtj00FQRB",
+     "name": "Transformação Indolor (–1 PM em Controlar Licantropia)",
+     "img": "modules/classes-extras-t20/icons/andarilho-do-ocaso.webp",
+     "type": "base",
+     "system": {},
+     "origin": "Compendium.classes-extras-t20.distincoes.Item.neJoLAd41aRkfheB",
+     "tint": "#ffffff",
+     "flags": {
+      "tormenta20": {
+       "onuse": true,
+       "durationScene": false,
+       "self": false,
+       "attack": false,
+       "skill": false,
+       "ability": true,
+       "power": true,
+       "equipment": false,
+       "spell": false,
+       "consumable": false,
+       "items": "Controlar Licantropia",
+       "aumenta": false,
+       "custo": "-1"
+      }
+     },
+     "duration": {
+      "startTime": null,
+      "combat": null,
+      "seconds": null,
+      "rounds": null,
+      "turns": null,
+      "startRound": null,
+      "startTurn": null
+     },
+     "disabled": true,
+     "changes": [],
+     "description": "",
+     "transfer": true,
+     "statuses": [],
+     "sort": 0,
+     "_stats": {
+      "coreVersion": "13.344",
+      "systemId": null,
+      "systemVersion": null,
+      "createdTime": null,
+      "modifiedTime": null,
+      "lastModifiedBy": null,
+      "compendiumSource": null,
+      "duplicateSource": null,
+      "exportSource": null
+     }
+    }
+   ],
+   "folder": "LC21sbTs2Zpgo15T",
+   "sort": 100,
+   "flags": {
+    "classes-extras-t20": {
+     "v015-db": true
+    }
+   },
+   "ownership": {
+    "default": 0
+   },
+   "system": {
+    "description": {
+     "value": "<p><strong>Admissão:</strong> Ser licantropo devoto de Tenebra e realizar o ritual de Agnes Lemain no Templo de Tenebra em Kriegger (entregar-se à transformação por 1 noite, permanecer em escuridão absoluta por 5 noites e sobreviver ao teste do licantropo enviado pela Mãe Noite).</p><p><strong>Marca da Distinção — Transformação Indolor:</strong> O custo para assumir sua <strong>forma híbrida ou de fera</strong> diminui em <strong>–1 PM</strong>.</p>",
+     "unidentified": ""
+    },
+    "source": "Dragão Brasil #232, p. 32-33",
+    "ativacao": {
+     "execucao": "passive",
+     "custo": 0,
+     "qtd": "",
+     "condicao": "",
+     "special": ""
+    },
+    "duracao": {
+     "value": 0,
+     "units": "",
+     "special": ""
+    },
+    "target": {
+     "value": null,
+     "width": null,
+     "units": "",
+     "type": ""
+    },
+    "range": {
+     "value": null,
+     "units": ""
+    },
+    "consume": {
+     "type": "",
+     "target": "",
+     "amount": null,
+     "mpMultiplier": false
+    },
+    "efeito": "",
+    "alcance": "none",
+    "alvo": "",
+    "area": "",
+    "resistencia": {
+     "pericia": "",
+     "atributo": "",
+     "bonus": 0,
+     "txt": ""
+    },
+    "rolls": [],
+    "tipo": "distincao",
+    "subtipo": "Andarilho do Ocaso",
+    "chatFlavor": "",
+    "origin": "",
+    "tags": [
+     "Andarilho do Ocaso",
+     "Marca da Distinção",
+     "Licantropo"
+    ],
+    "rolltags": [],
+    "automationtags": [],
+    "chatGif": ""
+   },
+   "_stats": {
+    "systemId": "tormenta20",
+    "systemVersion": "1.5.025",
+    "coreVersion": "13.344",
+    "createdTime": 1795920000000,
+    "modifiedTime": 1795920000000,
+    "lastModifiedBy": "t20builder000000",
+    "duplicateSource": null,
+    "exportSource": null,
+    "compendiumSource": null
+   }
+  },
+  {
+   "_id": "SLsTxveOzaDrCkYM",
+   "name": "Licantropo Verdadeiro",
+   "type": "poder",
+   "img": "modules/classes-extras-t20/icons/andarilho-do-ocaso.webp",
+   "effects": [
+    {
+     "_id": "uI16hVB9KJa0fbHm",
+     "name": "Licantropo Verdadeiro (Forma Híbrida/Fera: bônus escalável)",
+     "img": "modules/classes-extras-t20/icons/andarilho-do-ocaso.webp",
+     "type": "base",
+     "system": {},
+     "origin": "Compendium.classes-extras-t20.distincoes.Item.SLsTxveOzaDrCkYM",
+     "tint": "#ffffff",
+     "flags": {
+      "tormenta20": {
+       "onuse": false,
+       "durationScene": true,
+       "self": false,
+       "attack": false,
+       "skill": false,
+       "ability": false,
+       "power": false,
+       "equipment": false,
+       "spell": false,
+       "consumable": false,
+       "items": "",
+       "aumenta": false,
+       "custo": ""
+      }
+     },
+     "duration": {
+      "startTime": null,
+      "combat": null,
+      "seconds": null,
+      "rounds": null,
+      "turns": null,
+      "startRound": null,
+      "startTurn": null
+     },
+     "disabled": true,
+     "changes": [
+      {
+       "key": "system.modificadores.ataque.cac",
+       "mode": 2,
+       "value": "1 + 1 * floor((@AndarilhoDoOcaso - 1) / 2)",
+       "priority": null
+      },
+      {
+       "key": "system.pericias.perc.bonus",
+       "mode": 2,
+       "value": "1 + 1 * floor((@AndarilhoDoOcaso - 1) / 2)",
+       "priority": null
+      },
+      {
+       "key": "system.pericias.sobr.bonus",
+       "mode": 2,
+       "value": "1 + 1 * floor((@AndarilhoDoOcaso - 1) / 2)",
+       "priority": null
+      },
+      {
+       "key": "system.attributes.defesa.bonus",
+       "mode": 2,
+       "value": "1 + 1 * floor((@AndarilhoDoOcaso - 1) / 2)",
+       "priority": null
+      }
+     ],
+     "description": "",
+     "transfer": true,
+     "statuses": [],
+     "sort": 0,
+     "_stats": {
+      "coreVersion": "13.344",
+      "systemId": null,
+      "systemVersion": null,
+      "createdTime": null,
+      "modifiedTime": null,
+      "lastModifiedBy": null,
+      "compendiumSource": null,
+      "duplicateSource": null,
+      "exportSource": null
+     }
+    }
+   ],
+   "folder": "LC21sbTs2Zpgo15T",
+   "sort": 200,
+   "flags": {
+    "classes-extras-t20": {
+     "v015-db": true
+    }
+   },
+   "ownership": {
+    "default": 0
+   },
+   "system": {
+    "description": {
+     "value": "<p>Em sua forma híbrida ou de fera, você recebe <strong>+1 em testes de ataque, Percepção, Sobrevivência e na Defesa</strong>. Estes bônus aumentam em <strong>+1 para cada outros dois poderes da distinção</strong> que você possui.</p><p><strong>Pré-requisitos:</strong> Controlar Licantropia, treinado em Percepção e Sobrevivência.</p>",
+     "unidentified": ""
+    },
+    "source": "Dragão Brasil #232, p. 32-33",
+    "ativacao": {
+     "execucao": "passive",
+     "custo": 0,
+     "qtd": "",
+     "condicao": "",
+     "special": ""
+    },
+    "duracao": {
+     "value": 0,
+     "units": "",
+     "special": ""
+    },
+    "target": {
+     "value": null,
+     "width": null,
+     "units": "",
+     "type": ""
+    },
+    "range": {
+     "value": null,
+     "units": ""
+    },
+    "consume": {
+     "type": "",
+     "target": "",
+     "amount": null,
+     "mpMultiplier": false
+    },
+    "efeito": "",
+    "alcance": "none",
+    "alvo": "",
+    "area": "",
+    "resistencia": {
+     "pericia": "",
+     "atributo": "",
+     "bonus": 0,
+     "txt": ""
+    },
+    "rolls": [],
+    "tipo": "distincao",
+    "subtipo": "Andarilho do Ocaso",
+    "chatFlavor": "",
+    "origin": "",
+    "tags": [
+     "Andarilho do Ocaso",
+     "Licantropo"
+    ],
+    "rolltags": [
+     "AndarilhoDoOcaso"
+    ],
+    "automationtags": [],
+    "chatGif": ""
+   },
+   "_stats": {
+    "systemId": "tormenta20",
+    "systemVersion": "1.5.025",
+    "coreVersion": "13.344",
+    "createdTime": 1795920000000,
+    "modifiedTime": 1795920000000,
+    "lastModifiedBy": "t20builder000000",
+    "duplicateSource": null,
+    "exportSource": null,
+    "compendiumSource": null
+   }
+  },
+  {
+   "_id": "SAiyrfjfQ9QfZMB5",
+   "name": "Caçador Noturno",
+   "type": "poder",
+   "img": "modules/classes-extras-t20/icons/andarilho-do-ocaso.webp",
+   "effects": [
+    {
+     "_id": "un6dgV7rJ1NfXZCq",
+     "name": "Caçador Noturno (–1 PM em Marca da Presa)",
+     "img": "modules/classes-extras-t20/icons/andarilho-do-ocaso.webp",
+     "type": "base",
+     "system": {},
+     "origin": "Compendium.classes-extras-t20.distincoes.Item.SAiyrfjfQ9QfZMB5",
+     "tint": "#ffffff",
+     "flags": {
+      "tormenta20": {
+       "onuse": true,
+       "durationScene": false,
+       "self": false,
+       "attack": false,
+       "skill": false,
+       "ability": true,
+       "power": true,
+       "equipment": false,
+       "spell": false,
+       "consumable": false,
+       "items": "Marca da Presa",
+       "aumenta": false,
+       "custo": "-1"
+      }
+     },
+     "duration": {
+      "startTime": null,
+      "combat": null,
+      "seconds": null,
+      "rounds": null,
+      "turns": null,
+      "startRound": null,
+      "startTurn": null
+     },
+     "disabled": true,
+     "changes": [],
+     "description": "",
+     "transfer": true,
+     "statuses": [],
+     "sort": 0,
+     "_stats": {
+      "coreVersion": "13.344",
+      "systemId": null,
+      "systemVersion": null,
+      "createdTime": null,
+      "modifiedTime": null,
+      "lastModifiedBy": null,
+      "compendiumSource": null,
+      "duplicateSource": null,
+      "exportSource": null
+     }
+    }
+   ],
+   "folder": "LC21sbTs2Zpgo15T",
+   "sort": 300,
+   "flags": {
+    "classes-extras-t20": {
+     "v015-db": true
+    }
+   },
+   "ownership": {
+    "default": 0
+   },
+   "system": {
+    "description": {
+     "value": "<p>Você recebe o poder <strong>Marca da Presa</strong> (<em>Tormenta20</em>, p. 50) como um caçador de nível igual ao seu <strong>total de poderes da distinção × 4</strong>. Se já tiver esse poder, seu custo diminui em <strong>–1 PM</strong> (sem alterar habilidades baseadas no total de PM gastos).</p><p><strong>Pré-requisito:</strong> Licantropo Verdadeiro.</p>",
+     "unidentified": ""
+    },
+    "source": "Dragão Brasil #232, p. 32-33",
+    "ativacao": {
+     "execucao": "move",
+     "custo": 1,
+     "qtd": "",
+     "condicao": "",
+     "special": ""
+    },
+    "duracao": {
+     "value": 0,
+     "units": "scene",
+     "special": ""
+    },
+    "target": {
+     "value": null,
+     "width": null,
+     "units": "",
+     "type": ""
+    },
+    "range": {
+     "value": null,
+     "units": ""
+    },
+    "consume": {
+     "type": "",
+     "target": "",
+     "amount": null,
+     "mpMultiplier": false
+    },
+    "efeito": "",
+    "alcance": "medium",
+    "alvo": "",
+    "area": "",
+    "resistencia": {
+     "pericia": "",
+     "atributo": "",
+     "bonus": 0,
+     "txt": ""
+    },
+    "rolls": [],
+    "tipo": "distincao",
+    "subtipo": "Andarilho do Ocaso",
+    "chatFlavor": "",
+    "origin": "",
+    "tags": [
+     "Andarilho do Ocaso",
+     "Licantropo"
+    ],
+    "rolltags": [
+     "AndarilhoDoOcaso"
+    ],
+    "automationtags": [],
+    "chatGif": ""
+   },
+   "_stats": {
+    "systemId": "tormenta20",
+    "systemVersion": "1.5.025",
+    "coreVersion": "13.344",
+    "createdTime": 1795920000000,
+    "modifiedTime": 1795920000000,
+    "lastModifiedBy": "t20builder000000",
+    "duplicateSource": null,
+    "exportSource": null,
+    "compendiumSource": null
+   }
+  },
+  {
+   "_id": "3ctg4Bg0JCoKr2Zr",
+   "name": "Noite Imortal",
+   "type": "poder",
+   "img": "modules/classes-extras-t20/icons/andarilho-do-ocaso.webp",
+   "effects": [],
+   "folder": "LC21sbTs2Zpgo15T",
+   "sort": 400,
+   "flags": {
+    "classes-extras-t20": {
+     "v015-db": true
+    }
+   },
+   "ownership": {
+    "default": 0
+   },
+   "system": {
+    "description": {
+     "value": "<p>Quando assume sua forma híbrida ou de fera, você pode gastar <strong>2 PM</strong> para receber uma quantidade de <strong>pontos de vida temporários</strong> igual ao seu <strong>total de poderes da distinção × 10</strong>.</p><p><strong>Pré-requisitos:</strong> Licantropo Verdadeiro, outro poder da distinção.</p>",
+     "unidentified": ""
+    },
+    "source": "Dragão Brasil #232, p. 32-33",
+    "ativacao": {
+     "execucao": "free",
+     "custo": 2,
+     "qtd": "",
+     "condicao": "",
+     "special": ""
+    },
+    "duracao": {
+     "value": 0,
+     "units": "",
+     "special": ""
+    },
+    "target": {
+     "value": null,
+     "width": null,
+     "units": "",
+     "type": ""
+    },
+    "range": {
+     "value": null,
+     "units": ""
+    },
+    "consume": {
+     "type": "",
+     "target": "",
+     "amount": null,
+     "mpMultiplier": false
+    },
+    "efeito": "",
+    "alcance": "none",
+    "alvo": "",
+    "area": "",
+    "resistencia": {
+     "pericia": "",
+     "atributo": "",
+     "bonus": 0,
+     "txt": ""
+    },
+    "rolls": [
+     {
+      "name": "PV Temporários",
+      "key": "formula0",
+      "type": "formula",
+      "parts": [
+       [
+        "10 * @AndarilhoDoOcaso",
+        "",
+        ""
+       ]
+      ],
+      "adaptavel": "",
+      "versatil": ""
+     }
+    ],
+    "tipo": "distincao",
+    "subtipo": "Andarilho do Ocaso",
+    "chatFlavor": "",
+    "origin": "",
+    "tags": [
+     "Andarilho do Ocaso",
+     "Licantropo"
+    ],
+    "rolltags": [
+     "AndarilhoDoOcaso"
+    ],
+    "automationtags": [],
+    "chatGif": ""
+   },
+   "_stats": {
+    "systemId": "tormenta20",
+    "systemVersion": "1.5.025",
+    "coreVersion": "13.344",
+    "createdTime": 1795920000000,
+    "modifiedTime": 1795920000000,
+    "lastModifiedBy": "t20builder000000",
+    "duplicateSource": null,
+    "exportSource": null,
+    "compendiumSource": null
+   }
+  },
+  {
+   "_id": "7Imj25KP2CTooIg6",
+   "name": "Presas de Sombras",
+   "type": "poder",
+   "img": "modules/classes-extras-t20/icons/andarilho-do-ocaso.webp",
+   "effects": [
+    {
+     "_id": "wL020fXwF5C5aLQk",
+     "name": "Presas de Sombras — 1–2 poderes (+1d6 trevas)",
+     "img": "modules/classes-extras-t20/icons/andarilho-do-ocaso.webp",
+     "type": "base",
+     "system": {},
+     "origin": "Compendium.classes-extras-t20.distincoes.Item.7Imj25KP2CTooIg6",
+     "tint": "#ffffff",
+     "flags": {
+      "tormenta20": {
+       "onuse": true,
+       "durationScene": false,
+       "self": false,
+       "attack": true,
+       "skill": false,
+       "ability": false,
+       "power": false,
+       "equipment": false,
+       "spell": false,
+       "consumable": false,
+       "items": "",
+       "aumenta": false,
+       "custo": ""
+      }
+     },
+     "duration": {
+      "startTime": null,
+      "combat": null,
+      "seconds": null,
+      "rounds": null,
+      "turns": null,
+      "startRound": null,
+      "startTurn": null
+     },
+     "disabled": true,
+     "changes": [
+      {
+       "key": "dano",
+       "mode": 2,
+       "value": "1d6[trevas]",
+       "priority": null
+      }
+     ],
+     "description": "",
+     "transfer": true,
+     "statuses": [],
+     "sort": 0,
+     "_stats": {
+      "coreVersion": "13.344",
+      "systemId": null,
+      "systemVersion": null,
+      "createdTime": null,
+      "modifiedTime": null,
+      "lastModifiedBy": null,
+      "compendiumSource": null,
+      "duplicateSource": null,
+      "exportSource": null
+     }
+    },
+    {
+     "_id": "Ut8lsuvhyngNcQ9c",
+     "name": "Presas de Sombras — 3–4 poderes (+1d8 trevas)",
+     "img": "modules/classes-extras-t20/icons/andarilho-do-ocaso.webp",
+     "type": "base",
+     "system": {},
+     "origin": "Compendium.classes-extras-t20.distincoes.Item.7Imj25KP2CTooIg6",
+     "tint": "#ffffff",
+     "flags": {
+      "tormenta20": {
+       "onuse": true,
+       "durationScene": false,
+       "self": false,
+       "attack": true,
+       "skill": false,
+       "ability": false,
+       "power": false,
+       "equipment": false,
+       "spell": false,
+       "consumable": false,
+       "items": "",
+       "aumenta": false,
+       "custo": ""
+      }
+     },
+     "duration": {
+      "startTime": null,
+      "combat": null,
+      "seconds": null,
+      "rounds": null,
+      "turns": null,
+      "startRound": null,
+      "startTurn": null
+     },
+     "disabled": true,
+     "changes": [
+      {
+       "key": "dano",
+       "mode": 2,
+       "value": "1d8[trevas]",
+       "priority": null
+      }
+     ],
+     "description": "",
+     "transfer": true,
+     "statuses": [],
+     "sort": 10,
+     "_stats": {
+      "coreVersion": "13.344",
+      "systemId": null,
+      "systemVersion": null,
+      "createdTime": null,
+      "modifiedTime": null,
+      "lastModifiedBy": null,
+      "compendiumSource": null,
+      "duplicateSource": null,
+      "exportSource": null
+     }
+    },
+    {
+     "_id": "fQskfYedqRwTmPvO",
+     "name": "Presas de Sombras — 5 poderes (+1d10 trevas)",
+     "img": "modules/classes-extras-t20/icons/andarilho-do-ocaso.webp",
+     "type": "base",
+     "system": {},
+     "origin": "Compendium.classes-extras-t20.distincoes.Item.7Imj25KP2CTooIg6",
+     "tint": "#ffffff",
+     "flags": {
+      "tormenta20": {
+       "onuse": true,
+       "durationScene": false,
+       "self": false,
+       "attack": true,
+       "skill": false,
+       "ability": false,
+       "power": false,
+       "equipment": false,
+       "spell": false,
+       "consumable": false,
+       "items": "",
+       "aumenta": false,
+       "custo": ""
+      }
+     },
+     "duration": {
+      "startTime": null,
+      "combat": null,
+      "seconds": null,
+      "rounds": null,
+      "turns": null,
+      "startRound": null,
+      "startTurn": null
+     },
+     "disabled": true,
+     "changes": [
+      {
+       "key": "dano",
+       "mode": 2,
+       "value": "1d10[trevas]",
+       "priority": null
+      }
+     ],
+     "description": "",
+     "transfer": true,
+     "statuses": [],
+     "sort": 20,
+     "_stats": {
+      "coreVersion": "13.344",
+      "systemId": null,
+      "systemVersion": null,
+      "createdTime": null,
+      "modifiedTime": null,
+      "lastModifiedBy": null,
+      "compendiumSource": null,
+      "duplicateSource": null,
+      "exportSource": null
+     }
+    }
+   ],
+   "folder": "LC21sbTs2Zpgo15T",
+   "sort": 500,
+   "flags": {
+    "classes-extras-t20": {
+     "v015-db": true
+    }
+   },
+   "ownership": {
+    "default": 0
+   },
+   "system": {
+    "description": {
+     "value": "<p>Quando assume sua forma híbrida ou de fera, você pode escolher cobrir qualquer quantidade de suas armas naturais com sombras mágicas (<strong>1 PM por arma</strong>). Cada arma coberta causa <strong>+1d6 pontos de dano de trevas</strong> até o fim da cena. Esse dado aumenta em um passo para cada dois outros poderes da distinção (1d6 → 1d8 → 1d10 → 1d12).</p><p><strong>Pré-requisito:</strong> Caçador Noturno.</p>",
+     "unidentified": ""
+    },
+    "source": "Dragão Brasil #232, p. 32-33",
+    "ativacao": {
+     "execucao": "free",
+     "custo": 1,
+     "qtd": "",
+     "condicao": "",
+     "special": ""
+    },
+    "duracao": {
+     "value": 0,
+     "units": "scene",
+     "special": ""
+    },
+    "target": {
+     "value": null,
+     "width": null,
+     "units": "",
+     "type": ""
+    },
+    "range": {
+     "value": null,
+     "units": ""
+    },
+    "consume": {
+     "type": "",
+     "target": "",
+     "amount": null,
+     "mpMultiplier": false
+    },
+    "efeito": "",
+    "alcance": "none",
+    "alvo": "",
+    "area": "",
+    "resistencia": {
+     "pericia": "",
+     "atributo": "",
+     "bonus": 0,
+     "txt": ""
+    },
+    "rolls": [],
+    "tipo": "distincao",
+    "subtipo": "Andarilho do Ocaso",
+    "chatFlavor": "",
+    "origin": "",
+    "tags": [
+     "Andarilho do Ocaso",
+     "Licantropo"
+    ],
+    "rolltags": [
+     "AndarilhoDoOcaso"
+    ],
+    "automationtags": [],
+    "chatGif": ""
+   },
+   "_stats": {
+    "systemId": "tormenta20",
+    "systemVersion": "1.5.025",
+    "coreVersion": "13.344",
+    "createdTime": 1795920000000,
+    "modifiedTime": 1795920000000,
+    "lastModifiedBy": "t20builder000000",
+    "duplicateSource": null,
+    "exportSource": null,
+    "compendiumSource": null
+   }
+  },
+  {
+   "_id": "Voe3q7bgppJVc8zZ",
+   "name": "Sentidos do Predador",
+   "type": "poder",
+   "img": "modules/classes-extras-t20/icons/andarilho-do-ocaso.webp",
+   "effects": [
+    {
+     "_id": "haoP8o3FsoqvlZQI",
+     "name": "Sentidos do Predador (Percepção às Cegas médio, cena)",
+     "img": "modules/classes-extras-t20/icons/andarilho-do-ocaso.webp",
+     "type": "base",
+     "system": {},
+     "origin": "Compendium.classes-extras-t20.distincoes.Item.Voe3q7bgppJVc8zZ",
+     "tint": "#ffffff",
+     "flags": {
+      "tormenta20": {
+       "onuse": false,
+       "durationScene": true,
+       "self": false,
+       "attack": false,
+       "skill": false,
+       "ability": false,
+       "power": false,
+       "equipment": false,
+       "spell": false,
+       "consumable": false,
+       "items": "",
+       "aumenta": false,
+       "custo": ""
+      }
+     },
+     "duration": {
+      "startTime": null,
+      "combat": null,
+      "seconds": null,
+      "rounds": null,
+      "turns": null,
+      "startRound": null,
+      "startTurn": null
+     },
+     "disabled": true,
+     "changes": [
+      {
+       "key": "system.attributes.sentidos.value",
+       "mode": 2,
+       "value": "pcegas",
+       "priority": null
+      }
+     ],
+     "description": "",
+     "transfer": true,
+     "statuses": [],
+     "sort": 0,
+     "_stats": {
+      "coreVersion": "13.344",
+      "systemId": null,
+      "systemVersion": null,
+      "createdTime": null,
+      "modifiedTime": null,
+      "lastModifiedBy": null,
+      "compendiumSource": null,
+      "duplicateSource": null,
+      "exportSource": null
+     }
+    }
+   ],
+   "folder": "LC21sbTs2Zpgo15T",
+   "sort": 600,
+   "flags": {
+    "classes-extras-t20": {
+     "v015-db": true
+    }
+   },
+   "ownership": {
+    "default": 0
+   },
+   "system": {
+    "description": {
+     "value": "<p>Quando assume sua forma híbrida ou de fera, você pode gastar <strong>2 PM</strong> para receber <strong>Percepção às Cegas (alcance médio)</strong> até o final da cena.</p><p><strong>Pré-requisitos:</strong> dois outros poderes da distinção.</p>",
+     "unidentified": ""
+    },
+    "source": "Dragão Brasil #232, p. 32-33",
+    "ativacao": {
+     "execucao": "free",
+     "custo": 2,
+     "qtd": "",
+     "condicao": "",
+     "special": ""
+    },
+    "duracao": {
+     "value": 0,
+     "units": "scene",
+     "special": ""
+    },
+    "target": {
+     "value": null,
+     "width": null,
+     "units": "",
+     "type": ""
+    },
+    "range": {
+     "value": null,
+     "units": ""
+    },
+    "consume": {
+     "type": "",
+     "target": "",
+     "amount": null,
+     "mpMultiplier": false
+    },
+    "efeito": "",
+    "alcance": "none",
+    "alvo": "",
+    "area": "",
+    "resistencia": {
+     "pericia": "",
+     "atributo": "",
+     "bonus": 0,
+     "txt": ""
+    },
+    "rolls": [],
+    "tipo": "distincao",
+    "subtipo": "Andarilho do Ocaso",
+    "chatFlavor": "",
+    "origin": "",
+    "tags": [
+     "Andarilho do Ocaso",
+     "Licantropo"
+    ],
+    "rolltags": [
+     "AndarilhoDoOcaso"
+    ],
+    "automationtags": [],
+    "chatGif": ""
+   },
+   "_stats": {
+    "systemId": "tormenta20",
+    "systemVersion": "1.5.025",
+    "coreVersion": "13.344",
+    "createdTime": 1795920000000,
+    "modifiedTime": 1795920000000,
     "lastModifiedBy": "t20builder000000",
     "duplicateSource": null,
     "exportSource": null,

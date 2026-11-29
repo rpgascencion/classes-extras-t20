@@ -1,0 +1,6791 @@
+{
+ "folders": [
+  {
+   "_id": "FdgaTidX0uCSmHmC",
+   "name": "Poderes de Combate (DB #227)",
+   "type": "Item",
+   "folder": null,
+   "sorting": "a",
+   "sort": 100,
+   "color": null,
+   "flags": {
+    "classes-extras-t20": {
+     "v015-db": true
+    }
+   },
+   "description": "",
+   "_stats": {
+    "systemId": "tormenta20",
+    "systemVersion": "1.5.025",
+    "coreVersion": "13.344",
+    "createdTime": 1795920000000,
+    "modifiedTime": 1795920000000,
+    "lastModifiedBy": "t20builder000000",
+    "duplicateSource": null,
+    "exportSource": null,
+    "compendiumSource": null
+   }
+  },
+  {
+   "_id": "8gbgLcxwf6nQfcp5",
+   "name": "Licantropia Artoniana (DB #232)",
+   "type": "Item",
+   "folder": null,
+   "sorting": "a",
+   "sort": 200,
+   "color": null,
+   "flags": {
+    "classes-extras-t20": {
+     "v015-db": true
+    }
+   },
+   "description": "",
+   "_stats": {
+    "systemId": "tormenta20",
+    "systemVersion": "1.5.025",
+    "coreVersion": "13.344",
+    "createdTime": 1795920000000,
+    "modifiedTime": 1795920000000,
+    "lastModifiedBy": "t20builder000000",
+    "duplicateSource": null,
+    "exportSource": null,
+    "compendiumSource": null
+   }
+  },
+  {
+   "_id": "jqox5qNJtpgqQfME",
+   "name": "Origens Regionais — Halak-Tûr (DB #231)",
+   "type": "Item",
+   "folder": null,
+   "sorting": "a",
+   "sort": 300,
+   "color": null,
+   "flags": {
+    "classes-extras-t20": {
+     "v015-db": true
+    }
+   },
+   "description": "",
+   "_stats": {
+    "systemId": "tormenta20",
+    "systemVersion": "1.5.025",
+    "coreVersion": "13.344",
+    "createdTime": 1795920000000,
+    "modifiedTime": 1795920000000,
+    "lastModifiedBy": "t20builder000000",
+    "duplicateSource": null,
+    "exportSource": null,
+    "compendiumSource": null
+   }
+  },
+  {
+   "_id": "nBd3d8LiqbCjydO9",
+   "name": "Poderes Concedidos & Destino (DB #228 e #231)",
+   "type": "Item",
+   "folder": null,
+   "sorting": "a",
+   "sort": 400,
+   "color": null,
+   "flags": {
+    "classes-extras-t20": {
+     "v015-db": true
+    }
+   },
+   "description": "",
+   "_stats": {
+    "systemId": "tormenta20",
+    "systemVersion": "1.5.025",
+    "coreVersion": "13.344",
+    "createdTime": 1795920000000,
+    "modifiedTime": 1795920000000,
+    "lastModifiedBy": "t20builder000000",
+    "duplicateSource": null,
+    "exportSource": null,
+    "compendiumSource": null
+   }
+  },
+  {
+   "_id": "b9bJHz9YdICn5kqb",
+   "name": "Parceiros Especiais (DB #228)",
+   "type": "Item",
+   "folder": null,
+   "sorting": "a",
+   "sort": 500,
+   "color": null,
+   "flags": {
+    "classes-extras-t20": {
+     "v015-db": true
+    }
+   },
+   "description": "",
+   "_stats": {
+    "systemId": "tormenta20",
+    "systemVersion": "1.5.025",
+    "coreVersion": "13.344",
+    "createdTime": 1795920000000,
+    "modifiedTime": 1795920000000,
+    "lastModifiedBy": "t20builder000000",
+    "duplicateSource": null,
+    "exportSource": null,
+    "compendiumSource": null
+   }
+  }
+ ],
+ "items": [
+  {
+   "_id": "1ez2SXXtN1R053Ga",
+   "name": "Ataque com Escudo II",
+   "type": "poder",
+   "img": "modules/classes-extras-t20/icons/poderes-combate-db.webp",
+   "effects": [
+    {
+     "_id": "NP40FUerAXXnz6Cb",
+     "name": "Ataque com Escudo (0 PM)",
+     "img": "modules/classes-extras-t20/icons/poderes-combate-db.webp",
+     "type": "base",
+     "system": {},
+     "origin": "Compendium.classes-extras-t20.poderes.Item.1ez2SXXtN1R053Ga",
+     "tint": "#ffffff",
+     "flags": {
+      "tormenta20": {
+       "onuse": true,
+       "durationScene": false,
+       "self": false,
+       "attack": false,
+       "skill": false,
+       "ability": false,
+       "power": true,
+       "equipment": false,
+       "spell": false,
+       "consumable": false,
+       "items": "Ataque com Escudo",
+       "aumenta": false,
+       "custo": "-1"
+      }
+     },
+     "duration": {
+      "startTime": null,
+      "combat": null,
+      "seconds": null,
+      "rounds": null,
+      "turns": null,
+      "startRound": null,
+      "startTurn": null
+     },
+     "disabled": true,
+     "changes": [],
+     "description": "",
+     "transfer": true,
+     "statuses": [],
+     "sort": 0,
+     "_stats": {
+      "coreVersion": "13.344",
+      "systemId": null,
+      "systemVersion": null,
+      "createdTime": null,
+      "modifiedTime": null,
+      "lastModifiedBy": null,
+      "compendiumSource": null,
+      "duplicateSource": null,
+      "exportSource": null
+     }
+    }
+   ],
+   "folder": "FdgaTidX0uCSmHmC",
+   "sort": 10,
+   "flags": {
+    "classes-extras-t20": {
+     "v015-db": true
+    }
+   },
+   "ownership": {
+    "default": 0
+   },
+   "system": {
+    "description": {
+     "value": "<p>Você nunca perde o bônus do escudo na Defesa por atacar com ele. Além disso, o custo de <em>Ataque com Escudo</em> é reduzido para <strong>0 PM</strong>.</p><p><strong>Pré-requisito:</strong> Ataque com Escudo.</p>",
+     "unidentified": ""
+    },
+    "source": "Dragão Brasil #227, p. 57-63",
+    "ativacao": {
+     "execucao": "passive",
+     "custo": 0,
+     "qtd": "",
+     "condicao": "",
+     "special": ""
+    },
+    "duracao": {
+     "value": 0,
+     "units": "",
+     "special": ""
+    },
+    "target": {
+     "value": null,
+     "width": null,
+     "units": "",
+     "type": ""
+    },
+    "range": {
+     "value": null,
+     "units": ""
+    },
+    "consume": {
+     "type": "",
+     "target": "",
+     "amount": null,
+     "mpMultiplier": false
+    },
+    "efeito": "",
+    "alcance": "none",
+    "alvo": "",
+    "area": "",
+    "resistencia": {
+     "pericia": "",
+     "atributo": "",
+     "bonus": 0,
+     "txt": ""
+    },
+    "rolls": [],
+    "tipo": "geral",
+    "subtipo": "Combate",
+    "chatFlavor": "",
+    "origin": "",
+    "tags": [
+     "DB #227",
+     "Combate"
+    ],
+    "rolltags": [],
+    "automationtags": [],
+    "chatGif": ""
+   },
+   "_stats": {
+    "systemId": "tormenta20",
+    "systemVersion": "1.5.025",
+    "coreVersion": "13.344",
+    "createdTime": 1795920000000,
+    "modifiedTime": 1795920000000,
+    "lastModifiedBy": "t20builder000000",
+    "duplicateSource": null,
+    "exportSource": null,
+    "compendiumSource": null
+   }
+  },
+  {
+   "_id": "IQBc27a0ttwYE2RY",
+   "name": "Ataque Poderoso II",
+   "type": "poder",
+   "img": "modules/classes-extras-t20/icons/poderes-combate-db.webp",
+   "effects": [
+    {
+     "_id": "M7ejLQxswZR4SAlZ",
+     "name": "Ataque Poderoso II (1 PM: anula –2 ataque com 2 mãos)",
+     "img": "modules/classes-extras-t20/icons/poderes-combate-db.webp",
+     "type": "base",
+     "system": {},
+     "origin": "Compendium.classes-extras-t20.poderes.Item.IQBc27a0ttwYE2RY",
+     "tint": "#ffffff",
+     "flags": {
+      "tormenta20": {
+       "onuse": true,
+       "durationScene": false,
+       "self": false,
+       "attack": true,
+       "skill": false,
+       "ability": false,
+       "power": false,
+       "equipment": false,
+       "spell": false,
+       "consumable": false,
+       "items": "",
+       "aumenta": false,
+       "custo": "1"
+      }
+     },
+     "duration": {
+      "startTime": null,
+      "combat": null,
+      "seconds": null,
+      "rounds": null,
+      "turns": null,
+      "startRound": null,
+      "startTurn": null
+     },
+     "disabled": true,
+     "changes": [
+      {
+       "key": "ataque",
+       "mode": 2,
+       "value": "2",
+       "priority": null
+      }
+     ],
+     "description": "",
+     "transfer": true,
+     "statuses": [],
+     "sort": 0,
+     "_stats": {
+      "coreVersion": "13.344",
+      "systemId": null,
+      "systemVersion": null,
+      "createdTime": null,
+      "modifiedTime": null,
+      "lastModifiedBy": null,
+      "compendiumSource": null,
+      "duplicateSource": null,
+      "exportSource": null
+     }
+    }
+   ],
+   "folder": "FdgaTidX0uCSmHmC",
+   "sort": 20,
+   "flags": {
+    "classes-extras-t20": {
+     "v015-db": true
+    }
+   },
+   "ownership": {
+    "default": 0
+   },
+   "system": {
+    "description": {
+     "value": "<p>Quando usa <em>Ataque Poderoso</em> com uma arma corpo a corpo de duas mãos, você pode gastar <strong>1 PM</strong> para não sofrer –2 no teste de ataque.</p><p><strong>Pré-requisito:</strong> Ataque Poderoso, Estilo de Duas Mãos.</p>",
+     "unidentified": ""
+    },
+    "source": "Dragão Brasil #227, p. 57-63",
+    "ativacao": {
+     "execucao": "passive",
+     "custo": 0,
+     "qtd": "",
+     "condicao": "",
+     "special": ""
+    },
+    "duracao": {
+     "value": 0,
+     "units": "",
+     "special": ""
+    },
+    "target": {
+     "value": null,
+     "width": null,
+     "units": "",
+     "type": ""
+    },
+    "range": {
+     "value": null,
+     "units": ""
+    },
+    "consume": {
+     "type": "",
+     "target": "",
+     "amount": null,
+     "mpMultiplier": false
+    },
+    "efeito": "",
+    "alcance": "none",
+    "alvo": "",
+    "area": "",
+    "resistencia": {
+     "pericia": "",
+     "atributo": "",
+     "bonus": 0,
+     "txt": ""
+    },
+    "rolls": [],
+    "tipo": "geral",
+    "subtipo": "Combate",
+    "chatFlavor": "",
+    "origin": "",
+    "tags": [
+     "DB #227",
+     "Combate"
+    ],
+    "rolltags": [],
+    "automationtags": [],
+    "chatGif": ""
+   },
+   "_stats": {
+    "systemId": "tormenta20",
+    "systemVersion": "1.5.025",
+    "coreVersion": "13.344",
+    "createdTime": 1795920000000,
+    "modifiedTime": 1795920000000,
+    "lastModifiedBy": "t20builder000000",
+    "duplicateSource": null,
+    "exportSource": null,
+    "compendiumSource": null
+   }
+  },
+  {
+   "_id": "kJiFoD0ElITYsyYn",
+   "name": "Atirar e Correr",
+   "type": "poder",
+   "img": "modules/classes-extras-t20/icons/poderes-combate-db.webp",
+   "effects": [],
+   "folder": "FdgaTidX0uCSmHmC",
+   "sort": 30,
+   "flags": {
+    "classes-extras-t20": {
+     "v015-db": true
+    }
+   },
+   "ownership": {
+    "default": 0
+   },
+   "system": {
+    "description": {
+     "value": "<p>Após fazer um ataque à distância, você pode gastar <strong>2 PM</strong> para fazer uma ação de movimento, mas apenas para se deslocar.</p><p><strong>Pré-requisito:</strong> Estilo de Arremesso ou Estilo de Disparo.</p>",
+     "unidentified": ""
+    },
+    "source": "Dragão Brasil #227, p. 57-63",
+    "ativacao": {
+     "execucao": "free",
+     "custo": 2,
+     "qtd": "",
+     "condicao": "",
+     "special": ""
+    },
+    "duracao": {
+     "value": 0,
+     "units": "",
+     "special": ""
+    },
+    "target": {
+     "value": null,
+     "width": null,
+     "units": "",
+     "type": ""
+    },
+    "range": {
+     "value": null,
+     "units": ""
+    },
+    "consume": {
+     "type": "",
+     "target": "",
+     "amount": null,
+     "mpMultiplier": false
+    },
+    "efeito": "",
+    "alcance": "none",
+    "alvo": "",
+    "area": "",
+    "resistencia": {
+     "pericia": "",
+     "atributo": "",
+     "bonus": 0,
+     "txt": ""
+    },
+    "rolls": [],
+    "tipo": "geral",
+    "subtipo": "Combate",
+    "chatFlavor": "",
+    "origin": "",
+    "tags": [
+     "DB #227",
+     "Combate"
+    ],
+    "rolltags": [],
+    "automationtags": [],
+    "chatGif": ""
+   },
+   "_stats": {
+    "systemId": "tormenta20",
+    "systemVersion": "1.5.025",
+    "coreVersion": "13.344",
+    "createdTime": 1795920000000,
+    "modifiedTime": 1795920000000,
+    "lastModifiedBy": "t20builder000000",
+    "duplicateSource": null,
+    "exportSource": null,
+    "compendiumSource": null
+   }
+  },
+  {
+   "_id": "s74KsNNeLSSKScLg",
+   "name": "Bloqueio com Escudo Perfeito",
+   "type": "poder",
+   "img": "modules/classes-extras-t20/icons/poderes-combate-db.webp",
+   "effects": [],
+   "folder": "FdgaTidX0uCSmHmC",
+   "sort": 40,
+   "flags": {
+    "classes-extras-t20": {
+     "v015-db": true
+    }
+   },
+   "ownership": {
+    "default": 0
+   },
+   "system": {
+    "description": {
+     "value": "<p>Uma vez por dia, quando usa <em>Bloqueio com Escudo</em>, pode gastar <strong>+4 PM</strong> (total 5 PM) para receber <strong>imunidade contra o dano</strong>, em vez de RD.</p><p><strong>Pré-requisito:</strong> 12º nível de personagem, Bloqueio com Escudo.</p>",
+     "unidentified": ""
+    },
+    "source": "Dragão Brasil #227, p. 57-63",
+    "ativacao": {
+     "execucao": "reaction",
+     "custo": 5,
+     "qtd": "",
+     "condicao": "",
+     "special": ""
+    },
+    "duracao": {
+     "value": 0,
+     "units": "",
+     "special": ""
+    },
+    "target": {
+     "value": null,
+     "width": null,
+     "units": "",
+     "type": ""
+    },
+    "range": {
+     "value": null,
+     "units": ""
+    },
+    "consume": {
+     "type": "",
+     "target": "",
+     "amount": null,
+     "mpMultiplier": false
+    },
+    "efeito": "",
+    "alcance": "none",
+    "alvo": "",
+    "area": "",
+    "resistencia": {
+     "pericia": "",
+     "atributo": "",
+     "bonus": 0,
+     "txt": ""
+    },
+    "rolls": [],
+    "tipo": "geral",
+    "subtipo": "Combate",
+    "chatFlavor": "",
+    "origin": "",
+    "tags": [
+     "DB #227",
+     "Combate"
+    ],
+    "rolltags": [],
+    "automationtags": [],
+    "chatGif": ""
+   },
+   "_stats": {
+    "systemId": "tormenta20",
+    "systemVersion": "1.5.025",
+    "coreVersion": "13.344",
+    "createdTime": 1795920000000,
+    "modifiedTime": 1795920000000,
+    "lastModifiedBy": "t20builder000000",
+    "duplicateSource": null,
+    "exportSource": null,
+    "compendiumSource": null
+   }
+  },
+  {
+   "_id": "hykdME8TMAfQ5J5f",
+   "name": "Carga de Cavalaria II",
+   "type": "poder",
+   "img": "modules/classes-extras-t20/icons/poderes-combate-db.webp",
+   "effects": [
+    {
+     "_id": "wQZxfbDtDOnvKP0c",
+     "name": "Carga de Cavalaria II (+2d8 extra; +4d8 com lança)",
+     "img": "modules/classes-extras-t20/icons/poderes-combate-db.webp",
+     "type": "base",
+     "system": {},
+     "origin": "Compendium.classes-extras-t20.poderes.Item.hykdME8TMAfQ5J5f",
+     "tint": "#ffffff",
+     "flags": {
+      "tormenta20": {
+       "onuse": true,
+       "durationScene": false,
+       "self": false,
+       "attack": true,
+       "skill": false,
+       "ability": false,
+       "power": false,
+       "equipment": false,
+       "spell": false,
+       "consumable": false,
+       "items": "",
+       "aumenta": false,
+       "custo": ""
+      }
+     },
+     "duration": {
+      "startTime": null,
+      "combat": null,
+      "seconds": null,
+      "rounds": null,
+      "turns": null,
+      "startRound": null,
+      "startTurn": null
+     },
+     "disabled": true,
+     "changes": [
+      {
+       "key": "dano",
+       "mode": 2,
+       "value": "2d8",
+       "priority": null
+      }
+     ],
+     "description": "",
+     "transfer": true,
+     "statuses": [],
+     "sort": 0,
+     "_stats": {
+      "coreVersion": "13.344",
+      "systemId": null,
+      "systemVersion": null,
+      "createdTime": null,
+      "modifiedTime": null,
+      "lastModifiedBy": null,
+      "compendiumSource": null,
+      "duplicateSource": null,
+      "exportSource": null
+     }
+    }
+   ],
+   "folder": "FdgaTidX0uCSmHmC",
+   "sort": 50,
+   "flags": {
+    "classes-extras-t20": {
+     "v015-db": true
+    }
+   },
+   "ownership": {
+    "default": 0
+   },
+   "system": {
+    "description": {
+     "value": "<p>O dano extra de <em>Carga de Cavalaria</em> aumenta em <strong>+2d8</strong> (total 4d8). Se fizer investida montada com qualquer lança, causa +2d8 extras adicionais (+4d8 com lança montada).</p><p><strong>Pré-requisito:</strong> Carga de Cavalaria.</p>",
+     "unidentified": ""
+    },
+    "source": "Dragão Brasil #227, p. 57-63",
+    "ativacao": {
+     "execucao": "passive",
+     "custo": 0,
+     "qtd": "",
+     "condicao": "",
+     "special": ""
+    },
+    "duracao": {
+     "value": 0,
+     "units": "",
+     "special": ""
+    },
+    "target": {
+     "value": null,
+     "width": null,
+     "units": "",
+     "type": ""
+    },
+    "range": {
+     "value": null,
+     "units": ""
+    },
+    "consume": {
+     "type": "",
+     "target": "",
+     "amount": null,
+     "mpMultiplier": false
+    },
+    "efeito": "",
+    "alcance": "none",
+    "alvo": "",
+    "area": "",
+    "resistencia": {
+     "pericia": "",
+     "atributo": "",
+     "bonus": 0,
+     "txt": ""
+    },
+    "rolls": [],
+    "tipo": "geral",
+    "subtipo": "Combate",
+    "chatFlavor": "",
+    "origin": "",
+    "tags": [
+     "DB #227",
+     "Combate"
+    ],
+    "rolltags": [],
+    "automationtags": [],
+    "chatGif": ""
+   },
+   "_stats": {
+    "systemId": "tormenta20",
+    "systemVersion": "1.5.025",
+    "coreVersion": "13.344",
+    "createdTime": 1795920000000,
+    "modifiedTime": 1795920000000,
+    "lastModifiedBy": "t20builder000000",
+    "duplicateSource": null,
+    "exportSource": null,
+    "compendiumSource": null
+   }
+  },
+  {
+   "_id": "LkswuiFNs57LP89A",
+   "name": "Combatente Sanguinário",
+   "type": "poder",
+   "img": "modules/classes-extras-t20/icons/poderes-combate-db.webp",
+   "effects": [],
+   "folder": "FdgaTidX0uCSmHmC",
+   "sort": 60,
+   "flags": {
+    "classes-extras-t20": {
+     "v015-db": true
+    }
+   },
+   "ownership": {
+    "default": 0
+   },
+   "system": {
+    "description": {
+     "value": "<p>Quando causa <em>sangrando</em> (não por magia), a perda de vida muda para <strong>1d8</strong>. Se o alvo já estiver sangrando, pode gastar <strong>1 PM</strong> para acumular sangramentos (sem limite; passar no teste remove todos de uma vez).</p><p><strong>Pré-requisito:</strong> Treinado em Luta ou Pontaria.</p>",
+     "unidentified": ""
+    },
+    "source": "Dragão Brasil #227, p. 57-63",
+    "ativacao": {
+     "execucao": "passive",
+     "custo": 1,
+     "qtd": "",
+     "condicao": "",
+     "special": ""
+    },
+    "duracao": {
+     "value": 0,
+     "units": "",
+     "special": ""
+    },
+    "target": {
+     "value": null,
+     "width": null,
+     "units": "",
+     "type": ""
+    },
+    "range": {
+     "value": null,
+     "units": ""
+    },
+    "consume": {
+     "type": "",
+     "target": "",
+     "amount": null,
+     "mpMultiplier": false
+    },
+    "efeito": "",
+    "alcance": "none",
+    "alvo": "",
+    "area": "",
+    "resistencia": {
+     "pericia": "",
+     "atributo": "",
+     "bonus": 0,
+     "txt": ""
+    },
+    "rolls": [],
+    "tipo": "geral",
+    "subtipo": "Combate",
+    "chatFlavor": "",
+    "origin": "",
+    "tags": [
+     "DB #227",
+     "Combate"
+    ],
+    "rolltags": [],
+    "automationtags": [],
+    "chatGif": ""
+   },
+   "_stats": {
+    "systemId": "tormenta20",
+    "systemVersion": "1.5.025",
+    "coreVersion": "13.344",
+    "createdTime": 1795920000000,
+    "modifiedTime": 1795920000000,
+    "lastModifiedBy": "t20builder000000",
+    "duplicateSource": null,
+    "exportSource": null,
+    "compendiumSource": null
+   }
+  },
+  {
+   "_id": "BMYpWXvtF7V2gi5W",
+   "name": "Costas Largas II",
+   "type": "poder",
+   "img": "modules/classes-extras-t20/icons/poderes-combate-db.webp",
+   "effects": [
+    {
+     "_id": "MYhvwjE77naiFghs",
+     "name": "Costas Largas II (+15 espaços de carga)",
+     "img": "modules/classes-extras-t20/icons/poderes-combate-db.webp",
+     "type": "base",
+     "system": {},
+     "origin": "Compendium.classes-extras-t20.poderes.Item.BMYpWXvtF7V2gi5W",
+     "tint": "#ffffff",
+     "flags": {
+      "tormenta20": {
+       "onuse": false,
+       "durationScene": false,
+       "self": false,
+       "attack": false,
+       "skill": false,
+       "ability": false,
+       "power": false,
+       "equipment": false,
+       "spell": false,
+       "consumable": false,
+       "items": "",
+       "aumenta": false,
+       "custo": ""
+      }
+     },
+     "duration": {
+      "startTime": null,
+      "combat": null,
+      "seconds": null,
+      "rounds": null,
+      "turns": null,
+      "startRound": null,
+      "startTurn": null
+     },
+     "disabled": false,
+     "changes": [
+      {
+       "key": "system.attributes.carga.bonus",
+       "mode": 2,
+       "value": "15",
+       "priority": null
+      }
+     ],
+     "description": "",
+     "transfer": true,
+     "statuses": [],
+     "sort": 0,
+     "_stats": {
+      "coreVersion": "13.344",
+      "systemId": null,
+      "systemVersion": null,
+      "createdTime": null,
+      "modifiedTime": null,
+      "lastModifiedBy": null,
+      "compendiumSource": null,
+      "duplicateSource": null,
+      "exportSource": null
+     }
+    }
+   ],
+   "folder": "FdgaTidX0uCSmHmC",
+   "sort": 70,
+   "flags": {
+    "classes-extras-t20": {
+     "v015-db": true
+    }
+   },
+   "ownership": {
+    "default": 0
+   },
+   "system": {
+    "description": {
+     "value": "<p>Seu limite de carga aumenta em <strong>+15 espaços</strong> (para um total de +20 espaços com Costas Largas).</p><p><strong>Pré-requisito:</strong> Costas Largas.</p>",
+     "unidentified": ""
+    },
+    "source": "Dragão Brasil #227, p. 57-63",
+    "ativacao": {
+     "execucao": "passive",
+     "custo": 0,
+     "qtd": "",
+     "condicao": "",
+     "special": ""
+    },
+    "duracao": {
+     "value": 0,
+     "units": "",
+     "special": ""
+    },
+    "target": {
+     "value": null,
+     "width": null,
+     "units": "",
+     "type": ""
+    },
+    "range": {
+     "value": null,
+     "units": ""
+    },
+    "consume": {
+     "type": "",
+     "target": "",
+     "amount": null,
+     "mpMultiplier": false
+    },
+    "efeito": "",
+    "alcance": "none",
+    "alvo": "",
+    "area": "",
+    "resistencia": {
+     "pericia": "",
+     "atributo": "",
+     "bonus": 0,
+     "txt": ""
+    },
+    "rolls": [],
+    "tipo": "geral",
+    "subtipo": "Combate",
+    "chatFlavor": "",
+    "origin": "",
+    "tags": [
+     "DB #227",
+     "Combate"
+    ],
+    "rolltags": [],
+    "automationtags": [],
+    "chatGif": ""
+   },
+   "_stats": {
+    "systemId": "tormenta20",
+    "systemVersion": "1.5.025",
+    "coreVersion": "13.344",
+    "createdTime": 1795920000000,
+    "modifiedTime": 1795920000000,
+    "lastModifiedBy": "t20builder000000",
+    "duplicateSource": null,
+    "exportSource": null,
+    "compendiumSource": null
+   }
+  },
+  {
+   "_id": "tsPBylwjPlYmS6eM",
+   "name": "Defesa Desarmada I",
+   "type": "poder",
+   "img": "modules/classes-extras-t20/icons/poderes-combate-db.webp",
+   "effects": [],
+   "folder": "FdgaTidX0uCSmHmC",
+   "sort": 80,
+   "flags": {
+    "classes-extras-t20": {
+     "v015-db": true
+    }
+   },
+   "ownership": {
+    "default": 0
+   },
+   "system": {
+    "description": {
+     "value": "<p>Quando for alvo de um ataque, pode gastar <strong>3 PM</strong> para fazer um teste oposto de ataque desarmado. Se vencer, o ataque não vence sua Defesa.</p><p><strong>Pré-requisito:</strong> Estilo Desarmado ou semelhante (ex.: Briga).</p>",
+     "unidentified": ""
+    },
+    "source": "Dragão Brasil #227, p. 57-63",
+    "ativacao": {
+     "execucao": "reaction",
+     "custo": 3,
+     "qtd": "",
+     "condicao": "",
+     "special": ""
+    },
+    "duracao": {
+     "value": 0,
+     "units": "",
+     "special": ""
+    },
+    "target": {
+     "value": null,
+     "width": null,
+     "units": "",
+     "type": ""
+    },
+    "range": {
+     "value": null,
+     "units": ""
+    },
+    "consume": {
+     "type": "",
+     "target": "",
+     "amount": null,
+     "mpMultiplier": false
+    },
+    "efeito": "",
+    "alcance": "none",
+    "alvo": "",
+    "area": "",
+    "resistencia": {
+     "pericia": "",
+     "atributo": "",
+     "bonus": 0,
+     "txt": ""
+    },
+    "rolls": [],
+    "tipo": "geral",
+    "subtipo": "Combate",
+    "chatFlavor": "",
+    "origin": "",
+    "tags": [
+     "DB #227",
+     "Combate"
+    ],
+    "rolltags": [],
+    "automationtags": [],
+    "chatGif": ""
+   },
+   "_stats": {
+    "systemId": "tormenta20",
+    "systemVersion": "1.5.025",
+    "coreVersion": "13.344",
+    "createdTime": 1795920000000,
+    "modifiedTime": 1795920000000,
+    "lastModifiedBy": "t20builder000000",
+    "duplicateSource": null,
+    "exportSource": null,
+    "compendiumSource": null
+   }
+  },
+  {
+   "_id": "80cJ9cuBKOXBWdLF",
+   "name": "Defesa Desarmada II",
+   "type": "poder",
+   "img": "modules/classes-extras-t20/icons/poderes-combate-db.webp",
+   "effects": [],
+   "folder": "FdgaTidX0uCSmHmC",
+   "sort": 90,
+   "flags": {
+    "classes-extras-t20": {
+     "v015-db": true
+    }
+   },
+   "ownership": {
+    "default": 0
+   },
+   "system": {
+    "description": {
+     "value": "<p>Como Defesa Desarmada I, mas por <strong>2 PM</strong>. Se vencer um ataque corpo a corpo, pode gastar <strong>+2 PM</strong> para fazer um ataque desarmado contra o atacante.</p><p><strong>Pré-requisito:</strong> Defesa Desarmada I.</p>",
+     "unidentified": ""
+    },
+    "source": "Dragão Brasil #227, p. 57-63",
+    "ativacao": {
+     "execucao": "reaction",
+     "custo": 2,
+     "qtd": "",
+     "condicao": "",
+     "special": ""
+    },
+    "duracao": {
+     "value": 0,
+     "units": "",
+     "special": ""
+    },
+    "target": {
+     "value": null,
+     "width": null,
+     "units": "",
+     "type": ""
+    },
+    "range": {
+     "value": null,
+     "units": ""
+    },
+    "consume": {
+     "type": "",
+     "target": "",
+     "amount": null,
+     "mpMultiplier": false
+    },
+    "efeito": "",
+    "alcance": "none",
+    "alvo": "",
+    "area": "",
+    "resistencia": {
+     "pericia": "",
+     "atributo": "",
+     "bonus": 0,
+     "txt": ""
+    },
+    "rolls": [],
+    "tipo": "geral",
+    "subtipo": "Combate",
+    "chatFlavor": "",
+    "origin": "",
+    "tags": [
+     "DB #227",
+     "Combate"
+    ],
+    "rolltags": [],
+    "automationtags": [],
+    "chatGif": ""
+   },
+   "_stats": {
+    "systemId": "tormenta20",
+    "systemVersion": "1.5.025",
+    "coreVersion": "13.344",
+    "createdTime": 1795920000000,
+    "modifiedTime": 1795920000000,
+    "lastModifiedBy": "t20builder000000",
+    "duplicateSource": null,
+    "exportSource": null,
+    "compendiumSource": null
+   }
+  },
+  {
+   "_id": "7tQk2pkt07n252Cf",
+   "name": "Defesa Desarmada III",
+   "type": "poder",
+   "img": "modules/classes-extras-t20/icons/poderes-combate-db.webp",
+   "effects": [],
+   "folder": "FdgaTidX0uCSmHmC",
+   "sort": 100,
+   "flags": {
+    "classes-extras-t20": {
+     "v015-db": true
+    }
+   },
+   "ownership": {
+    "default": 0
+   },
+   "system": {
+    "description": {
+     "value": "<p>Como Defesa Desarmada II, mas o custo da defesa cai para <strong>1 PM</strong> e do contra-ataque para <strong>1 PM</strong>.</p><p><strong>Pré-requisito:</strong> Defesa Desarmada II.</p>",
+     "unidentified": ""
+    },
+    "source": "Dragão Brasil #227, p. 57-63",
+    "ativacao": {
+     "execucao": "reaction",
+     "custo": 1,
+     "qtd": "",
+     "condicao": "",
+     "special": ""
+    },
+    "duracao": {
+     "value": 0,
+     "units": "",
+     "special": ""
+    },
+    "target": {
+     "value": null,
+     "width": null,
+     "units": "",
+     "type": ""
+    },
+    "range": {
+     "value": null,
+     "units": ""
+    },
+    "consume": {
+     "type": "",
+     "target": "",
+     "amount": null,
+     "mpMultiplier": false
+    },
+    "efeito": "",
+    "alcance": "none",
+    "alvo": "",
+    "area": "",
+    "resistencia": {
+     "pericia": "",
+     "atributo": "",
+     "bonus": 0,
+     "txt": ""
+    },
+    "rolls": [],
+    "tipo": "geral",
+    "subtipo": "Combate",
+    "chatFlavor": "",
+    "origin": "",
+    "tags": [
+     "DB #227",
+     "Combate"
+    ],
+    "rolltags": [],
+    "automationtags": [],
+    "chatGif": ""
+   },
+   "_stats": {
+    "systemId": "tormenta20",
+    "systemVersion": "1.5.025",
+    "coreVersion": "13.344",
+    "createdTime": 1795920000000,
+    "modifiedTime": 1795920000000,
+    "lastModifiedBy": "t20builder000000",
+    "duplicateSource": null,
+    "exportSource": null,
+    "compendiumSource": null
+   }
+  },
+  {
+   "_id": "EUe6IPhbYPk3gahq",
+   "name": "Economia de Habilidade",
+   "type": "poder",
+   "img": "modules/classes-extras-t20/icons/poderes-combate-db.webp",
+   "effects": [
+    {
+     "_id": "7ZsPJI09i8awTnml",
+     "name": "Economia de Habilidade (–1 PM)",
+     "img": "modules/classes-extras-t20/icons/poderes-combate-db.webp",
+     "type": "base",
+     "system": {},
+     "origin": "Compendium.classes-extras-t20.poderes.Item.EUe6IPhbYPk3gahq",
+     "tint": "#ffffff",
+     "flags": {
+      "tormenta20": {
+       "onuse": true,
+       "durationScene": false,
+       "self": false,
+       "attack": false,
+       "skill": false,
+       "ability": true,
+       "power": true,
+       "equipment": false,
+       "spell": false,
+       "consumable": false,
+       "items": "",
+       "aumenta": false,
+       "custo": "-1"
+      }
+     },
+     "duration": {
+      "startTime": null,
+      "combat": null,
+      "seconds": null,
+      "rounds": null,
+      "turns": null,
+      "startRound": null,
+      "startTurn": null
+     },
+     "disabled": true,
+     "changes": [],
+     "description": "",
+     "transfer": true,
+     "statuses": [],
+     "sort": 0,
+     "_stats": {
+      "coreVersion": "13.344",
+      "systemId": null,
+      "systemVersion": null,
+      "createdTime": null,
+      "modifiedTime": null,
+      "lastModifiedBy": null,
+      "compendiumSource": null,
+      "duplicateSource": null,
+      "exportSource": null
+     }
+    }
+   ],
+   "folder": "FdgaTidX0uCSmHmC",
+   "sort": 110,
+   "flags": {
+    "classes-extras-t20": {
+     "v015-db": true
+    }
+   },
+   "ownership": {
+    "default": 0
+   },
+   "system": {
+    "description": {
+     "value": "<p>Escolha uma habilidade não mágica. Seu custo em PM é reduzido em <strong>–1 PM</strong>. Pode ser escolhido novamente para habilidades diferentes.</p><p><strong>Pré-requisito:</strong> Treinado em Luta ou Pontaria.</p>",
+     "unidentified": ""
+    },
+    "source": "Dragão Brasil #227, p. 57-63",
+    "ativacao": {
+     "execucao": "passive",
+     "custo": 0,
+     "qtd": "",
+     "condicao": "",
+     "special": ""
+    },
+    "duracao": {
+     "value": 0,
+     "units": "",
+     "special": ""
+    },
+    "target": {
+     "value": null,
+     "width": null,
+     "units": "",
+     "type": ""
+    },
+    "range": {
+     "value": null,
+     "units": ""
+    },
+    "consume": {
+     "type": "",
+     "target": "",
+     "amount": null,
+     "mpMultiplier": false
+    },
+    "efeito": "",
+    "alcance": "none",
+    "alvo": "",
+    "area": "",
+    "resistencia": {
+     "pericia": "",
+     "atributo": "",
+     "bonus": 0,
+     "txt": ""
+    },
+    "rolls": [],
+    "tipo": "geral",
+    "subtipo": "Combate",
+    "chatFlavor": "",
+    "origin": "",
+    "tags": [
+     "DB #227",
+     "Combate"
+    ],
+    "rolltags": [],
+    "automationtags": [],
+    "chatGif": ""
+   },
+   "_stats": {
+    "systemId": "tormenta20",
+    "systemVersion": "1.5.025",
+    "coreVersion": "13.344",
+    "createdTime": 1795920000000,
+    "modifiedTime": 1795920000000,
+    "lastModifiedBy": "t20builder000000",
+    "duplicateSource": null,
+    "exportSource": null,
+    "compendiumSource": null
+   }
+  },
+  {
+   "_id": "TSQMIWeJm9LEbjZO",
+   "name": "Escudo Fundação",
+   "type": "poder",
+   "img": "modules/classes-extras-t20/icons/poderes-combate-db.webp",
+   "effects": [],
+   "folder": "FdgaTidX0uCSmHmC",
+   "sort": 120,
+   "flags": {
+    "classes-extras-t20": {
+     "v015-db": true
+    }
+   },
+   "ownership": {
+    "default": 0
+   },
+   "system": {
+    "description": {
+     "value": "<p>Você pode usar <em>Bloqueio com Escudo</em> contra dano de queda; se o fizer, a RD é <strong>dobrada</strong> contra dano de queda.</p><p><strong>Pré-requisito:</strong> Bloqueio com Escudo.</p>",
+     "unidentified": ""
+    },
+    "source": "Dragão Brasil #227, p. 57-63",
+    "ativacao": {
+     "execucao": "passive",
+     "custo": 0,
+     "qtd": "",
+     "condicao": "",
+     "special": ""
+    },
+    "duracao": {
+     "value": 0,
+     "units": "",
+     "special": ""
+    },
+    "target": {
+     "value": null,
+     "width": null,
+     "units": "",
+     "type": ""
+    },
+    "range": {
+     "value": null,
+     "units": ""
+    },
+    "consume": {
+     "type": "",
+     "target": "",
+     "amount": null,
+     "mpMultiplier": false
+    },
+    "efeito": "",
+    "alcance": "none",
+    "alvo": "",
+    "area": "",
+    "resistencia": {
+     "pericia": "",
+     "atributo": "",
+     "bonus": 0,
+     "txt": ""
+    },
+    "rolls": [],
+    "tipo": "geral",
+    "subtipo": "Combate",
+    "chatFlavor": "",
+    "origin": "",
+    "tags": [
+     "DB #227",
+     "Combate"
+    ],
+    "rolltags": [],
+    "automationtags": [],
+    "chatGif": ""
+   },
+   "_stats": {
+    "systemId": "tormenta20",
+    "systemVersion": "1.5.025",
+    "coreVersion": "13.344",
+    "createdTime": 1795920000000,
+    "modifiedTime": 1795920000000,
+    "lastModifiedBy": "t20builder000000",
+    "duplicateSource": null,
+    "exportSource": null,
+    "compendiumSource": null
+   }
+  },
+  {
+   "_id": "fUGYHj6at3OuFVYg",
+   "name": "Escudo para Lançamento",
+   "type": "poder",
+   "img": "modules/classes-extras-t20/icons/poderes-combate-db.webp",
+   "effects": [
+    {
+     "_id": "lTECZz4M8x7C2Ngv",
+     "name": "Lançado por Escudo (+5 ataque, Acrobacia e Atletismo neste turno)",
+     "img": "modules/classes-extras-t20/icons/poderes-combate-db.webp",
+     "type": "base",
+     "system": {},
+     "origin": "Compendium.classes-extras-t20.poderes.Item.fUGYHj6at3OuFVYg",
+     "tint": "#ffffff",
+     "flags": {
+      "tormenta20": {
+       "onuse": false,
+       "durationScene": false,
+       "self": false,
+       "attack": false,
+       "skill": false,
+       "ability": false,
+       "power": false,
+       "equipment": false,
+       "spell": false,
+       "consumable": false,
+       "items": "",
+       "aumenta": false,
+       "custo": ""
+      }
+     },
+     "duration": {
+      "startTime": null,
+      "combat": null,
+      "seconds": null,
+      "rounds": 1,
+      "turns": null,
+      "startRound": null,
+      "startTurn": null
+     },
+     "disabled": true,
+     "changes": [
+      {
+       "key": "system.modificadores.ataque.geral",
+       "mode": 2,
+       "value": "5",
+       "priority": null
+      },
+      {
+       "key": "system.pericias.acro.bonus",
+       "mode": 2,
+       "value": "5",
+       "priority": null
+      },
+      {
+       "key": "system.pericias.atle.bonus",
+       "mode": 2,
+       "value": "5",
+       "priority": null
+      }
+     ],
+     "description": "",
+     "transfer": false,
+     "statuses": [],
+     "sort": 0,
+     "_stats": {
+      "coreVersion": "13.344",
+      "systemId": null,
+      "systemVersion": null,
+      "createdTime": null,
+      "modifiedTime": null,
+      "lastModifiedBy": null,
+      "compendiumSource": null,
+      "duplicateSource": null,
+      "exportSource": null
+     }
+    }
+   ],
+   "folder": "FdgaTidX0uCSmHmC",
+   "sort": 130,
+   "flags": {
+    "classes-extras-t20": {
+     "v015-db": true
+    }
+   },
+   "ownership": {
+    "default": 0
+   },
+   "system": {
+    "description": {
+     "value": "<p>Gaste <strong>1 PM como reação</strong> para lançar um aliado que corra até seu escudo. O aliado recebe <strong>+5 nos próximos testes de ataque, Acrobacia e Atletismo</strong> até o fim do turno dele.</p><p><strong>Pré-requisito:</strong> Estilo de Arma e Escudo.</p>",
+     "unidentified": ""
+    },
+    "source": "Dragão Brasil #227, p. 57-63",
+    "ativacao": {
+     "execucao": "reaction",
+     "custo": 1,
+     "qtd": "",
+     "condicao": "",
+     "special": ""
+    },
+    "duracao": {
+     "value": 0,
+     "units": "",
+     "special": ""
+    },
+    "target": {
+     "value": null,
+     "width": null,
+     "units": "",
+     "type": ""
+    },
+    "range": {
+     "value": null,
+     "units": ""
+    },
+    "consume": {
+     "type": "",
+     "target": "",
+     "amount": null,
+     "mpMultiplier": false
+    },
+    "efeito": "",
+    "alcance": "none",
+    "alvo": "",
+    "area": "",
+    "resistencia": {
+     "pericia": "",
+     "atributo": "",
+     "bonus": 0,
+     "txt": ""
+    },
+    "rolls": [],
+    "tipo": "geral",
+    "subtipo": "Combate",
+    "chatFlavor": "",
+    "origin": "",
+    "tags": [
+     "DB #227",
+     "Combate"
+    ],
+    "rolltags": [],
+    "automationtags": [],
+    "chatGif": ""
+   },
+   "_stats": {
+    "systemId": "tormenta20",
+    "systemVersion": "1.5.025",
+    "coreVersion": "13.344",
+    "createdTime": 1795920000000,
+    "modifiedTime": 1795920000000,
+    "lastModifiedBy": "t20builder000000",
+    "duplicateSource": null,
+    "exportSource": null,
+    "compendiumSource": null
+   }
+  },
+  {
+   "_id": "21xwOcxeAlCEcBu5",
+   "name": "Especialista em Arcos e Bestas",
+   "type": "poder",
+   "img": "modules/classes-extras-t20/icons/poderes-combate-db.webp",
+   "effects": [],
+   "folder": "FdgaTidX0uCSmHmC",
+   "sort": 140,
+   "flags": {
+    "classes-extras-t20": {
+     "v015-db": true
+    }
+   },
+   "ownership": {
+    "default": 0
+   },
+   "system": {
+    "description": {
+     "value": "<p>Você pode mirar, sacar, guardar e recarregar arcos e bestas como <strong>ação livre</strong>.</p><p><strong>Pré-requisito:</strong> Estilo de Disparo.</p>",
+     "unidentified": ""
+    },
+    "source": "Dragão Brasil #227, p. 57-63",
+    "ativacao": {
+     "execucao": "passive",
+     "custo": 0,
+     "qtd": "",
+     "condicao": "",
+     "special": ""
+    },
+    "duracao": {
+     "value": 0,
+     "units": "",
+     "special": ""
+    },
+    "target": {
+     "value": null,
+     "width": null,
+     "units": "",
+     "type": ""
+    },
+    "range": {
+     "value": null,
+     "units": ""
+    },
+    "consume": {
+     "type": "",
+     "target": "",
+     "amount": null,
+     "mpMultiplier": false
+    },
+    "efeito": "",
+    "alcance": "none",
+    "alvo": "",
+    "area": "",
+    "resistencia": {
+     "pericia": "",
+     "atributo": "",
+     "bonus": 0,
+     "txt": ""
+    },
+    "rolls": [],
+    "tipo": "geral",
+    "subtipo": "Combate",
+    "chatFlavor": "",
+    "origin": "",
+    "tags": [
+     "DB #227",
+     "Combate"
+    ],
+    "rolltags": [],
+    "automationtags": [],
+    "chatGif": ""
+   },
+   "_stats": {
+    "systemId": "tormenta20",
+    "systemVersion": "1.5.025",
+    "coreVersion": "13.344",
+    "createdTime": 1795920000000,
+    "modifiedTime": 1795920000000,
+    "lastModifiedBy": "t20builder000000",
+    "duplicateSource": null,
+    "exportSource": null,
+    "compendiumSource": null
+   }
+  },
+  {
+   "_id": "xU5yL3uiC2rNFdjh",
+   "name": "Especialista em Camuflagens",
+   "type": "poder",
+   "img": "modules/classes-extras-t20/icons/poderes-combate-db.webp",
+   "effects": [],
+   "folder": "FdgaTidX0uCSmHmC",
+   "sort": 150,
+   "flags": {
+    "classes-extras-t20": {
+     "v015-db": true
+    }
+   },
+   "ownership": {
+    "default": 0
+   },
+   "system": {
+    "description": {
+     "value": "<p>O bônus que você recebe por <strong>camuflagem leve</strong> muda para <strong>50%</strong> (1–50) e por <strong>camuflagem total</strong> muda para <strong>70%</strong> (1–70).</p><p><strong>Pré-requisito:</strong> Treinado em Luta ou Pontaria.</p>",
+     "unidentified": ""
+    },
+    "source": "Dragão Brasil #227, p. 57-63",
+    "ativacao": {
+     "execucao": "passive",
+     "custo": 0,
+     "qtd": "",
+     "condicao": "",
+     "special": ""
+    },
+    "duracao": {
+     "value": 0,
+     "units": "",
+     "special": ""
+    },
+    "target": {
+     "value": null,
+     "width": null,
+     "units": "",
+     "type": ""
+    },
+    "range": {
+     "value": null,
+     "units": ""
+    },
+    "consume": {
+     "type": "",
+     "target": "",
+     "amount": null,
+     "mpMultiplier": false
+    },
+    "efeito": "",
+    "alcance": "none",
+    "alvo": "",
+    "area": "",
+    "resistencia": {
+     "pericia": "",
+     "atributo": "",
+     "bonus": 0,
+     "txt": ""
+    },
+    "rolls": [],
+    "tipo": "geral",
+    "subtipo": "Combate",
+    "chatFlavor": "",
+    "origin": "",
+    "tags": [
+     "DB #227",
+     "Combate"
+    ],
+    "rolltags": [],
+    "automationtags": [],
+    "chatGif": ""
+   },
+   "_stats": {
+    "systemId": "tormenta20",
+    "systemVersion": "1.5.025",
+    "coreVersion": "13.344",
+    "createdTime": 1795920000000,
+    "modifiedTime": 1795920000000,
+    "lastModifiedBy": "t20builder000000",
+    "duplicateSource": null,
+    "exportSource": null,
+    "compendiumSource": null
+   }
+  },
+  {
+   "_id": "jVs7tRaUbxQb9H6n",
+   "name": "Especialista em Coberturas",
+   "type": "poder",
+   "img": "modules/classes-extras-t20/icons/poderes-combate-db.webp",
+   "effects": [
+    {
+     "_id": "qzge1FzR7p2vzZiU",
+     "name": "Cobertura Leve Aprimorada (+10 Defesa)",
+     "img": "modules/classes-extras-t20/icons/poderes-combate-db.webp",
+     "type": "base",
+     "system": {},
+     "origin": "Compendium.classes-extras-t20.poderes.Item.jVs7tRaUbxQb9H6n",
+     "tint": "#ffffff",
+     "flags": {
+      "tormenta20": {
+       "onuse": false,
+       "durationScene": true,
+       "self": false,
+       "attack": false,
+       "skill": false,
+       "ability": false,
+       "power": false,
+       "equipment": false,
+       "spell": false,
+       "consumable": false,
+       "items": "",
+       "aumenta": false,
+       "custo": ""
+      }
+     },
+     "duration": {
+      "startTime": null,
+      "combat": null,
+      "seconds": null,
+      "rounds": null,
+      "turns": null,
+      "startRound": null,
+      "startTurn": null
+     },
+     "disabled": true,
+     "changes": [
+      {
+       "key": "system.attributes.defesa.bonus",
+       "mode": 2,
+       "value": "10",
+       "priority": null
+      }
+     ],
+     "description": "",
+     "transfer": true,
+     "statuses": [],
+     "sort": 0,
+     "_stats": {
+      "coreVersion": "13.344",
+      "systemId": null,
+      "systemVersion": null,
+      "createdTime": null,
+      "modifiedTime": null,
+      "lastModifiedBy": null,
+      "compendiumSource": null,
+      "duplicateSource": null,
+      "exportSource": null
+     }
+    }
+   ],
+   "folder": "FdgaTidX0uCSmHmC",
+   "sort": 160,
+   "flags": {
+    "classes-extras-t20": {
+     "v015-db": true
+    }
+   },
+   "ownership": {
+    "default": 0
+   },
+   "system": {
+    "description": {
+     "value": "<p>O bônus que você recebe por <strong>cobertura leve</strong> muda para <strong>+10 na Defesa</strong> (em vez de +5).</p><p><strong>Pré-requisito:</strong> Treinado em Luta ou Pontaria.</p>",
+     "unidentified": ""
+    },
+    "source": "Dragão Brasil #227, p. 57-63",
+    "ativacao": {
+     "execucao": "passive",
+     "custo": 0,
+     "qtd": "",
+     "condicao": "",
+     "special": ""
+    },
+    "duracao": {
+     "value": 0,
+     "units": "",
+     "special": ""
+    },
+    "target": {
+     "value": null,
+     "width": null,
+     "units": "",
+     "type": ""
+    },
+    "range": {
+     "value": null,
+     "units": ""
+    },
+    "consume": {
+     "type": "",
+     "target": "",
+     "amount": null,
+     "mpMultiplier": false
+    },
+    "efeito": "",
+    "alcance": "none",
+    "alvo": "",
+    "area": "",
+    "resistencia": {
+     "pericia": "",
+     "atributo": "",
+     "bonus": 0,
+     "txt": ""
+    },
+    "rolls": [],
+    "tipo": "geral",
+    "subtipo": "Combate",
+    "chatFlavor": "",
+    "origin": "",
+    "tags": [
+     "DB #227",
+     "Combate"
+    ],
+    "rolltags": [],
+    "automationtags": [],
+    "chatGif": ""
+   },
+   "_stats": {
+    "systemId": "tormenta20",
+    "systemVersion": "1.5.025",
+    "coreVersion": "13.344",
+    "createdTime": 1795920000000,
+    "modifiedTime": 1795920000000,
+    "lastModifiedBy": "t20builder000000",
+    "duplicateSource": null,
+    "exportSource": null,
+    "compendiumSource": null
+   }
+  },
+  {
+   "_id": "kgQqFhbqPwzMampn",
+   "name": "Esquiva II",
+   "type": "poder",
+   "img": "modules/classes-extras-t20/icons/poderes-combate-db.webp",
+   "effects": [
+    {
+     "_id": "HNJfZgbWm4MpPbcW",
+     "name": "Esquiva II (+3 Defesa e Reflexos)",
+     "img": "modules/classes-extras-t20/icons/poderes-combate-db.webp",
+     "type": "base",
+     "system": {},
+     "origin": "Compendium.classes-extras-t20.poderes.Item.kgQqFhbqPwzMampn",
+     "tint": "#ffffff",
+     "flags": {
+      "tormenta20": {
+       "onuse": false,
+       "durationScene": false,
+       "self": false,
+       "attack": false,
+       "skill": false,
+       "ability": false,
+       "power": false,
+       "equipment": false,
+       "spell": false,
+       "consumable": false,
+       "items": "",
+       "aumenta": false,
+       "custo": ""
+      }
+     },
+     "duration": {
+      "startTime": null,
+      "combat": null,
+      "seconds": null,
+      "rounds": null,
+      "turns": null,
+      "startRound": null,
+      "startTurn": null
+     },
+     "disabled": false,
+     "changes": [
+      {
+       "key": "system.attributes.defesa.bonus",
+       "mode": 2,
+       "value": "3",
+       "priority": null
+      },
+      {
+       "key": "system.pericias.refl.bonus",
+       "mode": 2,
+       "value": "3",
+       "priority": null
+      }
+     ],
+     "description": "",
+     "transfer": true,
+     "statuses": [],
+     "sort": 0,
+     "_stats": {
+      "coreVersion": "13.344",
+      "systemId": null,
+      "systemVersion": null,
+      "createdTime": null,
+      "modifiedTime": null,
+      "lastModifiedBy": null,
+      "compendiumSource": null,
+      "duplicateSource": null,
+      "exportSource": null
+     }
+    }
+   ],
+   "folder": "FdgaTidX0uCSmHmC",
+   "sort": 170,
+   "flags": {
+    "classes-extras-t20": {
+     "v015-db": true
+    }
+   },
+   "ownership": {
+    "default": 0
+   },
+   "system": {
+    "description": {
+     "value": "<p>Você recebe <strong>+3 na Defesa e em Reflexos</strong> (para um total de +5 com Esquiva).</p><p><strong>Pré-requisito:</strong> Esquiva.</p>",
+     "unidentified": ""
+    },
+    "source": "Dragão Brasil #227, p. 57-63",
+    "ativacao": {
+     "execucao": "passive",
+     "custo": 0,
+     "qtd": "",
+     "condicao": "",
+     "special": ""
+    },
+    "duracao": {
+     "value": 0,
+     "units": "",
+     "special": ""
+    },
+    "target": {
+     "value": null,
+     "width": null,
+     "units": "",
+     "type": ""
+    },
+    "range": {
+     "value": null,
+     "units": ""
+    },
+    "consume": {
+     "type": "",
+     "target": "",
+     "amount": null,
+     "mpMultiplier": false
+    },
+    "efeito": "",
+    "alcance": "none",
+    "alvo": "",
+    "area": "",
+    "resistencia": {
+     "pericia": "",
+     "atributo": "",
+     "bonus": 0,
+     "txt": ""
+    },
+    "rolls": [],
+    "tipo": "geral",
+    "subtipo": "Combate",
+    "chatFlavor": "",
+    "origin": "",
+    "tags": [
+     "DB #227",
+     "Combate"
+    ],
+    "rolltags": [],
+    "automationtags": [],
+    "chatGif": ""
+   },
+   "_stats": {
+    "systemId": "tormenta20",
+    "systemVersion": "1.5.025",
+    "coreVersion": "13.344",
+    "createdTime": 1795920000000,
+    "modifiedTime": 1795920000000,
+    "lastModifiedBy": "t20builder000000",
+    "duplicateSource": null,
+    "exportSource": null,
+    "compendiumSource": null
+   }
+  },
+  {
+   "_id": "mcGxDlpP9b8RcPZ8",
+   "name": "Esquiva III",
+   "type": "poder",
+   "img": "modules/classes-extras-t20/icons/poderes-combate-db.webp",
+   "effects": [],
+   "folder": "FdgaTidX0uCSmHmC",
+   "sort": 180,
+   "flags": {
+    "classes-extras-t20": {
+     "v015-db": true
+    }
+   },
+   "ownership": {
+    "default": 0
+   },
+   "system": {
+    "description": {
+     "value": "<p>Quando sofre efeito com teste de Reflexos para metade do dano, não sofre dano algum se passar (Evasão; não funciona de armadura pesada ou imóvel).</p><p><strong>Pré-requisito:</strong> Esquiva II.</p>",
+     "unidentified": ""
+    },
+    "source": "Dragão Brasil #227, p. 57-63",
+    "ativacao": {
+     "execucao": "passive",
+     "custo": 0,
+     "qtd": "",
+     "condicao": "",
+     "special": ""
+    },
+    "duracao": {
+     "value": 0,
+     "units": "",
+     "special": ""
+    },
+    "target": {
+     "value": null,
+     "width": null,
+     "units": "",
+     "type": ""
+    },
+    "range": {
+     "value": null,
+     "units": ""
+    },
+    "consume": {
+     "type": "",
+     "target": "",
+     "amount": null,
+     "mpMultiplier": false
+    },
+    "efeito": "",
+    "alcance": "none",
+    "alvo": "",
+    "area": "",
+    "resistencia": {
+     "pericia": "",
+     "atributo": "",
+     "bonus": 0,
+     "txt": ""
+    },
+    "rolls": [],
+    "tipo": "geral",
+    "subtipo": "Combate",
+    "chatFlavor": "",
+    "origin": "",
+    "tags": [
+     "DB #227",
+     "Combate"
+    ],
+    "rolltags": [],
+    "automationtags": [],
+    "chatGif": ""
+   },
+   "_stats": {
+    "systemId": "tormenta20",
+    "systemVersion": "1.5.025",
+    "coreVersion": "13.344",
+    "createdTime": 1795920000000,
+    "modifiedTime": 1795920000000,
+    "lastModifiedBy": "t20builder000000",
+    "duplicateSource": null,
+    "exportSource": null,
+    "compendiumSource": null
+   }
+  },
+  {
+   "_id": "1Ne6cwkLvOBHDZb5",
+   "name": "Flechada com Rolamento",
+   "type": "poder",
+   "img": "modules/classes-extras-t20/icons/poderes-combate-db.webp",
+   "effects": [],
+   "folder": "FdgaTidX0uCSmHmC",
+   "sort": 190,
+   "flags": {
+    "classes-extras-t20": {
+     "v015-db": true
+    }
+   },
+   "ownership": {
+    "default": 0
+   },
+   "system": {
+    "description": {
+     "value": "<p>Ação padrão e <strong>2 PM</strong>: faz um ataque à distância com arco ou besta contra alvo corpo a corpo sem penalidade e rola para trás até <strong>6m</strong> como ação livre.</p><p><strong>Pré-requisito:</strong> Estilo de Disparo.</p>",
+     "unidentified": ""
+    },
+    "source": "Dragão Brasil #227, p. 57-63",
+    "ativacao": {
+     "execucao": "action",
+     "custo": 2,
+     "qtd": "",
+     "condicao": "",
+     "special": ""
+    },
+    "duracao": {
+     "value": 0,
+     "units": "",
+     "special": ""
+    },
+    "target": {
+     "value": null,
+     "width": null,
+     "units": "",
+     "type": ""
+    },
+    "range": {
+     "value": null,
+     "units": ""
+    },
+    "consume": {
+     "type": "",
+     "target": "",
+     "amount": null,
+     "mpMultiplier": false
+    },
+    "efeito": "",
+    "alcance": "none",
+    "alvo": "",
+    "area": "",
+    "resistencia": {
+     "pericia": "",
+     "atributo": "",
+     "bonus": 0,
+     "txt": ""
+    },
+    "rolls": [],
+    "tipo": "geral",
+    "subtipo": "Combate",
+    "chatFlavor": "",
+    "origin": "",
+    "tags": [
+     "DB #227",
+     "Combate"
+    ],
+    "rolltags": [],
+    "automationtags": [],
+    "chatGif": ""
+   },
+   "_stats": {
+    "systemId": "tormenta20",
+    "systemVersion": "1.5.025",
+    "coreVersion": "13.344",
+    "createdTime": 1795920000000,
+    "modifiedTime": 1795920000000,
+    "lastModifiedBy": "t20builder000000",
+    "duplicateSource": null,
+    "exportSource": null,
+    "compendiumSource": null
+   }
+  },
+  {
+   "_id": "JSWqBrtsT6ENt5b6",
+   "name": "Flechada de Impacto I",
+   "type": "poder",
+   "img": "modules/classes-extras-t20/icons/poderes-combate-db.webp",
+   "effects": [],
+   "folder": "FdgaTidX0uCSmHmC",
+   "sort": 200,
+   "flags": {
+    "classes-extras-t20": {
+     "v015-db": true
+    }
+   },
+   "ownership": {
+    "default": 0
+   },
+   "system": {
+    "description": {
+     "value": "<p>Ao atacar com arco ou besta, gaste <strong>2 PM</strong>: causa dano no alvo e em todas as criaturas num <strong>raio de 3m</strong> (Ref CD Des reduz à metade; pode mirar no chão sem rolar ataque).</p><p><strong>Pré-requisito:</strong> Estilo de Disparo.</p>",
+     "unidentified": ""
+    },
+    "source": "Dragão Brasil #227, p. 57-63",
+    "ativacao": {
+     "execucao": "passive",
+     "custo": 2,
+     "qtd": "",
+     "condicao": "",
+     "special": ""
+    },
+    "duracao": {
+     "value": 0,
+     "units": "",
+     "special": ""
+    },
+    "target": {
+     "value": null,
+     "width": null,
+     "units": "",
+     "type": ""
+    },
+    "range": {
+     "value": null,
+     "units": ""
+    },
+    "consume": {
+     "type": "",
+     "target": "",
+     "amount": null,
+     "mpMultiplier": false
+    },
+    "efeito": "",
+    "alcance": "none",
+    "alvo": "",
+    "area": "Raio de 3m",
+    "resistencia": {
+     "pericia": "refl",
+     "atributo": "des",
+     "bonus": 0,
+     "txt": "Reflexos reduz à metade"
+    },
+    "rolls": [],
+    "tipo": "geral",
+    "subtipo": "Combate",
+    "chatFlavor": "",
+    "origin": "",
+    "tags": [
+     "DB #227",
+     "Combate"
+    ],
+    "rolltags": [],
+    "automationtags": [],
+    "chatGif": ""
+   },
+   "_stats": {
+    "systemId": "tormenta20",
+    "systemVersion": "1.5.025",
+    "coreVersion": "13.344",
+    "createdTime": 1795920000000,
+    "modifiedTime": 1795920000000,
+    "lastModifiedBy": "t20builder000000",
+    "duplicateSource": null,
+    "exportSource": null,
+    "compendiumSource": null
+   }
+  },
+  {
+   "_id": "fO5dOqK5fk4gDh3e",
+   "name": "Flechada de Impacto II",
+   "type": "poder",
+   "img": "modules/classes-extras-t20/icons/poderes-combate-db.webp",
+   "effects": [],
+   "folder": "FdgaTidX0uCSmHmC",
+   "sort": 210,
+   "flags": {
+    "classes-extras-t20": {
+     "v015-db": true
+    }
+   },
+   "ownership": {
+    "default": 0
+   },
+   "system": {
+    "description": {
+     "value": "<p>Como Flechada de Impacto I, mas gasta <strong>3 PM</strong> e o raio aumenta para <strong>6m</strong>.</p><p><strong>Pré-requisito:</strong> Flechada de Impacto I.</p>",
+     "unidentified": ""
+    },
+    "source": "Dragão Brasil #227, p. 57-63",
+    "ativacao": {
+     "execucao": "passive",
+     "custo": 3,
+     "qtd": "",
+     "condicao": "",
+     "special": ""
+    },
+    "duracao": {
+     "value": 0,
+     "units": "",
+     "special": ""
+    },
+    "target": {
+     "value": null,
+     "width": null,
+     "units": "",
+     "type": ""
+    },
+    "range": {
+     "value": null,
+     "units": ""
+    },
+    "consume": {
+     "type": "",
+     "target": "",
+     "amount": null,
+     "mpMultiplier": false
+    },
+    "efeito": "",
+    "alcance": "none",
+    "alvo": "",
+    "area": "Raio de 6m",
+    "resistencia": {
+     "pericia": "refl",
+     "atributo": "des",
+     "bonus": 0,
+     "txt": "Reflexos reduz à metade"
+    },
+    "rolls": [],
+    "tipo": "geral",
+    "subtipo": "Combate",
+    "chatFlavor": "",
+    "origin": "",
+    "tags": [
+     "DB #227",
+     "Combate"
+    ],
+    "rolltags": [],
+    "automationtags": [],
+    "chatGif": ""
+   },
+   "_stats": {
+    "systemId": "tormenta20",
+    "systemVersion": "1.5.025",
+    "coreVersion": "13.344",
+    "createdTime": 1795920000000,
+    "modifiedTime": 1795920000000,
+    "lastModifiedBy": "t20builder000000",
+    "duplicateSource": null,
+    "exportSource": null,
+    "compendiumSource": null
+   }
+  },
+  {
+   "_id": "eTXAIjd64P0sWkxi",
+   "name": "Flechada de Impacto III",
+   "type": "poder",
+   "img": "modules/classes-extras-t20/icons/poderes-combate-db.webp",
+   "effects": [],
+   "folder": "FdgaTidX0uCSmHmC",
+   "sort": 220,
+   "flags": {
+    "classes-extras-t20": {
+     "v015-db": true
+    }
+   },
+   "ownership": {
+    "default": 0
+   },
+   "system": {
+    "description": {
+     "value": "<p>Como Flechada de Impacto I, mas gasta <strong>4 PM</strong> e o raio aumenta para <strong>9m</strong>.</p><p><strong>Pré-requisito:</strong> Flechada de Impacto II.</p>",
+     "unidentified": ""
+    },
+    "source": "Dragão Brasil #227, p. 57-63",
+    "ativacao": {
+     "execucao": "passive",
+     "custo": 4,
+     "qtd": "",
+     "condicao": "",
+     "special": ""
+    },
+    "duracao": {
+     "value": 0,
+     "units": "",
+     "special": ""
+    },
+    "target": {
+     "value": null,
+     "width": null,
+     "units": "",
+     "type": ""
+    },
+    "range": {
+     "value": null,
+     "units": ""
+    },
+    "consume": {
+     "type": "",
+     "target": "",
+     "amount": null,
+     "mpMultiplier": false
+    },
+    "efeito": "",
+    "alcance": "none",
+    "alvo": "",
+    "area": "Raio de 9m",
+    "resistencia": {
+     "pericia": "refl",
+     "atributo": "des",
+     "bonus": 0,
+     "txt": "Reflexos reduz à metade"
+    },
+    "rolls": [],
+    "tipo": "geral",
+    "subtipo": "Combate",
+    "chatFlavor": "",
+    "origin": "",
+    "tags": [
+     "DB #227",
+     "Combate"
+    ],
+    "rolltags": [],
+    "automationtags": [],
+    "chatGif": ""
+   },
+   "_stats": {
+    "systemId": "tormenta20",
+    "systemVersion": "1.5.025",
+    "coreVersion": "13.344",
+    "createdTime": 1795920000000,
+    "modifiedTime": 1795920000000,
+    "lastModifiedBy": "t20builder000000",
+    "duplicateSource": null,
+    "exportSource": null,
+    "compendiumSource": null
+   }
+  },
+  {
+   "_id": "3Rq5QeTennQPQYzc",
+   "name": "Flechada de Manobra I",
+   "type": "poder",
+   "img": "modules/classes-extras-t20/icons/poderes-combate-db.webp",
+   "effects": [
+    {
+     "_id": "1gA20Dc3bMwMzmmv",
+     "name": "Flechada de Manobra I (+2 manobra à distância)",
+     "img": "modules/classes-extras-t20/icons/poderes-combate-db.webp",
+     "type": "base",
+     "system": {},
+     "origin": "Compendium.classes-extras-t20.poderes.Item.3Rq5QeTennQPQYzc",
+     "tint": "#ffffff",
+     "flags": {
+      "tormenta20": {
+       "onuse": true,
+       "durationScene": false,
+       "self": false,
+       "attack": true,
+       "skill": false,
+       "ability": false,
+       "power": false,
+       "equipment": false,
+       "spell": false,
+       "consumable": false,
+       "items": "",
+       "aumenta": false,
+       "custo": ""
+      }
+     },
+     "duration": {
+      "startTime": null,
+      "combat": null,
+      "seconds": null,
+      "rounds": null,
+      "turns": null,
+      "startRound": null,
+      "startTurn": null
+     },
+     "disabled": true,
+     "changes": [
+      {
+       "key": "ataque",
+       "mode": 2,
+       "value": "2",
+       "priority": null
+      }
+     ],
+     "description": "",
+     "transfer": true,
+     "statuses": [],
+     "sort": 0,
+     "_stats": {
+      "coreVersion": "13.344",
+      "systemId": null,
+      "systemVersion": null,
+      "createdTime": null,
+      "modifiedTime": null,
+      "lastModifiedBy": null,
+      "compendiumSource": null,
+      "duplicateSource": null,
+      "exportSource": null
+     }
+    }
+   ],
+   "folder": "FdgaTidX0uCSmHmC",
+   "sort": 230,
+   "flags": {
+    "classes-extras-t20": {
+     "v015-db": true
+    }
+   },
+   "ownership": {
+    "default": 0
+   },
+   "system": {
+    "description": {
+     "value": "<p>Ao atacar com arco ou besta, pode realizar derrubar, desarmar, empurrar ou quebrar à distância com <strong>+2 no teste da manobra</strong>.</p><p><strong>Pré-requisito:</strong> Estilo de Disparo.</p>",
+     "unidentified": ""
+    },
+    "source": "Dragão Brasil #227, p. 57-63",
+    "ativacao": {
+     "execucao": "passive",
+     "custo": 0,
+     "qtd": "",
+     "condicao": "",
+     "special": ""
+    },
+    "duracao": {
+     "value": 0,
+     "units": "",
+     "special": ""
+    },
+    "target": {
+     "value": null,
+     "width": null,
+     "units": "",
+     "type": ""
+    },
+    "range": {
+     "value": null,
+     "units": ""
+    },
+    "consume": {
+     "type": "",
+     "target": "",
+     "amount": null,
+     "mpMultiplier": false
+    },
+    "efeito": "",
+    "alcance": "none",
+    "alvo": "",
+    "area": "",
+    "resistencia": {
+     "pericia": "",
+     "atributo": "",
+     "bonus": 0,
+     "txt": ""
+    },
+    "rolls": [],
+    "tipo": "geral",
+    "subtipo": "Combate",
+    "chatFlavor": "",
+    "origin": "",
+    "tags": [
+     "DB #227",
+     "Combate"
+    ],
+    "rolltags": [],
+    "automationtags": [],
+    "chatGif": ""
+   },
+   "_stats": {
+    "systemId": "tormenta20",
+    "systemVersion": "1.5.025",
+    "coreVersion": "13.344",
+    "createdTime": 1795920000000,
+    "modifiedTime": 1795920000000,
+    "lastModifiedBy": "t20builder000000",
+    "duplicateSource": null,
+    "exportSource": null,
+    "compendiumSource": null
+   }
+  },
+  {
+   "_id": "KeGZeQRZNQRhoNJZ",
+   "name": "Flechada de Manobra II",
+   "type": "poder",
+   "img": "modules/classes-extras-t20/icons/poderes-combate-db.webp",
+   "effects": [
+    {
+     "_id": "divg2MU9PSJgM3PS",
+     "name": "Flechada de Manobra II (+5 manobra à distância)",
+     "img": "modules/classes-extras-t20/icons/poderes-combate-db.webp",
+     "type": "base",
+     "system": {},
+     "origin": "Compendium.classes-extras-t20.poderes.Item.KeGZeQRZNQRhoNJZ",
+     "tint": "#ffffff",
+     "flags": {
+      "tormenta20": {
+       "onuse": true,
+       "durationScene": false,
+       "self": false,
+       "attack": true,
+       "skill": false,
+       "ability": false,
+       "power": false,
+       "equipment": false,
+       "spell": false,
+       "consumable": false,
+       "items": "",
+       "aumenta": false,
+       "custo": ""
+      }
+     },
+     "duration": {
+      "startTime": null,
+      "combat": null,
+      "seconds": null,
+      "rounds": null,
+      "turns": null,
+      "startRound": null,
+      "startTurn": null
+     },
+     "disabled": true,
+     "changes": [
+      {
+       "key": "ataque",
+       "mode": 2,
+       "value": "5",
+       "priority": null
+      }
+     ],
+     "description": "",
+     "transfer": true,
+     "statuses": [],
+     "sort": 0,
+     "_stats": {
+      "coreVersion": "13.344",
+      "systemId": null,
+      "systemVersion": null,
+      "createdTime": null,
+      "modifiedTime": null,
+      "lastModifiedBy": null,
+      "compendiumSource": null,
+      "duplicateSource": null,
+      "exportSource": null
+     }
+    }
+   ],
+   "folder": "FdgaTidX0uCSmHmC",
+   "sort": 240,
+   "flags": {
+    "classes-extras-t20": {
+     "v015-db": true
+    }
+   },
+   "ownership": {
+    "default": 0
+   },
+   "system": {
+    "description": {
+     "value": "<p>Como Flechada de Manobra I, mas o bônus na manobra aumenta para <strong>+5</strong>.</p><p><strong>Pré-requisito:</strong> Flechada de Manobra I.</p>",
+     "unidentified": ""
+    },
+    "source": "Dragão Brasil #227, p. 57-63",
+    "ativacao": {
+     "execucao": "passive",
+     "custo": 0,
+     "qtd": "",
+     "condicao": "",
+     "special": ""
+    },
+    "duracao": {
+     "value": 0,
+     "units": "",
+     "special": ""
+    },
+    "target": {
+     "value": null,
+     "width": null,
+     "units": "",
+     "type": ""
+    },
+    "range": {
+     "value": null,
+     "units": ""
+    },
+    "consume": {
+     "type": "",
+     "target": "",
+     "amount": null,
+     "mpMultiplier": false
+    },
+    "efeito": "",
+    "alcance": "none",
+    "alvo": "",
+    "area": "",
+    "resistencia": {
+     "pericia": "",
+     "atributo": "",
+     "bonus": 0,
+     "txt": ""
+    },
+    "rolls": [],
+    "tipo": "geral",
+    "subtipo": "Combate",
+    "chatFlavor": "",
+    "origin": "",
+    "tags": [
+     "DB #227",
+     "Combate"
+    ],
+    "rolltags": [],
+    "automationtags": [],
+    "chatGif": ""
+   },
+   "_stats": {
+    "systemId": "tormenta20",
+    "systemVersion": "1.5.025",
+    "coreVersion": "13.344",
+    "createdTime": 1795920000000,
+    "modifiedTime": 1795920000000,
+    "lastModifiedBy": "t20builder000000",
+    "duplicateSource": null,
+    "exportSource": null,
+    "compendiumSource": null
+   }
+  },
+  {
+   "_id": "1w5pKxWs8oyS7luI",
+   "name": "Flechada Precisa Distante I",
+   "type": "poder",
+   "img": "modules/classes-extras-t20/icons/poderes-combate-db.webp",
+   "effects": [
+    {
+     "_id": "D343ziUkZAEp7fHI",
+     "name": "Flechada Precisa Distante I (2 PM: +1 alcance, +1 margem)",
+     "img": "modules/classes-extras-t20/icons/poderes-combate-db.webp",
+     "type": "base",
+     "system": {},
+     "origin": "Compendium.classes-extras-t20.poderes.Item.1w5pKxWs8oyS7luI",
+     "tint": "#ffffff",
+     "flags": {
+      "tormenta20": {
+       "onuse": true,
+       "durationScene": false,
+       "self": false,
+       "attack": true,
+       "skill": false,
+       "ability": false,
+       "power": false,
+       "equipment": false,
+       "spell": false,
+       "consumable": false,
+       "items": "",
+       "aumenta": false,
+       "custo": "2"
+      }
+     },
+     "duration": {
+      "startTime": null,
+      "combat": null,
+      "seconds": null,
+      "rounds": null,
+      "turns": null,
+      "startRound": null,
+      "startTurn": null
+     },
+     "disabled": true,
+     "changes": [
+      {
+       "key": "criticoM",
+       "mode": 2,
+       "value": "-1",
+       "priority": null
+      }
+     ],
+     "description": "",
+     "transfer": true,
+     "statuses": [],
+     "sort": 0,
+     "_stats": {
+      "coreVersion": "13.344",
+      "systemId": null,
+      "systemVersion": null,
+      "createdTime": null,
+      "modifiedTime": null,
+      "lastModifiedBy": null,
+      "compendiumSource": null,
+      "duplicateSource": null,
+      "exportSource": null
+     }
+    }
+   ],
+   "folder": "FdgaTidX0uCSmHmC",
+   "sort": 250,
+   "flags": {
+    "classes-extras-t20": {
+     "v015-db": true
+    }
+   },
+   "ownership": {
+    "default": 0
+   },
+   "system": {
+    "description": {
+     "value": "<p>Ao atacar com arco ou besta, gaste <strong>2 PM</strong> para aumentar o alcance em <strong>1 passo</strong> e a margem de ameaça em <strong>+1</strong>.</p><p><strong>Pré-requisito:</strong> Estilo de Disparo.</p>",
+     "unidentified": ""
+    },
+    "source": "Dragão Brasil #227, p. 57-63",
+    "ativacao": {
+     "execucao": "passive",
+     "custo": 0,
+     "qtd": "",
+     "condicao": "",
+     "special": ""
+    },
+    "duracao": {
+     "value": 0,
+     "units": "",
+     "special": ""
+    },
+    "target": {
+     "value": null,
+     "width": null,
+     "units": "",
+     "type": ""
+    },
+    "range": {
+     "value": null,
+     "units": ""
+    },
+    "consume": {
+     "type": "",
+     "target": "",
+     "amount": null,
+     "mpMultiplier": false
+    },
+    "efeito": "",
+    "alcance": "none",
+    "alvo": "",
+    "area": "",
+    "resistencia": {
+     "pericia": "",
+     "atributo": "",
+     "bonus": 0,
+     "txt": ""
+    },
+    "rolls": [],
+    "tipo": "geral",
+    "subtipo": "Combate",
+    "chatFlavor": "",
+    "origin": "",
+    "tags": [
+     "DB #227",
+     "Combate"
+    ],
+    "rolltags": [],
+    "automationtags": [],
+    "chatGif": ""
+   },
+   "_stats": {
+    "systemId": "tormenta20",
+    "systemVersion": "1.5.025",
+    "coreVersion": "13.344",
+    "createdTime": 1795920000000,
+    "modifiedTime": 1795920000000,
+    "lastModifiedBy": "t20builder000000",
+    "duplicateSource": null,
+    "exportSource": null,
+    "compendiumSource": null
+   }
+  },
+  {
+   "_id": "o3XUKdvtPhOibJE6",
+   "name": "Flechada Precisa Distante II",
+   "type": "poder",
+   "img": "modules/classes-extras-t20/icons/poderes-combate-db.webp",
+   "effects": [
+    {
+     "_id": "nHcRqApdKtln5dSs",
+     "name": "Flechada Precisa Distante II (3 PM: +2 alcance, +2 margem)",
+     "img": "modules/classes-extras-t20/icons/poderes-combate-db.webp",
+     "type": "base",
+     "system": {},
+     "origin": "Compendium.classes-extras-t20.poderes.Item.o3XUKdvtPhOibJE6",
+     "tint": "#ffffff",
+     "flags": {
+      "tormenta20": {
+       "onuse": true,
+       "durationScene": false,
+       "self": false,
+       "attack": true,
+       "skill": false,
+       "ability": false,
+       "power": false,
+       "equipment": false,
+       "spell": false,
+       "consumable": false,
+       "items": "",
+       "aumenta": false,
+       "custo": "3"
+      }
+     },
+     "duration": {
+      "startTime": null,
+      "combat": null,
+      "seconds": null,
+      "rounds": null,
+      "turns": null,
+      "startRound": null,
+      "startTurn": null
+     },
+     "disabled": true,
+     "changes": [
+      {
+       "key": "criticoM",
+       "mode": 2,
+       "value": "-2",
+       "priority": null
+      }
+     ],
+     "description": "",
+     "transfer": true,
+     "statuses": [],
+     "sort": 0,
+     "_stats": {
+      "coreVersion": "13.344",
+      "systemId": null,
+      "systemVersion": null,
+      "createdTime": null,
+      "modifiedTime": null,
+      "lastModifiedBy": null,
+      "compendiumSource": null,
+      "duplicateSource": null,
+      "exportSource": null
+     }
+    }
+   ],
+   "folder": "FdgaTidX0uCSmHmC",
+   "sort": 260,
+   "flags": {
+    "classes-extras-t20": {
+     "v015-db": true
+    }
+   },
+   "ownership": {
+    "default": 0
+   },
+   "system": {
+    "description": {
+     "value": "<p>Ao atacar com arco ou besta, gaste <strong>3 PM</strong> para aumentar o alcance em <strong>2 passos</strong> e a margem de ameaça em <strong>+2</strong>.</p><p><strong>Pré-requisito:</strong> Flechada Precisa Distante I.</p>",
+     "unidentified": ""
+    },
+    "source": "Dragão Brasil #227, p. 57-63",
+    "ativacao": {
+     "execucao": "passive",
+     "custo": 0,
+     "qtd": "",
+     "condicao": "",
+     "special": ""
+    },
+    "duracao": {
+     "value": 0,
+     "units": "",
+     "special": ""
+    },
+    "target": {
+     "value": null,
+     "width": null,
+     "units": "",
+     "type": ""
+    },
+    "range": {
+     "value": null,
+     "units": ""
+    },
+    "consume": {
+     "type": "",
+     "target": "",
+     "amount": null,
+     "mpMultiplier": false
+    },
+    "efeito": "",
+    "alcance": "none",
+    "alvo": "",
+    "area": "",
+    "resistencia": {
+     "pericia": "",
+     "atributo": "",
+     "bonus": 0,
+     "txt": ""
+    },
+    "rolls": [],
+    "tipo": "geral",
+    "subtipo": "Combate",
+    "chatFlavor": "",
+    "origin": "",
+    "tags": [
+     "DB #227",
+     "Combate"
+    ],
+    "rolltags": [],
+    "automationtags": [],
+    "chatGif": ""
+   },
+   "_stats": {
+    "systemId": "tormenta20",
+    "systemVersion": "1.5.025",
+    "coreVersion": "13.344",
+    "createdTime": 1795920000000,
+    "modifiedTime": 1795920000000,
+    "lastModifiedBy": "t20builder000000",
+    "duplicateSource": null,
+    "exportSource": null,
+    "compendiumSource": null
+   }
+  },
+  {
+   "_id": "93v68MvKvgkRWHAr",
+   "name": "Flechada Precisa Distante III",
+   "type": "poder",
+   "img": "modules/classes-extras-t20/icons/poderes-combate-db.webp",
+   "effects": [
+    {
+     "_id": "krGbPRF9spp77mQx",
+     "name": "Flechada Precisa Distante III (4 PM: +3 alcance, +3 margem)",
+     "img": "modules/classes-extras-t20/icons/poderes-combate-db.webp",
+     "type": "base",
+     "system": {},
+     "origin": "Compendium.classes-extras-t20.poderes.Item.93v68MvKvgkRWHAr",
+     "tint": "#ffffff",
+     "flags": {
+      "tormenta20": {
+       "onuse": true,
+       "durationScene": false,
+       "self": false,
+       "attack": true,
+       "skill": false,
+       "ability": false,
+       "power": false,
+       "equipment": false,
+       "spell": false,
+       "consumable": false,
+       "items": "",
+       "aumenta": false,
+       "custo": "4"
+      }
+     },
+     "duration": {
+      "startTime": null,
+      "combat": null,
+      "seconds": null,
+      "rounds": null,
+      "turns": null,
+      "startRound": null,
+      "startTurn": null
+     },
+     "disabled": true,
+     "changes": [
+      {
+       "key": "criticoM",
+       "mode": 2,
+       "value": "-3",
+       "priority": null
+      }
+     ],
+     "description": "",
+     "transfer": true,
+     "statuses": [],
+     "sort": 0,
+     "_stats": {
+      "coreVersion": "13.344",
+      "systemId": null,
+      "systemVersion": null,
+      "createdTime": null,
+      "modifiedTime": null,
+      "lastModifiedBy": null,
+      "compendiumSource": null,
+      "duplicateSource": null,
+      "exportSource": null
+     }
+    }
+   ],
+   "folder": "FdgaTidX0uCSmHmC",
+   "sort": 270,
+   "flags": {
+    "classes-extras-t20": {
+     "v015-db": true
+    }
+   },
+   "ownership": {
+    "default": 0
+   },
+   "system": {
+    "description": {
+     "value": "<p>Ao atacar com arco ou besta, gaste <strong>4 PM</strong> para aumentar o alcance em <strong>3 passos</strong> e a margem de ameaça em <strong>+3</strong>.</p><p><strong>Pré-requisito:</strong> Flechada Precisa Distante II.</p>",
+     "unidentified": ""
+    },
+    "source": "Dragão Brasil #227, p. 57-63",
+    "ativacao": {
+     "execucao": "passive",
+     "custo": 0,
+     "qtd": "",
+     "condicao": "",
+     "special": ""
+    },
+    "duracao": {
+     "value": 0,
+     "units": "",
+     "special": ""
+    },
+    "target": {
+     "value": null,
+     "width": null,
+     "units": "",
+     "type": ""
+    },
+    "range": {
+     "value": null,
+     "units": ""
+    },
+    "consume": {
+     "type": "",
+     "target": "",
+     "amount": null,
+     "mpMultiplier": false
+    },
+    "efeito": "",
+    "alcance": "none",
+    "alvo": "",
+    "area": "",
+    "resistencia": {
+     "pericia": "",
+     "atributo": "",
+     "bonus": 0,
+     "txt": ""
+    },
+    "rolls": [],
+    "tipo": "geral",
+    "subtipo": "Combate",
+    "chatFlavor": "",
+    "origin": "",
+    "tags": [
+     "DB #227",
+     "Combate"
+    ],
+    "rolltags": [],
+    "automationtags": [],
+    "chatGif": ""
+   },
+   "_stats": {
+    "systemId": "tormenta20",
+    "systemVersion": "1.5.025",
+    "coreVersion": "13.344",
+    "createdTime": 1795920000000,
+    "modifiedTime": 1795920000000,
+    "lastModifiedBy": "t20builder000000",
+    "duplicateSource": null,
+    "exportSource": null,
+    "compendiumSource": null
+   }
+  },
+  {
+   "_id": "IKwFUkBY9h4Ibege",
+   "name": "Ginete de Guerra",
+   "type": "poder",
+   "img": "modules/classes-extras-t20/icons/poderes-combate-db.webp",
+   "effects": [],
+   "folder": "FdgaTidX0uCSmHmC",
+   "sort": 280,
+   "flags": {
+    "classes-extras-t20": {
+     "v015-db": true
+    }
+   },
+   "ownership": {
+    "default": 0
+   },
+   "system": {
+    "description": {
+     "value": "<p>Quando montado em criatura treinada para combate, além dos benefícios de montaria, ela fornece os benefícios de um parceiro <strong>combatente, fortão ou guardião</strong> no mesmo nível da montaria.</p><p><strong>Pré-requisito:</strong> Ginete.</p>",
+     "unidentified": ""
+    },
+    "source": "Dragão Brasil #227, p. 57-63",
+    "ativacao": {
+     "execucao": "passive",
+     "custo": 0,
+     "qtd": "",
+     "condicao": "",
+     "special": ""
+    },
+    "duracao": {
+     "value": 0,
+     "units": "",
+     "special": ""
+    },
+    "target": {
+     "value": null,
+     "width": null,
+     "units": "",
+     "type": ""
+    },
+    "range": {
+     "value": null,
+     "units": ""
+    },
+    "consume": {
+     "type": "",
+     "target": "",
+     "amount": null,
+     "mpMultiplier": false
+    },
+    "efeito": "",
+    "alcance": "none",
+    "alvo": "",
+    "area": "",
+    "resistencia": {
+     "pericia": "",
+     "atributo": "",
+     "bonus": 0,
+     "txt": ""
+    },
+    "rolls": [],
+    "tipo": "geral",
+    "subtipo": "Combate",
+    "chatFlavor": "",
+    "origin": "",
+    "tags": [
+     "DB #227",
+     "Combate"
+    ],
+    "rolltags": [],
+    "automationtags": [],
+    "chatGif": ""
+   },
+   "_stats": {
+    "systemId": "tormenta20",
+    "systemVersion": "1.5.025",
+    "coreVersion": "13.344",
+    "createdTime": 1795920000000,
+    "modifiedTime": 1795920000000,
+    "lastModifiedBy": "t20builder000000",
+    "duplicateSource": null,
+    "exportSource": null,
+    "compendiumSource": null
+   }
+  },
+  {
+   "_id": "6xX68N1LEjuNvz4V",
+   "name": "Golpe Aéreo I",
+   "type": "poder",
+   "img": "modules/classes-extras-t20/icons/poderes-combate-db.webp",
+   "effects": [
+    {
+     "_id": "QbgPIeXTzUA4P8wn",
+     "name": "Golpe Aéreo (+2 ataque — posição elevada)",
+     "img": "modules/classes-extras-t20/icons/poderes-combate-db.webp",
+     "type": "base",
+     "system": {},
+     "origin": "Compendium.classes-extras-t20.poderes.Item.6xX68N1LEjuNvz4V",
+     "tint": "#ffffff",
+     "flags": {
+      "tormenta20": {
+       "onuse": true,
+       "durationScene": false,
+       "self": false,
+       "attack": true,
+       "skill": false,
+       "ability": false,
+       "power": false,
+       "equipment": false,
+       "spell": false,
+       "consumable": false,
+       "items": "",
+       "aumenta": false,
+       "custo": ""
+      }
+     },
+     "duration": {
+      "startTime": null,
+      "combat": null,
+      "seconds": null,
+      "rounds": null,
+      "turns": null,
+      "startRound": null,
+      "startTurn": null
+     },
+     "disabled": true,
+     "changes": [
+      {
+       "key": "ataque",
+       "mode": 2,
+       "value": "2",
+       "priority": null
+      }
+     ],
+     "description": "",
+     "transfer": true,
+     "statuses": [],
+     "sort": 0,
+     "_stats": {
+      "coreVersion": "13.344",
+      "systemId": null,
+      "systemVersion": null,
+      "createdTime": null,
+      "modifiedTime": null,
+      "lastModifiedBy": null,
+      "compendiumSource": null,
+      "duplicateSource": null,
+      "exportSource": null
+     }
+    }
+   ],
+   "folder": "FdgaTidX0uCSmHmC",
+   "sort": 290,
+   "flags": {
+    "classes-extras-t20": {
+     "v015-db": true
+    }
+   },
+   "ownership": {
+    "default": 0
+   },
+   "system": {
+    "description": {
+     "value": "<p>1/rodada, ação padrão para atacar corpo a corpo com um salto, recebendo posição elevada (<strong>+2 ataque</strong>; alvos até 1 tamanho acima).</p><p><strong>Pré-requisito:</strong> Treinado em Luta.</p>",
+     "unidentified": ""
+    },
+    "source": "Dragão Brasil #227, p. 57-63",
+    "ativacao": {
+     "execucao": "action",
+     "custo": 0,
+     "qtd": "",
+     "condicao": "",
+     "special": ""
+    },
+    "duracao": {
+     "value": 0,
+     "units": "",
+     "special": ""
+    },
+    "target": {
+     "value": null,
+     "width": null,
+     "units": "",
+     "type": ""
+    },
+    "range": {
+     "value": null,
+     "units": ""
+    },
+    "consume": {
+     "type": "",
+     "target": "",
+     "amount": null,
+     "mpMultiplier": false
+    },
+    "efeito": "",
+    "alcance": "none",
+    "alvo": "",
+    "area": "",
+    "resistencia": {
+     "pericia": "",
+     "atributo": "",
+     "bonus": 0,
+     "txt": ""
+    },
+    "rolls": [],
+    "tipo": "geral",
+    "subtipo": "Combate",
+    "chatFlavor": "",
+    "origin": "",
+    "tags": [
+     "DB #227",
+     "Combate"
+    ],
+    "rolltags": [],
+    "automationtags": [],
+    "chatGif": ""
+   },
+   "_stats": {
+    "systemId": "tormenta20",
+    "systemVersion": "1.5.025",
+    "coreVersion": "13.344",
+    "createdTime": 1795920000000,
+    "modifiedTime": 1795920000000,
+    "lastModifiedBy": "t20builder000000",
+    "duplicateSource": null,
+    "exportSource": null,
+    "compendiumSource": null
+   }
+  },
+  {
+   "_id": "sMnjJLru6qOvBXdQ",
+   "name": "Golpe Aéreo II",
+   "type": "poder",
+   "img": "modules/classes-extras-t20/icons/poderes-combate-db.webp",
+   "effects": [],
+   "folder": "FdgaTidX0uCSmHmC",
+   "sort": 300,
+   "flags": {
+    "classes-extras-t20": {
+     "v015-db": true
+    }
+   },
+   "ownership": {
+    "default": 0
+   },
+   "system": {
+    "description": {
+     "value": "<p>Como Golpe Aéreo I; se acertar, pode gastar <strong>2 PM</strong> para elevar e derrubar o alvo (<strong>+2d6 impacto</strong> por queda e fica <em>caído</em>).</p><p><strong>Pré-requisito:</strong> Golpe Aéreo I.</p>",
+     "unidentified": ""
+    },
+    "source": "Dragão Brasil #227, p. 57-63",
+    "ativacao": {
+     "execucao": "action",
+     "custo": 2,
+     "qtd": "",
+     "condicao": "",
+     "special": ""
+    },
+    "duracao": {
+     "value": 0,
+     "units": "",
+     "special": ""
+    },
+    "target": {
+     "value": null,
+     "width": null,
+     "units": "",
+     "type": ""
+    },
+    "range": {
+     "value": null,
+     "units": ""
+    },
+    "consume": {
+     "type": "",
+     "target": "",
+     "amount": null,
+     "mpMultiplier": false
+    },
+    "efeito": "",
+    "alcance": "none",
+    "alvo": "",
+    "area": "",
+    "resistencia": {
+     "pericia": "",
+     "atributo": "",
+     "bonus": 0,
+     "txt": ""
+    },
+    "rolls": [
+     {
+      "name": "Dano de Queda",
+      "key": "dano0",
+      "type": "dano",
+      "parts": [
+       [
+        "2d6",
+        "impacto",
+        ""
+       ]
+      ],
+      "adaptavel": "",
+      "versatil": ""
+     }
+    ],
+    "tipo": "geral",
+    "subtipo": "Combate",
+    "chatFlavor": "",
+    "origin": "",
+    "tags": [
+     "DB #227",
+     "Combate"
+    ],
+    "rolltags": [],
+    "automationtags": [],
+    "chatGif": ""
+   },
+   "_stats": {
+    "systemId": "tormenta20",
+    "systemVersion": "1.5.025",
+    "coreVersion": "13.344",
+    "createdTime": 1795920000000,
+    "modifiedTime": 1795920000000,
+    "lastModifiedBy": "t20builder000000",
+    "duplicateSource": null,
+    "exportSource": null,
+    "compendiumSource": null
+   }
+  },
+  {
+   "_id": "bILxlDT5Jf5JUtZ2",
+   "name": "Golpe Aéreo III",
+   "type": "poder",
+   "img": "modules/classes-extras-t20/icons/poderes-combate-db.webp",
+   "effects": [],
+   "folder": "FdgaTidX0uCSmHmC",
+   "sort": 310,
+   "flags": {
+    "classes-extras-t20": {
+     "v015-db": true
+    }
+   },
+   "ownership": {
+    "default": 0
+   },
+   "system": {
+    "description": {
+     "value": "<p>Como Golpe Aéreo I; se acertar, pode gastar <strong>3 PM</strong> para elevar o alvo e atirá-lo ao chão com um <strong>ataque corpo a corpo adicional</strong> + <strong>2d6 impacto</strong> e fica <em>caído</em>.</p><p><strong>Pré-requisito:</strong> Golpe Aéreo II.</p>",
+     "unidentified": ""
+    },
+    "source": "Dragão Brasil #227, p. 57-63",
+    "ativacao": {
+     "execucao": "action",
+     "custo": 3,
+     "qtd": "",
+     "condicao": "",
+     "special": ""
+    },
+    "duracao": {
+     "value": 0,
+     "units": "",
+     "special": ""
+    },
+    "target": {
+     "value": null,
+     "width": null,
+     "units": "",
+     "type": ""
+    },
+    "range": {
+     "value": null,
+     "units": ""
+    },
+    "consume": {
+     "type": "",
+     "target": "",
+     "amount": null,
+     "mpMultiplier": false
+    },
+    "efeito": "",
+    "alcance": "none",
+    "alvo": "",
+    "area": "",
+    "resistencia": {
+     "pericia": "",
+     "atributo": "",
+     "bonus": 0,
+     "txt": ""
+    },
+    "rolls": [
+     {
+      "name": "Dano de Queda",
+      "key": "dano0",
+      "type": "dano",
+      "parts": [
+       [
+        "2d6",
+        "impacto",
+        ""
+       ]
+      ],
+      "adaptavel": "",
+      "versatil": ""
+     }
+    ],
+    "tipo": "geral",
+    "subtipo": "Combate",
+    "chatFlavor": "",
+    "origin": "",
+    "tags": [
+     "DB #227",
+     "Combate"
+    ],
+    "rolltags": [],
+    "automationtags": [],
+    "chatGif": ""
+   },
+   "_stats": {
+    "systemId": "tormenta20",
+    "systemVersion": "1.5.025",
+    "coreVersion": "13.344",
+    "createdTime": 1795920000000,
+    "modifiedTime": 1795920000000,
+    "lastModifiedBy": "t20builder000000",
+    "duplicateSource": null,
+    "exportSource": null,
+    "compendiumSource": null
+   }
+  },
+  {
+   "_id": "PKkf4VJB4W4ACZcv",
+   "name": "Golpe Poderoso Explosivo I",
+   "type": "poder",
+   "img": "modules/classes-extras-t20/icons/poderes-combate-db.webp",
+   "effects": [],
+   "folder": "FdgaTidX0uCSmHmC",
+   "sort": 320,
+   "flags": {
+    "classes-extras-t20": {
+     "v015-db": true
+    }
+   },
+   "ownership": {
+    "default": 0
+   },
+   "system": {
+    "description": {
+     "value": "<p>Ao atacar corpo a corpo com arma de duas mãos, gaste <strong>2 PM</strong>: causa dano no alvo e em todas as criaturas num <strong>raio de 3m</strong> (exceto você; Ref CD For reduz à metade; pode atacar um ponto).</p><p><strong>Pré-requisito:</strong> Ataque Poderoso II.</p>",
+     "unidentified": ""
+    },
+    "source": "Dragão Brasil #227, p. 57-63",
+    "ativacao": {
+     "execucao": "passive",
+     "custo": 2,
+     "qtd": "",
+     "condicao": "",
+     "special": ""
+    },
+    "duracao": {
+     "value": 0,
+     "units": "",
+     "special": ""
+    },
+    "target": {
+     "value": null,
+     "width": null,
+     "units": "",
+     "type": ""
+    },
+    "range": {
+     "value": null,
+     "units": ""
+    },
+    "consume": {
+     "type": "",
+     "target": "",
+     "amount": null,
+     "mpMultiplier": false
+    },
+    "efeito": "",
+    "alcance": "none",
+    "alvo": "",
+    "area": "Raio de 3m",
+    "resistencia": {
+     "pericia": "refl",
+     "atributo": "for",
+     "bonus": 0,
+     "txt": "Reflexos reduz à metade"
+    },
+    "rolls": [],
+    "tipo": "geral",
+    "subtipo": "Combate",
+    "chatFlavor": "",
+    "origin": "",
+    "tags": [
+     "DB #227",
+     "Combate"
+    ],
+    "rolltags": [],
+    "automationtags": [],
+    "chatGif": ""
+   },
+   "_stats": {
+    "systemId": "tormenta20",
+    "systemVersion": "1.5.025",
+    "coreVersion": "13.344",
+    "createdTime": 1795920000000,
+    "modifiedTime": 1795920000000,
+    "lastModifiedBy": "t20builder000000",
+    "duplicateSource": null,
+    "exportSource": null,
+    "compendiumSource": null
+   }
+  },
+  {
+   "_id": "X3oohxFZscZxFen4",
+   "name": "Golpe Poderoso Explosivo II",
+   "type": "poder",
+   "img": "modules/classes-extras-t20/icons/poderes-combate-db.webp",
+   "effects": [],
+   "folder": "FdgaTidX0uCSmHmC",
+   "sort": 330,
+   "flags": {
+    "classes-extras-t20": {
+     "v015-db": true
+    }
+   },
+   "ownership": {
+    "default": 0
+   },
+   "system": {
+    "description": {
+     "value": "<p>Como Golpe Poderoso Explosivo I, mas gasta <strong>3 PM</strong> e o raio aumenta para <strong>6m</strong>.</p><p><strong>Pré-requisito:</strong> Golpe Poderoso Explosivo I.</p>",
+     "unidentified": ""
+    },
+    "source": "Dragão Brasil #227, p. 57-63",
+    "ativacao": {
+     "execucao": "passive",
+     "custo": 3,
+     "qtd": "",
+     "condicao": "",
+     "special": ""
+    },
+    "duracao": {
+     "value": 0,
+     "units": "",
+     "special": ""
+    },
+    "target": {
+     "value": null,
+     "width": null,
+     "units": "",
+     "type": ""
+    },
+    "range": {
+     "value": null,
+     "units": ""
+    },
+    "consume": {
+     "type": "",
+     "target": "",
+     "amount": null,
+     "mpMultiplier": false
+    },
+    "efeito": "",
+    "alcance": "none",
+    "alvo": "",
+    "area": "Raio de 6m",
+    "resistencia": {
+     "pericia": "refl",
+     "atributo": "for",
+     "bonus": 0,
+     "txt": "Reflexos reduz à metade"
+    },
+    "rolls": [],
+    "tipo": "geral",
+    "subtipo": "Combate",
+    "chatFlavor": "",
+    "origin": "",
+    "tags": [
+     "DB #227",
+     "Combate"
+    ],
+    "rolltags": [],
+    "automationtags": [],
+    "chatGif": ""
+   },
+   "_stats": {
+    "systemId": "tormenta20",
+    "systemVersion": "1.5.025",
+    "coreVersion": "13.344",
+    "createdTime": 1795920000000,
+    "modifiedTime": 1795920000000,
+    "lastModifiedBy": "t20builder000000",
+    "duplicateSource": null,
+    "exportSource": null,
+    "compendiumSource": null
+   }
+  },
+  {
+   "_id": "mvXWAo3hIGKyOhgZ",
+   "name": "Golpear e Correr",
+   "type": "poder",
+   "img": "modules/classes-extras-t20/icons/poderes-combate-db.webp",
+   "effects": [],
+   "folder": "FdgaTidX0uCSmHmC",
+   "sort": 340,
+   "flags": {
+    "classes-extras-t20": {
+     "v015-db": true
+    }
+   },
+   "ownership": {
+    "default": 0
+   },
+   "system": {
+    "description": {
+     "value": "<p>Após fazer um <em>Ataque Furtivo</em>, você pode gastar <strong>2 PM</strong> para fazer uma ação de movimento, mas apenas para se deslocar.</p><p><strong>Pré-requisito:</strong> Ataque Furtivo.</p>",
+     "unidentified": ""
+    },
+    "source": "Dragão Brasil #227, p. 57-63",
+    "ativacao": {
+     "execucao": "free",
+     "custo": 2,
+     "qtd": "",
+     "condicao": "",
+     "special": ""
+    },
+    "duracao": {
+     "value": 0,
+     "units": "",
+     "special": ""
+    },
+    "target": {
+     "value": null,
+     "width": null,
+     "units": "",
+     "type": ""
+    },
+    "range": {
+     "value": null,
+     "units": ""
+    },
+    "consume": {
+     "type": "",
+     "target": "",
+     "amount": null,
+     "mpMultiplier": false
+    },
+    "efeito": "",
+    "alcance": "none",
+    "alvo": "",
+    "area": "",
+    "resistencia": {
+     "pericia": "",
+     "atributo": "",
+     "bonus": 0,
+     "txt": ""
+    },
+    "rolls": [],
+    "tipo": "geral",
+    "subtipo": "Combate",
+    "chatFlavor": "",
+    "origin": "",
+    "tags": [
+     "DB #227",
+     "Combate"
+    ],
+    "rolltags": [],
+    "automationtags": [],
+    "chatGif": ""
+   },
+   "_stats": {
+    "systemId": "tormenta20",
+    "systemVersion": "1.5.025",
+    "coreVersion": "13.344",
+    "createdTime": 1795920000000,
+    "modifiedTime": 1795920000000,
+    "lastModifiedBy": "t20builder000000",
+    "duplicateSource": null,
+    "exportSource": null,
+    "compendiumSource": null
+   }
+  },
+  {
+   "_id": "gBtnP1iYDdBYu7Sy",
+   "name": "Retomar Fôlego",
+   "type": "poder",
+   "img": "modules/classes-extras-t20/icons/poderes-combate-db.webp",
+   "effects": [
+    {
+     "_id": "Nnd3zVXqw8IQTqc0",
+     "name": "+2 PM: +1d8+1 PV adicionais",
+     "img": "modules/classes-extras-t20/icons/poderes-combate-db.webp",
+     "type": "base",
+     "system": {},
+     "origin": "Compendium.classes-extras-t20.poderes.Item.gBtnP1iYDdBYu7Sy",
+     "tint": "#ffffff",
+     "flags": {
+      "tormenta20": {
+       "onuse": true,
+       "durationScene": false,
+       "self": true,
+       "attack": false,
+       "skill": false,
+       "ability": false,
+       "power": false,
+       "equipment": false,
+       "spell": false,
+       "consumable": false,
+       "items": "",
+       "aumenta": true,
+       "custo": "2"
+      }
+     },
+     "duration": {
+      "startTime": null,
+      "combat": null,
+      "seconds": null,
+      "rounds": null,
+      "turns": null,
+      "startRound": null,
+      "startTurn": null
+     },
+     "disabled": true,
+     "changes": [
+      {
+       "key": "formula",
+       "mode": 2,
+       "value": "1d8+1",
+       "priority": null
+      }
+     ],
+     "description": "",
+     "transfer": true,
+     "statuses": [],
+     "sort": 0,
+     "_stats": {
+      "coreVersion": "13.344",
+      "systemId": null,
+      "systemVersion": null,
+      "createdTime": null,
+      "modifiedTime": null,
+      "lastModifiedBy": null,
+      "compendiumSource": null,
+      "duplicateSource": null,
+      "exportSource": null
+     }
+    }
+   ],
+   "folder": "FdgaTidX0uCSmHmC",
+   "sort": 350,
+   "flags": {
+    "classes-extras-t20": {
+     "v015-db": true
+    }
+   },
+   "ownership": {
+    "default": 0
+   },
+   "system": {
+    "description": {
+     "value": "<p>Você pode gastar pontos de mana para recuperar pontos de vida na proporção de <strong>2 PM para cada 1d8+1 PV</strong> recuperados.</p><p><strong>Pré-requisito:</strong> Treinado em Luta.</p>",
+     "unidentified": ""
+    },
+    "source": "Dragão Brasil #227, p. 57-63",
+    "ativacao": {
+     "execucao": "action",
+     "custo": 2,
+     "qtd": "",
+     "condicao": "",
+     "special": ""
+    },
+    "duracao": {
+     "value": 0,
+     "units": "",
+     "special": ""
+    },
+    "target": {
+     "value": null,
+     "width": null,
+     "units": "",
+     "type": ""
+    },
+    "range": {
+     "value": null,
+     "units": ""
+    },
+    "consume": {
+     "type": "",
+     "target": "",
+     "amount": null,
+     "mpMultiplier": false
+    },
+    "efeito": "",
+    "alcance": "none",
+    "alvo": "",
+    "area": "",
+    "resistencia": {
+     "pericia": "",
+     "atributo": "",
+     "bonus": 0,
+     "txt": ""
+    },
+    "rolls": [
+     {
+      "name": "Recuperação de PV (2 PM)",
+      "key": "formula0",
+      "type": "formula",
+      "parts": [
+       [
+        "1d8 + 1",
+        "",
+        ""
+       ]
+      ],
+      "adaptavel": "",
+      "versatil": ""
+     }
+    ],
+    "tipo": "geral",
+    "subtipo": "Combate",
+    "chatFlavor": "",
+    "origin": "",
+    "tags": [
+     "DB #227",
+     "Combate"
+    ],
+    "rolltags": [],
+    "automationtags": [],
+    "chatGif": ""
+   },
+   "_stats": {
+    "systemId": "tormenta20",
+    "systemVersion": "1.5.025",
+    "coreVersion": "13.344",
+    "createdTime": 1795920000000,
+    "modifiedTime": 1795920000000,
+    "lastModifiedBy": "t20builder000000",
+    "duplicateSource": null,
+    "exportSource": null,
+    "compendiumSource": null
+   }
+  },
+  {
+   "_id": "7unybZtkgipi4kxb",
+   "name": "Torrente de Flechas I",
+   "type": "poder",
+   "img": "modules/classes-extras-t20/icons/poderes-combate-db.webp",
+   "effects": [],
+   "folder": "FdgaTidX0uCSmHmC",
+   "sort": 360,
+   "flags": {
+    "classes-extras-t20": {
+     "v015-db": true
+    }
+   },
+   "ownership": {
+    "default": 0
+   },
+   "system": {
+    "description": {
+     "value": "<p>Ação completa, <strong>3 PM</strong> e toda sua aljava: role o dano de seu arco/besta como acerto automático em área de <strong>6m de raio</strong> (Ref CD Des reduz à metade).</p><p><strong>Pré-requisito:</strong> Estilo de Disparo.</p>",
+     "unidentified": ""
+    },
+    "source": "Dragão Brasil #227, p. 57-63",
+    "ativacao": {
+     "execucao": "full",
+     "custo": 3,
+     "qtd": "",
+     "condicao": "",
+     "special": ""
+    },
+    "duracao": {
+     "value": 0,
+     "units": "",
+     "special": ""
+    },
+    "target": {
+     "value": null,
+     "width": null,
+     "units": "",
+     "type": ""
+    },
+    "range": {
+     "value": null,
+     "units": ""
+    },
+    "consume": {
+     "type": "",
+     "target": "",
+     "amount": null,
+     "mpMultiplier": false
+    },
+    "efeito": "",
+    "alcance": "none",
+    "alvo": "",
+    "area": "Raio de 6m",
+    "resistencia": {
+     "pericia": "refl",
+     "atributo": "des",
+     "bonus": 0,
+     "txt": "Reflexos reduz à metade"
+    },
+    "rolls": [],
+    "tipo": "geral",
+    "subtipo": "Combate",
+    "chatFlavor": "",
+    "origin": "",
+    "tags": [
+     "DB #227",
+     "Combate"
+    ],
+    "rolltags": [],
+    "automationtags": [],
+    "chatGif": ""
+   },
+   "_stats": {
+    "systemId": "tormenta20",
+    "systemVersion": "1.5.025",
+    "coreVersion": "13.344",
+    "createdTime": 1795920000000,
+    "modifiedTime": 1795920000000,
+    "lastModifiedBy": "t20builder000000",
+    "duplicateSource": null,
+    "exportSource": null,
+    "compendiumSource": null
+   }
+  },
+  {
+   "_id": "APnqAZ8Xb6nxCmAx",
+   "name": "Torrente de Flechas II",
+   "type": "poder",
+   "img": "modules/classes-extras-t20/icons/poderes-combate-db.webp",
+   "effects": [],
+   "folder": "FdgaTidX0uCSmHmC",
+   "sort": 370,
+   "flags": {
+    "classes-extras-t20": {
+     "v015-db": true
+    }
+   },
+   "ownership": {
+    "default": 0
+   },
+   "system": {
+    "description": {
+     "value": "<p>Como Torrente de Flechas I, mas gasta <strong>4 PM</strong>, área de <strong>9m de raio</strong> e <strong>Ref CD Des +5</strong>.</p><p><strong>Pré-requisito:</strong> Torrente de Flechas I.</p>",
+     "unidentified": ""
+    },
+    "source": "Dragão Brasil #227, p. 57-63",
+    "ativacao": {
+     "execucao": "full",
+     "custo": 4,
+     "qtd": "",
+     "condicao": "",
+     "special": ""
+    },
+    "duracao": {
+     "value": 0,
+     "units": "",
+     "special": ""
+    },
+    "target": {
+     "value": null,
+     "width": null,
+     "units": "",
+     "type": ""
+    },
+    "range": {
+     "value": null,
+     "units": ""
+    },
+    "consume": {
+     "type": "",
+     "target": "",
+     "amount": null,
+     "mpMultiplier": false
+    },
+    "efeito": "",
+    "alcance": "none",
+    "alvo": "",
+    "area": "Raio de 9m",
+    "resistencia": {
+     "pericia": "refl",
+     "atributo": "des",
+     "bonus": 5,
+     "txt": "Reflexos (CD +5) reduz à metade"
+    },
+    "rolls": [],
+    "tipo": "geral",
+    "subtipo": "Combate",
+    "chatFlavor": "",
+    "origin": "",
+    "tags": [
+     "DB #227",
+     "Combate"
+    ],
+    "rolltags": [],
+    "automationtags": [],
+    "chatGif": ""
+   },
+   "_stats": {
+    "systemId": "tormenta20",
+    "systemVersion": "1.5.025",
+    "coreVersion": "13.344",
+    "createdTime": 1795920000000,
+    "modifiedTime": 1795920000000,
+    "lastModifiedBy": "t20builder000000",
+    "duplicateSource": null,
+    "exportSource": null,
+    "compendiumSource": null
+   }
+  },
+  {
+   "_id": "OuC4sLgehRANOq7b",
+   "name": "Torrente de Flechas III",
+   "type": "poder",
+   "img": "modules/classes-extras-t20/icons/poderes-combate-db.webp",
+   "effects": [],
+   "folder": "FdgaTidX0uCSmHmC",
+   "sort": 380,
+   "flags": {
+    "classes-extras-t20": {
+     "v015-db": true
+    }
+   },
+   "ownership": {
+    "default": 0
+   },
+   "system": {
+    "description": {
+     "value": "<p>Como Torrente de Flechas II, mas gasta <strong>5 PM</strong>, área de <strong>12m de raio</strong> e rola o dano como um <strong>acerto crítico automático</strong>!</p><p><strong>Pré-requisito:</strong> Torrente de Flechas II.</p>",
+     "unidentified": ""
+    },
+    "source": "Dragão Brasil #227, p. 57-63",
+    "ativacao": {
+     "execucao": "full",
+     "custo": 5,
+     "qtd": "",
+     "condicao": "",
+     "special": ""
+    },
+    "duracao": {
+     "value": 0,
+     "units": "",
+     "special": ""
+    },
+    "target": {
+     "value": null,
+     "width": null,
+     "units": "",
+     "type": ""
+    },
+    "range": {
+     "value": null,
+     "units": ""
+    },
+    "consume": {
+     "type": "",
+     "target": "",
+     "amount": null,
+     "mpMultiplier": false
+    },
+    "efeito": "",
+    "alcance": "none",
+    "alvo": "",
+    "area": "Raio de 12m",
+    "resistencia": {
+     "pericia": "refl",
+     "atributo": "des",
+     "bonus": 5,
+     "txt": "Reflexos (CD +5) reduz à metade"
+    },
+    "rolls": [],
+    "tipo": "geral",
+    "subtipo": "Combate",
+    "chatFlavor": "",
+    "origin": "",
+    "tags": [
+     "DB #227",
+     "Combate"
+    ],
+    "rolltags": [],
+    "automationtags": [],
+    "chatGif": ""
+   },
+   "_stats": {
+    "systemId": "tormenta20",
+    "systemVersion": "1.5.025",
+    "coreVersion": "13.344",
+    "createdTime": 1795920000000,
+    "modifiedTime": 1795920000000,
+    "lastModifiedBy": "t20builder000000",
+    "duplicateSource": null,
+    "exportSource": null,
+    "compendiumSource": null
+   }
+  },
+  {
+   "_id": "dmUpMiVJCgkeWJdT",
+   "name": "Controlar Licantropia",
+   "type": "poder",
+   "img": "modules/classes-extras-t20/icons/licantropia.webp",
+   "effects": [
+    {
+     "_id": "LfyFV7oxlnT7uGeE",
+     "name": "Forma Híbrida — Lobo (+2 Força)",
+     "img": "modules/classes-extras-t20/icons/licantropia.webp",
+     "type": "base",
+     "system": {},
+     "origin": "Compendium.classes-extras-t20.poderes.Item.dmUpMiVJCgkeWJdT",
+     "tint": "#ffffff",
+     "flags": {
+      "tormenta20": {
+       "onuse": false,
+       "durationScene": false,
+       "self": false,
+       "attack": false,
+       "skill": false,
+       "ability": false,
+       "power": false,
+       "equipment": false,
+       "spell": false,
+       "consumable": false,
+       "items": "",
+       "aumenta": false,
+       "custo": ""
+      }
+     },
+     "duration": {
+      "startTime": null,
+      "combat": null,
+      "seconds": null,
+      "rounds": null,
+      "turns": null,
+      "startRound": null,
+      "startTurn": null
+     },
+     "disabled": true,
+     "changes": [
+      {
+       "key": "system.atributos.for.bonus",
+       "mode": 2,
+       "value": "2",
+       "priority": null
+      }
+     ],
+     "description": "",
+     "transfer": true,
+     "statuses": [],
+     "sort": 0,
+     "_stats": {
+      "coreVersion": "13.344",
+      "systemId": null,
+      "systemVersion": null,
+      "createdTime": null,
+      "modifiedTime": null,
+      "lastModifiedBy": null,
+      "compendiumSource": null,
+      "duplicateSource": null,
+      "exportSource": null
+     }
+    },
+    {
+     "_id": "h7eSUEEvqG4xfQ5L",
+     "name": "Forma de Fera — Lobo (+2 Força, desl. 15m, derrubar 1 PM)",
+     "img": "modules/classes-extras-t20/icons/licantropia.webp",
+     "type": "base",
+     "system": {},
+     "origin": "Compendium.classes-extras-t20.poderes.Item.dmUpMiVJCgkeWJdT",
+     "tint": "#ffffff",
+     "flags": {
+      "tormenta20": {
+       "onuse": false,
+       "durationScene": false,
+       "self": false,
+       "attack": false,
+       "skill": false,
+       "ability": false,
+       "power": false,
+       "equipment": false,
+       "spell": false,
+       "consumable": false,
+       "items": "",
+       "aumenta": false,
+       "custo": ""
+      }
+     },
+     "duration": {
+      "startTime": null,
+      "combat": null,
+      "seconds": null,
+      "rounds": null,
+      "turns": null,
+      "startRound": null,
+      "startTurn": null
+     },
+     "disabled": true,
+     "changes": [
+      {
+       "key": "system.atributos.for.bonus",
+       "mode": 2,
+       "value": "2",
+       "priority": null
+      },
+      {
+       "key": "system.attributes.movement.walk.base",
+       "mode": 5,
+       "value": "15",
+       "priority": null
+      }
+     ],
+     "description": "",
+     "transfer": true,
+     "statuses": [],
+     "sort": 10,
+     "_stats": {
+      "coreVersion": "13.344",
+      "systemId": null,
+      "systemVersion": null,
+      "createdTime": null,
+      "modifiedTime": null,
+      "lastModifiedBy": null,
+      "compendiumSource": null,
+      "duplicateSource": null,
+      "exportSource": null
+     }
+    },
+    {
+     "_id": "F8vD8ygu9KJdjgVh",
+     "name": "Forma de Fera — Onça (desl. 15m, natação 6m, Emboscar)",
+     "img": "modules/classes-extras-t20/icons/licantropia.webp",
+     "type": "base",
+     "system": {},
+     "origin": "Compendium.classes-extras-t20.poderes.Item.dmUpMiVJCgkeWJdT",
+     "tint": "#ffffff",
+     "flags": {
+      "tormenta20": {
+       "onuse": false,
+       "durationScene": false,
+       "self": false,
+       "attack": false,
+       "skill": false,
+       "ability": false,
+       "power": false,
+       "equipment": false,
+       "spell": false,
+       "consumable": false,
+       "items": "",
+       "aumenta": false,
+       "custo": ""
+      }
+     },
+     "duration": {
+      "startTime": null,
+      "combat": null,
+      "seconds": null,
+      "rounds": null,
+      "turns": null,
+      "startRound": null,
+      "startTurn": null
+     },
+     "disabled": true,
+     "changes": [
+      {
+       "key": "system.attributes.movement.walk.base",
+       "mode": 5,
+       "value": "15",
+       "priority": null
+      },
+      {
+       "key": "system.attributes.movement.swim.base",
+       "mode": 5,
+       "value": "6",
+       "priority": null
+      }
+     ],
+     "description": "",
+     "transfer": true,
+     "statuses": [],
+     "sort": 20,
+     "_stats": {
+      "coreVersion": "13.344",
+      "systemId": null,
+      "systemVersion": null,
+      "createdTime": null,
+      "modifiedTime": null,
+      "lastModifiedBy": null,
+      "compendiumSource": null,
+      "duplicateSource": null,
+      "exportSource": null
+     }
+    },
+    {
+     "_id": "b4F0IrNh0tATbGn3",
+     "name": "Forma de Fera — Rato (Minúsculo, desl. 12m, escalada 6m)",
+     "img": "modules/classes-extras-t20/icons/licantropia.webp",
+     "type": "base",
+     "system": {},
+     "origin": "Compendium.classes-extras-t20.poderes.Item.dmUpMiVJCgkeWJdT",
+     "tint": "#ffffff",
+     "flags": {
+      "tormenta20": {
+       "onuse": false,
+       "durationScene": false,
+       "self": false,
+       "attack": false,
+       "skill": false,
+       "ability": false,
+       "power": false,
+       "equipment": false,
+       "spell": false,
+       "consumable": false,
+       "items": "",
+       "aumenta": false,
+       "custo": ""
+      }
+     },
+     "duration": {
+      "startTime": null,
+      "combat": null,
+      "seconds": null,
+      "rounds": null,
+      "turns": null,
+      "startRound": null,
+      "startTurn": null
+     },
+     "disabled": true,
+     "changes": [
+      {
+       "key": "system.tracos.tamanho",
+       "mode": 5,
+       "value": "min",
+       "priority": null
+      },
+      {
+       "key": "system.attributes.movement.walk.base",
+       "mode": 5,
+       "value": "12",
+       "priority": null
+      },
+      {
+       "key": "system.attributes.movement.climb.base",
+       "mode": 5,
+       "value": "6",
+       "priority": null
+      }
+     ],
+     "description": "",
+     "transfer": true,
+     "statuses": [],
+     "sort": 30,
+     "_stats": {
+      "coreVersion": "13.344",
+      "systemId": null,
+      "systemVersion": null,
+      "createdTime": null,
+      "modifiedTime": null,
+      "lastModifiedBy": null,
+      "compendiumSource": null,
+      "duplicateSource": null,
+      "exportSource": null
+     }
+    },
+    {
+     "_id": "KbgwRnUKnlLOweX0",
+     "name": "Forma Híbrida/Fera — Selako (natação = deslocamento)",
+     "img": "modules/classes-extras-t20/icons/licantropia.webp",
+     "type": "base",
+     "system": {},
+     "origin": "Compendium.classes-extras-t20.poderes.Item.dmUpMiVJCgkeWJdT",
+     "tint": "#ffffff",
+     "flags": {
+      "tormenta20": {
+       "onuse": false,
+       "durationScene": false,
+       "self": false,
+       "attack": false,
+       "skill": false,
+       "ability": false,
+       "power": false,
+       "equipment": false,
+       "spell": false,
+       "consumable": false,
+       "items": "",
+       "aumenta": false,
+       "custo": ""
+      }
+     },
+     "duration": {
+      "startTime": null,
+      "combat": null,
+      "seconds": null,
+      "rounds": null,
+      "turns": null,
+      "startRound": null,
+      "startTurn": null
+     },
+     "disabled": true,
+     "changes": [
+      {
+       "key": "system.attributes.movement.swim.base",
+       "mode": 5,
+       "value": "@attributes.movement.walk.base",
+       "priority": null
+      }
+     ],
+     "description": "",
+     "transfer": true,
+     "statuses": [],
+     "sort": 40,
+     "_stats": {
+      "coreVersion": "13.344",
+      "systemId": null,
+      "systemVersion": null,
+      "createdTime": null,
+      "modifiedTime": null,
+      "lastModifiedBy": null,
+      "compendiumSource": null,
+      "duplicateSource": null,
+      "exportSource": null
+     }
+    },
+    {
+     "_id": "iDVeOVuLf0nigR8a",
+     "name": "Forma de Fera — Texugo (Pequeno, desl. 12m, escavar 3m, Durão)",
+     "img": "modules/classes-extras-t20/icons/licantropia.webp",
+     "type": "base",
+     "system": {},
+     "origin": "Compendium.classes-extras-t20.poderes.Item.dmUpMiVJCgkeWJdT",
+     "tint": "#ffffff",
+     "flags": {
+      "tormenta20": {
+       "onuse": false,
+       "durationScene": false,
+       "self": false,
+       "attack": false,
+       "skill": false,
+       "ability": false,
+       "power": false,
+       "equipment": false,
+       "spell": false,
+       "consumable": false,
+       "items": "",
+       "aumenta": false,
+       "custo": ""
+      }
+     },
+     "duration": {
+      "startTime": null,
+      "combat": null,
+      "seconds": null,
+      "rounds": null,
+      "turns": null,
+      "startRound": null,
+      "startTurn": null
+     },
+     "disabled": true,
+     "changes": [
+      {
+       "key": "system.tracos.tamanho",
+       "mode": 5,
+       "value": "peq",
+       "priority": null
+      },
+      {
+       "key": "system.attributes.movement.walk.base",
+       "mode": 5,
+       "value": "12",
+       "priority": null
+      },
+      {
+       "key": "system.attributes.movement.burrow.base",
+       "mode": 5,
+       "value": "3",
+       "priority": null
+      }
+     ],
+     "description": "",
+     "transfer": true,
+     "statuses": [],
+     "sort": 50,
+     "_stats": {
+      "coreVersion": "13.344",
+      "systemId": null,
+      "systemVersion": null,
+      "createdTime": null,
+      "modifiedTime": null,
+      "lastModifiedBy": null,
+      "compendiumSource": null,
+      "duplicateSource": null,
+      "exportSource": null
+     }
+    }
+   ],
+   "folder": "8gbgLcxwf6nQfcp5",
+   "sort": 100,
+   "flags": {
+    "classes-extras-t20": {
+     "v015-db": true
+    }
+   },
+   "ownership": {
+    "default": 0
+   },
+   "system": {
+    "description": {
+     "value": "<p><strong>Poder de Destino.</strong> Você aprendeu a controlar sua licantropia. Ao fazer um teste de Vontade para impedir a transformação involuntária, rola dois dados e usa o melhor resultado. Pode gastar uma <strong>ação completa e 3 PM</strong> para assumir sua <strong>Forma Híbrida</strong> ou <strong>Forma de Fera</strong> mantendo o controle de suas ações (dura quanto quiser; reverte se ficar inconsciente ou morrer). Efeitos que afetam a <em>Forma Selvagem</em> de druida aplicam-se às suas formas de licantropo.</p><p><strong>Pré-requisito:</strong> saber que contraiu licantropia.</p><hr><p><em>Ligue abaixo o efeito da forma (Híbrida ou Fera) correspondente ao seu tipo de licantropo (Lobo, Onça, Rato, Selako ou Texugo).</em></p>",
+     "unidentified": ""
+    },
+    "source": "Dragão Brasil #232, p. 17",
+    "ativacao": {
+     "execucao": "full",
+     "custo": 3,
+     "qtd": "",
+     "condicao": "",
+     "special": ""
+    },
+    "duracao": {
+     "value": 0,
+     "units": "",
+     "special": ""
+    },
+    "target": {
+     "value": null,
+     "width": null,
+     "units": "",
+     "type": ""
+    },
+    "range": {
+     "value": null,
+     "units": ""
+    },
+    "consume": {
+     "type": "",
+     "target": "",
+     "amount": null,
+     "mpMultiplier": false
+    },
+    "efeito": "",
+    "alcance": "none",
+    "alvo": "",
+    "area": "",
+    "resistencia": {
+     "pericia": "",
+     "atributo": "",
+     "bonus": 0,
+     "txt": ""
+    },
+    "rolls": [],
+    "tipo": "geral",
+    "subtipo": "Destino",
+    "chatFlavor": "",
+    "origin": "",
+    "tags": [
+     "DB #232",
+     "Destino",
+     "Licantropo"
+    ],
+    "rolltags": [],
+    "automationtags": [],
+    "chatGif": ""
+   },
+   "_stats": {
+    "systemId": "tormenta20",
+    "systemVersion": "1.5.025",
+    "coreVersion": "13.344",
+    "createdTime": 1795920000000,
+    "modifiedTime": 1795920000000,
+    "lastModifiedBy": "t20builder000000",
+    "duplicateSource": null,
+    "exportSource": null,
+    "compendiumSource": null
+   }
+  },
+  {
+   "_id": "UeVtNvyf5tzvdbG5",
+   "name": "Maldição da Licantropia (Personagem Licantropo)",
+   "type": "poder",
+   "img": "modules/classes-extras-t20/icons/licantropia.webp",
+   "effects": [
+    {
+     "_id": "IcqDHDIlBSXumByF",
+     "name": "Sentidos Aguçados (Faro + Visão na Penumbra)",
+     "img": "modules/classes-extras-t20/icons/licantropia.webp",
+     "type": "base",
+     "system": {},
+     "origin": "Compendium.classes-extras-t20.poderes.Item.UeVtNvyf5tzvdbG5",
+     "tint": "#ffffff",
+     "flags": {
+      "tormenta20": {
+       "onuse": false,
+       "durationScene": false,
+       "self": false,
+       "attack": false,
+       "skill": false,
+       "ability": false,
+       "power": false,
+       "equipment": false,
+       "spell": false,
+       "consumable": false,
+       "items": "",
+       "aumenta": false,
+       "custo": ""
+      }
+     },
+     "duration": {
+      "startTime": null,
+      "combat": null,
+      "seconds": null,
+      "rounds": null,
+      "turns": null,
+      "startRound": null,
+      "startTurn": null
+     },
+     "disabled": false,
+     "changes": [
+      {
+       "key": "system.attributes.sentidos.value",
+       "mode": 2,
+       "value": "faro",
+       "priority": null
+      },
+      {
+       "key": "system.attributes.sentidos.value",
+       "mode": 2,
+       "value": "penumbra",
+       "priority": null
+      }
+     ],
+     "description": "",
+     "transfer": true,
+     "statuses": [],
+     "sort": 0,
+     "_stats": {
+      "coreVersion": "13.344",
+      "systemId": null,
+      "systemVersion": null,
+      "createdTime": null,
+      "modifiedTime": null,
+      "lastModifiedBy": null,
+      "compendiumSource": null,
+      "duplicateSource": null,
+      "exportSource": null
+     }
+    },
+    {
+     "_id": "jKaxQ8uJi1J1HNNj",
+     "name": "Empatia com Feras (+5 Adestramento com animais do seu tipo)",
+     "img": "modules/classes-extras-t20/icons/licantropia.webp",
+     "type": "base",
+     "system": {},
+     "origin": "Compendium.classes-extras-t20.poderes.Item.UeVtNvyf5tzvdbG5",
+     "tint": "#ffffff",
+     "flags": {
+      "tormenta20": {
+       "onuse": true,
+       "durationScene": false,
+       "self": false,
+       "attack": false,
+       "skill": true,
+       "ability": false,
+       "power": false,
+       "equipment": false,
+       "spell": false,
+       "consumable": false,
+       "items": "Adestramento",
+       "aumenta": false,
+       "custo": ""
+      }
+     },
+     "duration": {
+      "startTime": null,
+      "combat": null,
+      "seconds": null,
+      "rounds": null,
+      "turns": null,
+      "startRound": null,
+      "startTurn": null
+     },
+     "disabled": true,
+     "changes": [
+      {
+       "key": "roll",
+       "mode": 2,
+       "value": "5",
+       "priority": null
+      }
+     ],
+     "description": "",
+     "transfer": true,
+     "statuses": [],
+     "sort": 10,
+     "_stats": {
+      "coreVersion": "13.344",
+      "systemId": null,
+      "systemVersion": null,
+      "createdTime": null,
+      "modifiedTime": null,
+      "lastModifiedBy": null,
+      "compendiumSource": null,
+      "duplicateSource": null,
+      "exportSource": null
+     }
+    }
+   ],
+   "folder": "8gbgLcxwf6nQfcp5",
+   "sort": 200,
+   "flags": {
+    "classes-extras-t20": {
+     "v015-db": true
+    }
+   },
+   "ownership": {
+    "default": 0
+   },
+   "system": {
+    "description": {
+     "value": "<p>Um humanoide acometido por licantropia recebe todas as habilidades abaixo (DB #232, p. 13–16):</p><ul><li><strong>Sentidos Aguçados:</strong> recebe <em>faro</em> e <em>visão na penumbra</em>.</li><li><strong>Empatia com [Feras]:</strong> <strong>+5 em Adestramento</strong> com animais do seu tipo (e usa Adestramento para mudar atitude/persuasão com eles).</li><li><strong>Maldição da Licantropia:</strong> humanoide que sofra dano de sua mordida contrai licantropia (Fort CD Con evita).</li><li><strong>Aversão a Mitral:</strong> sofre +1 dano por dado de armas de mitral e perde 1d6 PV/rodada se empunhar ou vestir item de mitral.</li><li><strong>Transformação Incontrolável:</strong> ao presenciar violência física, transforma-se na próxima noite (Vontade CD 25, +5 por teste anterior; –5 se participou ativamente).</li></ul>",
+     "unidentified": ""
+    },
+    "source": "Dragão Brasil #232, p. 13-17",
+    "ativacao": {
+     "execucao": "passive",
+     "custo": 0,
+     "qtd": "",
+     "condicao": "",
+     "special": ""
+    },
+    "duracao": {
+     "value": 0,
+     "units": "",
+     "special": ""
+    },
+    "target": {
+     "value": null,
+     "width": null,
+     "units": "",
+     "type": ""
+    },
+    "range": {
+     "value": null,
+     "units": ""
+    },
+    "consume": {
+     "type": "",
+     "target": "",
+     "amount": null,
+     "mpMultiplier": false
+    },
+    "efeito": "",
+    "alcance": "none",
+    "alvo": "",
+    "area": "",
+    "resistencia": {
+     "pericia": "",
+     "atributo": "",
+     "bonus": 0,
+     "txt": ""
+    },
+    "rolls": [],
+    "tipo": "geral",
+    "subtipo": "Licantropo",
+    "chatFlavor": "",
+    "origin": "",
+    "tags": [
+     "DB #232",
+     "Licantropo"
+    ],
+    "rolltags": [],
+    "automationtags": [],
+    "chatGif": ""
+   },
+   "_stats": {
+    "systemId": "tormenta20",
+    "systemVersion": "1.5.025",
+    "coreVersion": "13.344",
+    "createdTime": 1795920000000,
+    "modifiedTime": 1795920000000,
+    "lastModifiedBy": "t20builder000000",
+    "duplicateSource": null,
+    "exportSource": null,
+    "compendiumSource": null
+   }
+  },
+  {
+   "_id": "G8RzpHv8BxwQ3EdM",
+   "name": "Mordida de Licantropo",
+   "type": "arma",
+   "img": "modules/classes-extras-t20/icons/licantropia.webp",
+   "effects": [],
+   "folder": "8gbgLcxwf6nQfcp5",
+   "sort": 300,
+   "flags": {
+    "classes-extras-t20": {
+     "v015-db": true
+    }
+   },
+   "ownership": {
+    "default": 0
+   },
+   "system": {
+    "description": {
+     "value": "<p>Arma natural recebida na <strong>Forma Híbrida</strong> e na <strong>Forma de Fera</strong> (1d6, x2, perfuração). 1/rodada ao agredir com outra arma, pode gastar <strong>1 PM</strong> para fazer um ataque extra com a mordida. Humanoides feridos contraem licantropia (Fort CD Con evita).</p>",
+     "unidentified": ""
+    },
+    "source": "Dragão Brasil #232, p. 15",
+    "equipado": 0,
+    "equipado2": {
+     "slot": 0,
+     "type": "hand"
+    },
+    "carregado": true,
+    "peso": 1,
+    "espacos": 1,
+    "qtd": 1,
+    "preco": 0,
+    "pv": {
+     "value": 10,
+     "max": 10
+    },
+    "rd": 10,
+    "ativacao": {
+     "execucao": "action",
+     "custo": 0,
+     "qtd": "",
+     "condicao": "",
+     "special": ""
+    },
+    "consume": {
+     "type": "",
+     "target": "",
+     "amount": 0,
+     "mpMultiplier": false
+    },
+    "duracao": {
+     "units": "inst",
+     "value": 0,
+     "special": ""
+    },
+    "range": {
+     "units": "",
+     "value": 0
+    },
+    "alcance": "",
+    "alvo": "",
+    "area": "",
+    "upgrades": {
+     "melhoria1": "",
+     "melhoria2": "",
+     "melhoria3": "",
+     "melhoria4": "",
+     "material": "",
+     "encanto1": "",
+     "encanto2": "",
+     "encanto3": ""
+    },
+    "enableAutoUpgrades": true,
+    "rolls": [
+     {
+      "name": "Ataque",
+      "key": "ataque0",
+      "type": "ataque",
+      "parts": [
+       [
+        "1d20",
+        "",
+        ""
+       ],
+       [
+        "luta",
+        "",
+        ""
+       ],
+       [
+        "",
+        "",
+        ""
+       ]
+      ],
+      "adaptavel": "",
+      "versatil": ""
+     },
+     {
+      "name": "Dano",
+      "key": "dano1",
+      "type": "dano",
+      "parts": [
+       [
+        "1d6",
+        "perfuracao",
+        ""
+       ],
+       [
+        "@for",
+        "",
+        ""
+       ]
+      ],
+      "adaptavel": "",
+      "versatil": ""
+     }
+    ],
+    "ataques": 0,
+    "tipoUso": "sim",
+    "proficiencia": "simples",
+    "proposito": "corpo-a-corpo",
+    "empunhadura": "leve",
+    "criticoM": 20,
+    "criticoX": 2,
+    "propriedades": {
+     "ada": false,
+     "agi": false,
+     "alo": false,
+     "arr": false,
+     "des": false,
+     "dst": false,
+     "dup": false,
+     "hib": false,
+     "mun": false,
+     "ver": false,
+     "adaptavel": false,
+     "agil": false,
+     "alongada": false,
+     "arremesso": false,
+     "ataqueDistancia": false,
+     "duasMaos": false,
+     "dupla": false,
+     "leve": true,
+     "municao": false,
+     "versatil": false
+    },
+    "size": "normal",
+    "origin": "",
+    "tags": [
+     "DB #232",
+     "Licantropo",
+     "Arma Natural"
+    ],
+    "rolltags": [],
+    "automationtags": [],
+    "chatFlavor": "",
+    "chatGif": ""
+   },
+   "_stats": {
+    "systemId": "tormenta20",
+    "systemVersion": "1.5.025",
+    "coreVersion": "13.344",
+    "createdTime": 1795920000000,
+    "modifiedTime": 1795920000000,
+    "lastModifiedBy": "t20builder000000",
+    "duplicateSource": null,
+    "exportSource": null,
+    "compendiumSource": null
+   }
+  },
+  {
+   "_id": "2cOexYccA6NWtUa1",
+   "name": "Garras de Licantropo",
+   "type": "arma",
+   "img": "modules/classes-extras-t20/icons/licantropia.webp",
+   "effects": [],
+   "folder": "8gbgLcxwf6nQfcp5",
+   "sort": 400,
+   "flags": {
+    "classes-extras-t20": {
+     "v015-db": true
+    }
+   },
+   "ownership": {
+    "default": 0
+   },
+   "system": {
+    "description": {
+     "value": "<p>Duas armas naturais recebidas na <strong>Forma Híbrida</strong> (e na Forma de Fera da Onça): 1d6, x2, corte. 1/rodada ao agredir com outra arma, pode gastar <strong>1 PM</strong> para fazer um ataque extra com uma garra livre (também compatível com <em>Estilo de Duas Armas</em>).</p>",
+     "unidentified": ""
+    },
+    "source": "Dragão Brasil #232, p. 15",
+    "equipado": 0,
+    "equipado2": {
+     "slot": 0,
+     "type": "hand"
+    },
+    "carregado": true,
+    "peso": 1,
+    "espacos": 1,
+    "qtd": 1,
+    "preco": 0,
+    "pv": {
+     "value": 10,
+     "max": 10
+    },
+    "rd": 10,
+    "ativacao": {
+     "execucao": "action",
+     "custo": 0,
+     "qtd": "",
+     "condicao": "",
+     "special": ""
+    },
+    "consume": {
+     "type": "",
+     "target": "",
+     "amount": 0,
+     "mpMultiplier": false
+    },
+    "duracao": {
+     "units": "inst",
+     "value": 0,
+     "special": ""
+    },
+    "range": {
+     "units": "",
+     "value": 0
+    },
+    "alcance": "",
+    "alvo": "",
+    "area": "",
+    "upgrades": {
+     "melhoria1": "",
+     "melhoria2": "",
+     "melhoria3": "",
+     "melhoria4": "",
+     "material": "",
+     "encanto1": "",
+     "encanto2": "",
+     "encanto3": ""
+    },
+    "enableAutoUpgrades": true,
+    "rolls": [
+     {
+      "name": "Ataque",
+      "key": "ataque0",
+      "type": "ataque",
+      "parts": [
+       [
+        "1d20",
+        "",
+        ""
+       ],
+       [
+        "luta",
+        "",
+        ""
+       ],
+       [
+        "",
+        "",
+        ""
+       ]
+      ],
+      "adaptavel": "",
+      "versatil": ""
+     },
+     {
+      "name": "Dano",
+      "key": "dano1",
+      "type": "dano",
+      "parts": [
+       [
+        "1d6",
+        "corte",
+        ""
+       ],
+       [
+        "@for",
+        "",
+        ""
+       ]
+      ],
+      "adaptavel": "",
+      "versatil": ""
+     }
+    ],
+    "ataques": 0,
+    "tipoUso": "sim",
+    "proficiencia": "simples",
+    "proposito": "corpo-a-corpo",
+    "empunhadura": "leve",
+    "criticoM": 20,
+    "criticoX": 2,
+    "propriedades": {
+     "ada": false,
+     "agi": false,
+     "alo": false,
+     "arr": false,
+     "des": false,
+     "dst": false,
+     "dup": false,
+     "hib": false,
+     "mun": false,
+     "ver": false,
+     "adaptavel": false,
+     "agil": false,
+     "alongada": false,
+     "arremesso": false,
+     "ataqueDistancia": false,
+     "duasMaos": false,
+     "dupla": false,
+     "leve": true,
+     "municao": false,
+     "versatil": false
+    },
+    "size": "normal",
+    "origin": "",
+    "tags": [
+     "DB #232",
+     "Licantropo",
+     "Arma Natural"
+    ],
+    "rolltags": [],
+    "automationtags": [],
+    "chatFlavor": "",
+    "chatGif": ""
+   },
+   "_stats": {
+    "systemId": "tormenta20",
+    "systemVersion": "1.5.025",
+    "coreVersion": "13.344",
+    "createdTime": 1795920000000,
+    "modifiedTime": 1795920000000,
+    "lastModifiedBy": "t20builder000000",
+    "duplicateSource": null,
+    "exportSource": null,
+    "compendiumSource": null
+   }
+  },
+  {
+   "_id": "GpIC1FUEAZi0RdzQ",
+   "name": "Criança do Crepúsculo (Origem Regional)",
+   "type": "poder",
+   "img": "modules/classes-extras-t20/icons/halak-tur.webp",
+   "effects": [
+    {
+     "_id": "ZRfqMXPcmSQmmvwp",
+     "name": "Criança do Crepúsculo (–1 PM habilidade favorecida)",
+     "img": "modules/classes-extras-t20/icons/halak-tur.webp",
+     "type": "base",
+     "system": {},
+     "origin": "Compendium.classes-extras-t20.poderes.Item.GpIC1FUEAZi0RdzQ",
+     "tint": "#ffffff",
+     "flags": {
+      "tormenta20": {
+       "onuse": true,
+       "durationScene": false,
+       "self": false,
+       "attack": false,
+       "skill": false,
+       "ability": true,
+       "power": true,
+       "equipment": false,
+       "spell": true,
+       "consumable": false,
+       "items": "",
+       "aumenta": false,
+       "custo": "-1"
+      }
+     },
+     "duration": {
+      "startTime": null,
+      "combat": null,
+      "seconds": null,
+      "rounds": null,
+      "turns": null,
+      "startRound": null,
+      "startTurn": null
+     },
+     "disabled": true,
+     "changes": [],
+     "description": "",
+     "transfer": true,
+     "statuses": [],
+     "sort": 0,
+     "_stats": {
+      "coreVersion": "13.344",
+      "systemId": null,
+      "systemVersion": null,
+      "createdTime": null,
+      "modifiedTime": null,
+      "lastModifiedBy": null,
+      "compendiumSource": null,
+      "duplicateSource": null,
+      "exportSource": null
+     }
+    }
+   ],
+   "folder": "jqox5qNJtpgqQfME",
+   "sort": 100,
+   "flags": {
+    "classes-extras-t20": {
+     "v015-db": true
+    }
+   },
+   "ownership": {
+    "default": 0
+   },
+   "system": {
+    "description": {
+     "value": "<p><em>Origem Regional de Halak-Tûr (Vale do Crepúsculo).</em></p><p><strong>Benefício:</strong> Escolha duas de suas habilidades com custo em PM, uma para <strong>dia</strong> e outra para <strong>noite</strong>. Sob luz solar, a de dia custa <strong>–1 PM</strong> e a de noite <strong>+1 PM</strong>; sob escuridão, os modificadores se invertem; durante o crepúsculo, <strong>ambas custam –1 PM</strong>. Pode trocar as habilidades 1 vez por patamar acima de iniciante (não disponível para construtos ou mortos-vivos).</p><p><strong>Itens iniciais:</strong> 1 poção mágica de 1º círculo (1 PM).</p>",
+     "unidentified": ""
+    },
+    "source": "Dragão Brasil #231, p. 17",
+    "ativacao": {
+     "execucao": "passive",
+     "custo": 0,
+     "qtd": "",
+     "condicao": "",
+     "special": ""
+    },
+    "duracao": {
+     "value": 0,
+     "units": "",
+     "special": ""
+    },
+    "target": {
+     "value": null,
+     "width": null,
+     "units": "",
+     "type": ""
+    },
+    "range": {
+     "value": null,
+     "units": ""
+    },
+    "consume": {
+     "type": "",
+     "target": "",
+     "amount": null,
+     "mpMultiplier": false
+    },
+    "efeito": "",
+    "alcance": "none",
+    "alvo": "",
+    "area": "",
+    "resistencia": {
+     "pericia": "",
+     "atributo": "",
+     "bonus": 0,
+     "txt": ""
+    },
+    "rolls": [],
+    "tipo": "origem",
+    "subtipo": "Halak-Tûr",
+    "chatFlavor": "",
+    "origin": "",
+    "tags": [
+     "DB #231",
+     "Origem Regional",
+     "Halak-Tûr"
+    ],
+    "rolltags": [],
+    "automationtags": [],
+    "chatGif": ""
+   },
+   "_stats": {
+    "systemId": "tormenta20",
+    "systemVersion": "1.5.025",
+    "coreVersion": "13.344",
+    "createdTime": 1795920000000,
+    "modifiedTime": 1795920000000,
+    "lastModifiedBy": "t20builder000000",
+    "duplicateSource": null,
+    "exportSource": null,
+    "compendiumSource": null
+   }
+  },
+  {
+   "_id": "GMlr9udaF4i7sABq",
+   "name": "Nascido nas Estepes (Origem Regional)",
+   "type": "poder",
+   "img": "modules/classes-extras-t20/icons/halak-tur.webp",
+   "effects": [
+    {
+     "_id": "kYetE0dgiaUlYHFV",
+     "name": "Nascido nas Estepes (+2 Cavalgar e Vontade)",
+     "img": "modules/classes-extras-t20/icons/halak-tur.webp",
+     "type": "base",
+     "system": {},
+     "origin": "Compendium.classes-extras-t20.poderes.Item.GMlr9udaF4i7sABq",
+     "tint": "#ffffff",
+     "flags": {
+      "tormenta20": {
+       "onuse": false,
+       "durationScene": false,
+       "self": false,
+       "attack": false,
+       "skill": false,
+       "ability": false,
+       "power": false,
+       "equipment": false,
+       "spell": false,
+       "consumable": false,
+       "items": "",
+       "aumenta": false,
+       "custo": ""
+      }
+     },
+     "duration": {
+      "startTime": null,
+      "combat": null,
+      "seconds": null,
+      "rounds": null,
+      "turns": null,
+      "startRound": null,
+      "startTurn": null
+     },
+     "disabled": false,
+     "changes": [
+      {
+       "key": "system.pericias.cava.bonus",
+       "mode": 2,
+       "value": "2",
+       "priority": null
+      },
+      {
+       "key": "system.pericias.vont.bonus",
+       "mode": 2,
+       "value": "2",
+       "priority": null
+      }
+     ],
+     "description": "",
+     "transfer": true,
+     "statuses": [],
+     "sort": 0,
+     "_stats": {
+      "coreVersion": "13.344",
+      "systemId": null,
+      "systemVersion": null,
+      "createdTime": null,
+      "modifiedTime": null,
+      "lastModifiedBy": null,
+      "compendiumSource": null,
+      "duplicateSource": null,
+      "exportSource": null
+     }
+    },
+    {
+     "_id": "ne4XDQu0Ao6CZxpo",
+     "name": "Nascido nas Estepes (+2 dano arco curto/katana)",
+     "img": "modules/classes-extras-t20/icons/halak-tur.webp",
+     "type": "base",
+     "system": {},
+     "origin": "Compendium.classes-extras-t20.poderes.Item.GMlr9udaF4i7sABq",
+     "tint": "#ffffff",
+     "flags": {
+      "tormenta20": {
+       "onuse": true,
+       "durationScene": false,
+       "self": false,
+       "attack": true,
+       "skill": false,
+       "ability": false,
+       "power": false,
+       "equipment": false,
+       "spell": false,
+       "consumable": false,
+       "items": "",
+       "aumenta": false,
+       "custo": ""
+      }
+     },
+     "duration": {
+      "startTime": null,
+      "combat": null,
+      "seconds": null,
+      "rounds": null,
+      "turns": null,
+      "startRound": null,
+      "startTurn": null
+     },
+     "disabled": true,
+     "changes": [
+      {
+       "key": "dano",
+       "mode": 2,
+       "value": "2",
+       "priority": null
+      }
+     ],
+     "description": "",
+     "transfer": true,
+     "statuses": [],
+     "sort": 10,
+     "_stats": {
+      "coreVersion": "13.344",
+      "systemId": null,
+      "systemVersion": null,
+      "createdTime": null,
+      "modifiedTime": null,
+      "lastModifiedBy": null,
+      "compendiumSource": null,
+      "duplicateSource": null,
+      "exportSource": null
+     }
+    }
+   ],
+   "folder": "jqox5qNJtpgqQfME",
+   "sort": 200,
+   "flags": {
+    "classes-extras-t20": {
+     "v015-db": true
+    }
+   },
+   "ownership": {
+    "default": 0
+   },
+   "system": {
+    "description": {
+     "value": "<p><em>Origem Regional de Halak-Tûr (Dai-Kerat).</em></p><p><strong>Benefício:</strong> Você recebe <strong>+2 em Cavalgar e Vontade</strong> e <strong>+2 nas rolagens de dano com arcos curtos e katanas</strong>.</p><p><strong>Itens iniciais:</strong> arco curto, cavalo de guerra, flechas ×20, veste de seda.</p>",
+     "unidentified": ""
+    },
+    "source": "Dragão Brasil #231, p. 17",
+    "ativacao": {
+     "execucao": "passive",
+     "custo": 0,
+     "qtd": "",
+     "condicao": "",
+     "special": ""
+    },
+    "duracao": {
+     "value": 0,
+     "units": "",
+     "special": ""
+    },
+    "target": {
+     "value": null,
+     "width": null,
+     "units": "",
+     "type": ""
+    },
+    "range": {
+     "value": null,
+     "units": ""
+    },
+    "consume": {
+     "type": "",
+     "target": "",
+     "amount": null,
+     "mpMultiplier": false
+    },
+    "efeito": "",
+    "alcance": "none",
+    "alvo": "",
+    "area": "",
+    "resistencia": {
+     "pericia": "",
+     "atributo": "",
+     "bonus": 0,
+     "txt": ""
+    },
+    "rolls": [],
+    "tipo": "origem",
+    "subtipo": "Halak-Tûr",
+    "chatFlavor": "",
+    "origin": "",
+    "tags": [
+     "DB #231",
+     "Origem Regional",
+     "Halak-Tûr"
+    ],
+    "rolltags": [],
+    "automationtags": [],
+    "chatGif": ""
+   },
+   "_stats": {
+    "systemId": "tormenta20",
+    "systemVersion": "1.5.025",
+    "coreVersion": "13.344",
+    "createdTime": 1795920000000,
+    "modifiedTime": 1795920000000,
+    "lastModifiedBy": "t20builder000000",
+    "duplicateSource": null,
+    "exportSource": null,
+    "compendiumSource": null
+   }
+  },
+  {
+   "_id": "9o6gICAfnQzWDE9X",
+   "name": "Nômade Ferani (Origem Regional)",
+   "type": "poder",
+   "img": "modules/classes-extras-t20/icons/halak-tur.webp",
+   "effects": [
+    {
+     "_id": "IbhpcZQFPKnF5SSg",
+     "name": "Nômade Ferani (+2 Fortitude e Furtividade)",
+     "img": "modules/classes-extras-t20/icons/halak-tur.webp",
+     "type": "base",
+     "system": {},
+     "origin": "Compendium.classes-extras-t20.poderes.Item.9o6gICAfnQzWDE9X",
+     "tint": "#ffffff",
+     "flags": {
+      "tormenta20": {
+       "onuse": false,
+       "durationScene": false,
+       "self": false,
+       "attack": false,
+       "skill": false,
+       "ability": false,
+       "power": false,
+       "equipment": false,
+       "spell": false,
+       "consumable": false,
+       "items": "",
+       "aumenta": false,
+       "custo": ""
+      }
+     },
+     "duration": {
+      "startTime": null,
+      "combat": null,
+      "seconds": null,
+      "rounds": null,
+      "turns": null,
+      "startRound": null,
+      "startTurn": null
+     },
+     "disabled": false,
+     "changes": [
+      {
+       "key": "system.pericias.fort.bonus",
+       "mode": 2,
+       "value": "2",
+       "priority": null
+      },
+      {
+       "key": "system.pericias.furt.bonus",
+       "mode": 2,
+       "value": "2",
+       "priority": null
+      }
+     ],
+     "description": "",
+     "transfer": true,
+     "statuses": [],
+     "sort": 0,
+     "_stats": {
+      "coreVersion": "13.344",
+      "systemId": null,
+      "systemVersion": null,
+      "createdTime": null,
+      "modifiedTime": null,
+      "lastModifiedBy": null,
+      "compendiumSource": null,
+      "duplicateSource": null,
+      "exportSource": null
+     }
+    },
+    {
+     "_id": "bBLlAXh5kKhwrPap",
+     "name": "Nômade Ferani (+2 dano vs desprevenidos)",
+     "img": "modules/classes-extras-t20/icons/halak-tur.webp",
+     "type": "base",
+     "system": {},
+     "origin": "Compendium.classes-extras-t20.poderes.Item.9o6gICAfnQzWDE9X",
+     "tint": "#ffffff",
+     "flags": {
+      "tormenta20": {
+       "onuse": true,
+       "durationScene": false,
+       "self": false,
+       "attack": true,
+       "skill": false,
+       "ability": false,
+       "power": false,
+       "equipment": false,
+       "spell": false,
+       "consumable": false,
+       "items": "",
+       "aumenta": false,
+       "custo": ""
+      }
+     },
+     "duration": {
+      "startTime": null,
+      "combat": null,
+      "seconds": null,
+      "rounds": null,
+      "turns": null,
+      "startRound": null,
+      "startTurn": null
+     },
+     "disabled": true,
+     "changes": [
+      {
+       "key": "dano",
+       "mode": 2,
+       "value": "2",
+       "priority": null
+      }
+     ],
+     "description": "",
+     "transfer": true,
+     "statuses": [],
+     "sort": 10,
+     "_stats": {
+      "coreVersion": "13.344",
+      "systemId": null,
+      "systemVersion": null,
+      "createdTime": null,
+      "modifiedTime": null,
+      "lastModifiedBy": null,
+      "compendiumSource": null,
+      "duplicateSource": null,
+      "exportSource": null
+     }
+    },
+    {
+     "_id": "T4Uy4eUbjIdT2eqh",
+     "name": "Nômade Ferani (+3m deslocamento se já ignora terreno difícil)",
+     "img": "modules/classes-extras-t20/icons/halak-tur.webp",
+     "type": "base",
+     "system": {},
+     "origin": "Compendium.classes-extras-t20.poderes.Item.9o6gICAfnQzWDE9X",
+     "tint": "#ffffff",
+     "flags": {
+      "tormenta20": {
+       "onuse": false,
+       "durationScene": false,
+       "self": false,
+       "attack": false,
+       "skill": false,
+       "ability": false,
+       "power": false,
+       "equipment": false,
+       "spell": false,
+       "consumable": false,
+       "items": "",
+       "aumenta": false,
+       "custo": ""
+      }
+     },
+     "duration": {
+      "startTime": null,
+      "combat": null,
+      "seconds": null,
+      "rounds": null,
+      "turns": null,
+      "startRound": null,
+      "startTurn": null
+     },
+     "disabled": true,
+     "changes": [
+      {
+       "key": "system.attributes.movement.walk.bonus",
+       "mode": 2,
+       "value": "3",
+       "priority": null
+      }
+     ],
+     "description": "",
+     "transfer": true,
+     "statuses": [],
+     "sort": 20,
+     "_stats": {
+      "coreVersion": "13.344",
+      "systemId": null,
+      "systemVersion": null,
+      "createdTime": null,
+      "modifiedTime": null,
+      "lastModifiedBy": null,
+      "compendiumSource": null,
+      "duplicateSource": null,
+      "exportSource": null
+     }
+    }
+   ],
+   "folder": "jqox5qNJtpgqQfME",
+   "sort": 300,
+   "flags": {
+    "classes-extras-t20": {
+     "v015-db": true
+    }
+   },
+   "ownership": {
+    "default": 0
+   },
+   "system": {
+    "description": {
+     "value": "<p><em>Origem Regional de Halak-Tûr (Ferani).</em></p><p><strong>Benefício:</strong> Você recebe <strong>+2 em Fortitude e Furtividade</strong> e <strong>+2 nas rolagens de dano contra criaturas desprevenidas</strong>. Além disso, ignora redução de deslocamento por terreno difícil (se já ignorar, em vez disso recebe <strong>+3m de deslocamento</strong>).</p><p><strong>Itens iniciais:</strong> lança, manto camuflado (deserto), ração de viagem ×10.</p>",
+     "unidentified": ""
+    },
+    "source": "Dragão Brasil #231, p. 17",
+    "ativacao": {
+     "execucao": "passive",
+     "custo": 0,
+     "qtd": "",
+     "condicao": "",
+     "special": ""
+    },
+    "duracao": {
+     "value": 0,
+     "units": "",
+     "special": ""
+    },
+    "target": {
+     "value": null,
+     "width": null,
+     "units": "",
+     "type": ""
+    },
+    "range": {
+     "value": null,
+     "units": ""
+    },
+    "consume": {
+     "type": "",
+     "target": "",
+     "amount": null,
+     "mpMultiplier": false
+    },
+    "efeito": "",
+    "alcance": "none",
+    "alvo": "",
+    "area": "",
+    "resistencia": {
+     "pericia": "",
+     "atributo": "",
+     "bonus": 0,
+     "txt": ""
+    },
+    "rolls": [],
+    "tipo": "origem",
+    "subtipo": "Halak-Tûr",
+    "chatFlavor": "",
+    "origin": "",
+    "tags": [
+     "DB #231",
+     "Origem Regional",
+     "Halak-Tûr"
+    ],
+    "rolltags": [],
+    "automationtags": [],
+    "chatGif": ""
+   },
+   "_stats": {
+    "systemId": "tormenta20",
+    "systemVersion": "1.5.025",
+    "coreVersion": "13.344",
+    "createdTime": 1795920000000,
+    "modifiedTime": 1795920000000,
+    "lastModifiedBy": "t20builder000000",
+    "duplicateSource": null,
+    "exportSource": null,
+    "compendiumSource": null
+   }
+  },
+  {
+   "_id": "qILdKWgNkmXEkJ6M",
+   "name": "Canção da Pedra",
+   "type": "poder",
+   "img": "systems/tormenta20/icons/poderes/concedidos-natureza.webp",
+   "effects": [
+    {
+     "_id": "1Oh3DgzD84Q1ZBxa",
+     "name": "Canção da Pedra (–1 PM Transmutar Objetos / Controlar Terra)",
+     "img": "systems/tormenta20/icons/poderes/concedidos-natureza.webp",
+     "type": "base",
+     "system": {},
+     "origin": "Compendium.classes-extras-t20.poderes.Item.qILdKWgNkmXEkJ6M",
+     "tint": "#ffffff",
+     "flags": {
+      "tormenta20": {
+       "onuse": true,
+       "durationScene": false,
+       "self": false,
+       "attack": false,
+       "skill": false,
+       "ability": false,
+       "power": false,
+       "equipment": false,
+       "spell": true,
+       "consumable": false,
+       "items": "Transmutar Objetos,Controlar Terra",
+       "aumenta": false,
+       "custo": "-1"
+      }
+     },
+     "duration": {
+      "startTime": null,
+      "combat": null,
+      "seconds": null,
+      "rounds": null,
+      "turns": null,
+      "startRound": null,
+      "startTurn": null
+     },
+     "disabled": true,
+     "changes": [],
+     "description": "",
+     "transfer": true,
+     "statuses": [],
+     "sort": 0,
+     "_stats": {
+      "coreVersion": "13.344",
+      "systemId": null,
+      "systemVersion": null,
+      "createdTime": null,
+      "modifiedTime": null,
+      "lastModifiedBy": null,
+      "compendiumSource": null,
+      "duplicateSource": null,
+      "exportSource": null
+     }
+    }
+   ],
+   "folder": "nBd3d8LiqbCjydO9",
+   "sort": 100,
+   "flags": {
+    "classes-extras-t20": {
+     "v015-db": true
+    }
+   },
+   "ownership": {
+    "default": 0
+   },
+   "system": {
+    "description": {
+     "value": "<p><strong>Poder Concedido — Allihanna, Megalokk</strong> (apenas druidas). Você pode usar <strong>Religião</strong> em vez de Ofício para grandes estruturas de pedra (veículos e construções) e no lugar de Pilotagem para conduzir veículos de pedra. Além disso, aprende e pode lançar <strong>Transmutar Objetos</strong> (apenas objetos de pedra) e, se puder lançar magias divinas de 3º círculo, aprende e pode lançar <strong>Controlar Terra</strong> (–1 PM se aprender novamente).</p>",
+     "unidentified": ""
+    },
+    "source": "Dragão Brasil #231, p. 12",
+    "ativacao": {
+     "execucao": "passive",
+     "custo": 0,
+     "qtd": "",
+     "condicao": "",
+     "special": ""
+    },
+    "duracao": {
+     "value": 0,
+     "units": "",
+     "special": ""
+    },
+    "target": {
+     "value": null,
+     "width": null,
+     "units": "",
+     "type": ""
+    },
+    "range": {
+     "value": null,
+     "units": ""
+    },
+    "consume": {
+     "type": "",
+     "target": "",
+     "amount": null,
+     "mpMultiplier": false
+    },
+    "efeito": "",
+    "alcance": "none",
+    "alvo": "",
+    "area": "",
+    "resistencia": {
+     "pericia": "",
+     "atributo": "",
+     "bonus": 0,
+     "txt": ""
+    },
+    "rolls": [],
+    "tipo": "concedido",
+    "subtipo": "Allihanna, Megalokk",
+    "chatFlavor": "",
+    "origin": "",
+    "tags": [
+     "DB #231",
+     "Poder Concedido",
+     "Allihanna",
+     "Megalokk"
+    ],
+    "rolltags": [],
+    "automationtags": [],
+    "chatGif": ""
+   },
+   "_stats": {
+    "systemId": "tormenta20",
+    "systemVersion": "1.5.025",
+    "coreVersion": "13.344",
+    "createdTime": 1795920000000,
+    "modifiedTime": 1795920000000,
+    "lastModifiedBy": "t20builder000000",
+    "duplicateSource": null,
+    "exportSource": null,
+    "compendiumSource": null
+   }
+  },
+  {
+   "_id": "6JmwROseloFylL5Q",
+   "name": "Percepção de Masmorra",
+   "type": "poder",
+   "img": "systems/tormenta20/icons/poderes/concedidos-trapaca.webp",
+   "effects": [],
+   "folder": "nBd3d8LiqbCjydO9",
+   "sort": 200,
+   "flags": {
+    "classes-extras-t20": {
+     "v015-db": true
+    }
+   },
+   "ownership": {
+    "default": 0
+   },
+   "system": {
+    "description": {
+     "value": "<p><strong>Poder Concedido — Hyninn</strong> (Passagem Vulpina). Uma vez por cena, você tem <strong>sucesso automático</strong> em testes de Investigação para encontrar armadilhas realizados no subterrâneo ou dentro de uma masmorra.</p>",
+     "unidentified": ""
+    },
+    "source": "Dragão Brasil #228, p. 26",
+    "ativacao": {
+     "execucao": "passive",
+     "custo": 0,
+     "qtd": "",
+     "condicao": "",
+     "special": ""
+    },
+    "duracao": {
+     "value": 0,
+     "units": "",
+     "special": ""
+    },
+    "target": {
+     "value": null,
+     "width": null,
+     "units": "",
+     "type": ""
+    },
+    "range": {
+     "value": null,
+     "units": ""
+    },
+    "consume": {
+     "type": "",
+     "target": "",
+     "amount": null,
+     "mpMultiplier": false
+    },
+    "efeito": "",
+    "alcance": "none",
+    "alvo": "",
+    "area": "",
+    "resistencia": {
+     "pericia": "",
+     "atributo": "",
+     "bonus": 0,
+     "txt": ""
+    },
+    "rolls": [],
+    "tipo": "concedido",
+    "subtipo": "Hyninn",
+    "chatFlavor": "",
+    "origin": "",
+    "tags": [
+     "DB #228",
+     "Poder Concedido",
+     "Hyninn"
+    ],
+    "rolltags": [],
+    "automationtags": [],
+    "chatGif": ""
+   },
+   "_stats": {
+    "systemId": "tormenta20",
+    "systemVersion": "1.5.025",
+    "coreVersion": "13.344",
+    "createdTime": 1795920000000,
+    "modifiedTime": 1795920000000,
+    "lastModifiedBy": "t20builder000000",
+    "duplicateSource": null,
+    "exportSource": null,
+    "compendiumSource": null
+   }
+  },
+  {
+   "_id": "GWk9hOUQWY2rGLb7",
+   "name": "Certificado de Conclusão",
+   "type": "poder",
+   "img": "systems/tormenta20/icons/poderes/destino.webp",
+   "effects": [
+    {
+     "_id": "vUdSbhR2aDpJcpP9",
+     "name": "Certificado de Conclusão (+1 PM)",
+     "img": "systems/tormenta20/icons/poderes/destino.webp",
+     "type": "base",
+     "system": {},
+     "origin": "Compendium.classes-extras-t20.poderes.Item.GWk9hOUQWY2rGLb7",
+     "tint": "#ffffff",
+     "flags": {
+      "tormenta20": {
+       "onuse": false,
+       "durationScene": false,
+       "self": false,
+       "attack": false,
+       "skill": false,
+       "ability": false,
+       "power": false,
+       "equipment": false,
+       "spell": false,
+       "consumable": false,
+       "items": "",
+       "aumenta": false,
+       "custo": ""
+      }
+     },
+     "duration": {
+      "startTime": null,
+      "combat": null,
+      "seconds": null,
+      "rounds": null,
+      "turns": null,
+      "startRound": null,
+      "startTurn": null
+     },
+     "disabled": false,
+     "changes": [
+      {
+       "key": "system.attributes.pm.bonus",
+       "mode": 2,
+       "value": "1",
+       "priority": null
+      }
+     ],
+     "description": "",
+     "transfer": true,
+     "statuses": [],
+     "sort": 0,
+     "_stats": {
+      "coreVersion": "13.344",
+      "systemId": null,
+      "systemVersion": null,
+      "createdTime": null,
+      "modifiedTime": null,
+      "lastModifiedBy": null,
+      "compendiumSource": null,
+      "duplicateSource": null,
+      "exportSource": null
+     }
+    }
+   ],
+   "folder": "nBd3d8LiqbCjydO9",
+   "sort": 300,
+   "flags": {
+    "classes-extras-t20": {
+     "v015-db": true
+    }
+   },
+   "ownership": {
+    "default": 0
+   },
+   "system": {
+    "description": {
+     "value": "<p><strong>Poder de Destino</strong> (Caravana das Três Chamas / Wynna). <em>Especial:</em> adquirido após estudar 1 mês na Caravana das Três Chamas. Você recebe <strong>+1 PM</strong> e pode lançar uma magia à escolha entre <em>Alarme, Aviso, Criar Elementos</em> ou <em>Luz</em> (atributo-chave Inteligência, sem aprimoramentos; se aprender novamente, custa <strong>–1 PM</strong> e permite aprimoramentos).</p>",
+     "unidentified": ""
+    },
+    "source": "Dragão Brasil #228, p. 13",
+    "ativacao": {
+     "execucao": "passive",
+     "custo": 0,
+     "qtd": "",
+     "condicao": "",
+     "special": ""
+    },
+    "duracao": {
+     "value": 0,
+     "units": "",
+     "special": ""
+    },
+    "target": {
+     "value": null,
+     "width": null,
+     "units": "",
+     "type": ""
+    },
+    "range": {
+     "value": null,
+     "units": ""
+    },
+    "consume": {
+     "type": "",
+     "target": "",
+     "amount": null,
+     "mpMultiplier": false
+    },
+    "efeito": "",
+    "alcance": "none",
+    "alvo": "",
+    "area": "",
+    "resistencia": {
+     "pericia": "",
+     "atributo": "",
+     "bonus": 0,
+     "txt": ""
+    },
+    "rolls": [],
+    "tipo": "geral",
+    "subtipo": "Destino",
+    "chatFlavor": "",
+    "origin": "",
+    "tags": [
+     "DB #228",
+     "Destino",
+     "Wynna"
+    ],
+    "rolltags": [],
+    "automationtags": [],
+    "chatGif": ""
+   },
+   "_stats": {
+    "systemId": "tormenta20",
+    "systemVersion": "1.5.025",
+    "coreVersion": "13.344",
+    "createdTime": 1795920000000,
+    "modifiedTime": 1795920000000,
+    "lastModifiedBy": "t20builder000000",
+    "duplicateSource": null,
+    "exportSource": null,
+    "compendiumSource": null
+   }
+  },
+  {
+   "_id": "e4EBasgKkKFSX3pZ",
+   "name": "Previdência da Vigília",
+   "type": "poder",
+   "img": "systems/tormenta20/icons/poderes/concedidos-ressurreicao.webp",
+   "effects": [],
+   "folder": "nBd3d8LiqbCjydO9",
+   "sort": 400,
+   "flags": {
+    "classes-extras-t20": {
+     "v015-db": true
+    }
+   },
+   "ownership": {
+    "default": 0
+   },
+   "system": {
+    "description": {
+     "value": "<p><strong>Poder de Destino</strong> (Vigília das Segundas Chances / Thyatis). Após contribuir com a Vigília ou realizar juramento a Thyatis (seguindo suas O&R), você recebe o poder <em>Dom da Imortalidade</em> (<em>Tormenta20</em>, p. 133), mas só pode usá-lo na <strong>primeira vez que morrer na campanha</strong>.</p>",
+     "unidentified": ""
+    },
+    "source": "Dragão Brasil #228, p. 30",
+    "ativacao": {
+     "execucao": "passive",
+     "custo": 0,
+     "qtd": "",
+     "condicao": "",
+     "special": ""
+    },
+    "duracao": {
+     "value": 0,
+     "units": "",
+     "special": ""
+    },
+    "target": {
+     "value": null,
+     "width": null,
+     "units": "",
+     "type": ""
+    },
+    "range": {
+     "value": null,
+     "units": ""
+    },
+    "consume": {
+     "type": "",
+     "target": "",
+     "amount": null,
+     "mpMultiplier": false
+    },
+    "efeito": "",
+    "alcance": "none",
+    "alvo": "",
+    "area": "",
+    "resistencia": {
+     "pericia": "",
+     "atributo": "",
+     "bonus": 0,
+     "txt": ""
+    },
+    "rolls": [],
+    "tipo": "geral",
+    "subtipo": "Destino",
+    "chatFlavor": "",
+    "origin": "",
+    "tags": [
+     "DB #228",
+     "Destino",
+     "Thyatis"
+    ],
+    "rolltags": [],
+    "automationtags": [],
+    "chatGif": ""
+   },
+   "_stats": {
+    "systemId": "tormenta20",
+    "systemVersion": "1.5.025",
+    "coreVersion": "13.344",
+    "createdTime": 1795920000000,
+    "modifiedTime": 1795920000000,
+    "lastModifiedBy": "t20builder000000",
+    "duplicateSource": null,
+    "exportSource": null,
+    "compendiumSource": null
+   }
+  },
+  {
+   "_id": "5kyckRO8xIbprU7N",
+   "name": "Parceiro: Allihennali",
+   "type": "poder",
+   "img": "modules/classes-extras-t20/icons/divinas-organizacoes.webp",
+   "effects": [
+    {
+     "_id": "Lpg1XHoz0S0zvkia",
+     "name": "Allihennali Veterano (–2 PM em magias de cura)",
+     "img": "modules/classes-extras-t20/icons/divinas-organizacoes.webp",
+     "type": "base",
+     "system": {},
+     "origin": "Compendium.classes-extras-t20.poderes.Item.5kyckRO8xIbprU7N",
+     "tint": "#ffffff",
+     "flags": {
+      "tormenta20": {
+       "onuse": true,
+       "durationScene": false,
+       "self": false,
+       "attack": false,
+       "skill": false,
+       "ability": false,
+       "power": false,
+       "equipment": false,
+       "spell": true,
+       "consumable": false,
+       "items": "",
+       "aumenta": false,
+       "custo": "-2"
+      }
+     },
+     "duration": {
+      "startTime": null,
+      "combat": null,
+      "seconds": null,
+      "rounds": null,
+      "turns": null,
+      "startRound": null,
+      "startTurn": null
+     },
+     "disabled": true,
+     "changes": [],
+     "description": "",
+     "transfer": true,
+     "statuses": [],
+     "sort": 0,
+     "_stats": {
+      "coreVersion": "13.344",
+      "systemId": null,
+      "systemVersion": null,
+      "createdTime": null,
+      "modifiedTime": null,
+      "lastModifiedBy": null,
+      "compendiumSource": null,
+      "duplicateSource": null,
+      "exportSource": null
+     }
+    }
+   ],
+   "folder": "b9bJHz9YdICn5kqb",
+   "sort": 100,
+   "flags": {
+    "classes-extras-t20": {
+     "v015-db": true
+    }
+   },
+   "ownership": {
+    "default": 0
+   },
+   "system": {
+    "description": {
+     "value": "<p><em>Fadas do Jardim Secreto / Allihanna (DB #228, p. 19).</em> Pequeno espírito feérico luminoso com quatro asas finas:</p><ul><li><strong>Iniciante:</strong> 1/rodada, gaste <strong>1 PM</strong> para curar <strong>2d6 PV</strong> de 1 criatura em alcance curto.</li><li><strong>Veterano:</strong> como acima, e reduz o custo de magias de cura mágica em <strong>–2 PM</strong>.</li><li><strong>Mestre:</strong> como acima, e também pode gastar <strong>3 PM</strong> para curar <strong>6d6 PV</strong>.</li></ul>",
+     "unidentified": ""
+    },
+    "source": "Dragão Brasil #228, p. 19",
+    "ativacao": {
+     "execucao": "free",
+     "custo": 1,
+     "qtd": "",
+     "condicao": "",
+     "special": ""
+    },
+    "duracao": {
+     "value": 0,
+     "units": "",
+     "special": ""
+    },
+    "target": {
+     "value": null,
+     "width": null,
+     "units": "",
+     "type": ""
+    },
+    "range": {
+     "value": null,
+     "units": ""
+    },
+    "consume": {
+     "type": "",
+     "target": "",
+     "amount": null,
+     "mpMultiplier": false
+    },
+    "efeito": "",
+    "alcance": "short",
+    "alvo": "",
+    "area": "",
+    "resistencia": {
+     "pericia": "",
+     "atributo": "",
+     "bonus": 0,
+     "txt": ""
+    },
+    "rolls": [
+     {
+      "name": "Cura Iniciante (1 PM)",
+      "key": "formula0",
+      "type": "formula",
+      "parts": [
+       [
+        "2d6",
+        "",
+        ""
+       ]
+      ],
+      "adaptavel": "",
+      "versatil": ""
+     },
+     {
+      "name": "Cura Mestre (3 PM)",
+      "key": "formula1",
+      "type": "formula",
+      "parts": [
+       [
+        "6d6",
+        "",
+        ""
+       ]
+      ],
+      "adaptavel": "",
+      "versatil": ""
+     }
+    ],
+    "tipo": "geral",
+    "subtipo": "Parceiro",
+    "chatFlavor": "",
+    "origin": "",
+    "tags": [
+     "DB #228",
+     "Parceiro",
+     "Allihanna"
+    ],
+    "rolltags": [],
+    "automationtags": [],
+    "chatGif": ""
+   },
+   "_stats": {
+    "systemId": "tormenta20",
+    "systemVersion": "1.5.025",
+    "coreVersion": "13.344",
+    "createdTime": 1795920000000,
+    "modifiedTime": 1795920000000,
+    "lastModifiedBy": "t20builder000000",
+    "duplicateSource": null,
+    "exportSource": null,
+    "compendiumSource": null
+   }
+  },
+  {
+   "_id": "h6FapUHd6Z2EKjuQ",
+   "name": "Parceiro: Guaxininjas",
+   "type": "poder",
+   "img": "modules/classes-extras-t20/icons/divinas-organizacoes.webp",
+   "effects": [],
+   "folder": "b9bJHz9YdICn5kqb",
+   "sort": 200,
+   "flags": {
+    "classes-extras-t20": {
+     "v015-db": true
+    }
+   },
+   "ownership": {
+    "default": 0
+   },
+   "system": {
+    "description": {
+     "value": "<p><em>Ordem das Estrelas Silenciosas / Lin-Wu (DB #228, p. 21).</em> Parceiro capanga especial. Uma vez por aventura, gaste <strong>ação de movimento e 2 PM</strong> para assoviar e invocar <strong>1d4+1 guaxininjas capangas</strong> em alcance curto (deslocamento 9m, Defesa 17, dano 1d4 corte cada, Ataque Furtivo +1d6; desaparecem ao morrer ou no fim da cena).</p>",
+     "unidentified": ""
+    },
+    "source": "Dragão Brasil #228, p. 21",
+    "ativacao": {
+     "execucao": "move",
+     "custo": 2,
+     "qtd": "",
+     "condicao": "",
+     "special": ""
+    },
+    "duracao": {
+     "value": 0,
+     "units": "scene",
+     "special": ""
+    },
+    "target": {
+     "value": null,
+     "width": null,
+     "units": "",
+     "type": ""
+    },
+    "range": {
+     "value": null,
+     "units": ""
+    },
+    "consume": {
+     "type": "",
+     "target": "",
+     "amount": null,
+     "mpMultiplier": false
+    },
+    "efeito": "",
+    "alcance": "short",
+    "alvo": "",
+    "area": "",
+    "resistencia": {
+     "pericia": "",
+     "atributo": "",
+     "bonus": 0,
+     "txt": ""
+    },
+    "rolls": [
+     {
+      "name": "Guaxininjas Invocados",
+      "key": "formula0",
+      "type": "formula",
+      "parts": [
+       [
+        "1d4 + 1",
+        "",
+        ""
+       ]
+      ],
+      "adaptavel": "",
+      "versatil": ""
+     },
+     {
+      "name": "Ataque de Guaxininja (+Furtivo)",
+      "key": "dano1",
+      "type": "dano",
+      "parts": [
+       [
+        "1d4 + 1d6",
+        "corte",
+        ""
+       ]
+      ],
+      "adaptavel": "",
+      "versatil": ""
+     }
+    ],
+    "tipo": "geral",
+    "subtipo": "Parceiro",
+    "chatFlavor": "",
+    "origin": "",
+    "tags": [
+     "DB #228",
+     "Parceiro",
+     "Lin-Wu"
+    ],
+    "rolltags": [],
+    "automationtags": [],
+    "chatGif": ""
+   },
+   "_stats": {
+    "systemId": "tormenta20",
+    "systemVersion": "1.5.025",
+    "coreVersion": "13.344",
+    "createdTime": 1795920000000,
+    "modifiedTime": 1795920000000,
+    "lastModifiedBy": "t20builder000000",
+    "duplicateSource": null,
+    "exportSource": null,
+    "compendiumSource": null
+   }
+  },
+  {
+   "_id": "bmxptfLYDft8L4pl",
+   "name": "Parceiro: Reabilitador",
+   "type": "poder",
+   "img": "modules/classes-extras-t20/icons/divinas-organizacoes.webp",
+   "effects": [],
+   "folder": "b9bJHz9YdICn5kqb",
+   "sort": 300,
+   "flags": {
+    "classes-extras-t20": {
+     "v015-db": true
+    }
+   },
+   "ownership": {
+    "default": 0
+   },
+   "system": {
+    "description": {
+     "value": "<p><em>Casa dos Desgarrados / Khalmyr (DB #228, p. 14).</em> Contratável por T$ 1.000 para acompanhar o grupo até o fim da aventura. Durante uma cena à escolha dos jogadores, o Reabilitador faz <strong>todos os modificadores serem iguais à média</strong> dos modificadores de todas as criaturas presentes; ao final da cena, despede-se e retorna à Casa dos Desgarrados.</p>",
+     "unidentified": ""
+    },
+    "source": "Dragão Brasil #228, p. 14",
+    "ativacao": {
+     "execucao": "passive",
+     "custo": 0,
+     "qtd": "",
+     "condicao": "",
+     "special": ""
+    },
+    "duracao": {
+     "value": 0,
+     "units": "",
+     "special": ""
+    },
+    "target": {
+     "value": null,
+     "width": null,
+     "units": "",
+     "type": ""
+    },
+    "range": {
+     "value": null,
+     "units": ""
+    },
+    "consume": {
+     "type": "",
+     "target": "",
+     "amount": null,
+     "mpMultiplier": false
+    },
+    "efeito": "",
+    "alcance": "none",
+    "alvo": "",
+    "area": "",
+    "resistencia": {
+     "pericia": "",
+     "atributo": "",
+     "bonus": 0,
+     "txt": ""
+    },
+    "rolls": [],
+    "tipo": "geral",
+    "subtipo": "Parceiro",
+    "chatFlavor": "",
+    "origin": "",
+    "tags": [
+     "DB #228",
+     "Parceiro",
+     "Khalmyr"
+    ],
+    "rolltags": [],
+    "automationtags": [],
+    "chatGif": ""
+   },
+   "_stats": {
+    "systemId": "tormenta20",
+    "systemVersion": "1.5.025",
+    "coreVersion": "13.344",
+    "createdTime": 1795920000000,
+    "modifiedTime": 1795920000000,
+    "lastModifiedBy": "t20builder000000",
+    "duplicateSource": null,
+    "exportSource": null,
+    "compendiumSource": null
+   }
+  }
+ ]
+}

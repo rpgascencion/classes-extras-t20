@@ -1,8 +1,8 @@
 {
   "id": "classes-extras-t20",
   "title": "Classes e Extras (T20)",
-  "description": "Classes, distinções, armas, itens mágicos, raças, magias e conteúdo extra para o Tormenta20, com os poderes automatizados sempre que o sistema permite. Classes: Sentinela, Comandante (DB #222), Cruzado, Capanga (DB #223), Miragem (DB #211) e Místico (DB #233). Inclui as distinções da DB #233 (Gêmeo do Trovão, Retalhador Panzajiri, Senhor das Chamas) e da Revista Tormenta20 #6 (Cavaleiro Cerúleo), raças (Qareen Ubaneri, Naidora), armas/itens (Zipana, Espada Enigma, Cetro do Poder Usurpado), magia Controlar Ar, condições automáticas + 28 condições extras (DB) e melhorias/encantos/maldições de itens superiores.",
-  "version": "0.14.2",
+  "description": "Classes, distinções, raças variantes, origens, poderes, armas, itens mágicos, magias e conteúdo extra das Dragão Brasil (#211 a #233) e Revista Tormenta20 para o Tormenta20, com Active Effects automatizados. Classes: Sentinela, Comandante (DB #222), Cruzado, Capanga (DB #223), Miragem (DB #211/#231) e Místico (DB #233). Distinções: Campeão das Guildas, Centurião, Explorador Destemido (DB #215), Andarilho do Ocaso (DB #232), Gêmeo do Trovão, Retalhador Panzajiri, Senhor das Chamas (DB #233) e Cavaleiro Cerúleo (RT20 #6). Inclui 7 Raças Variantes (DB #224/#231), 38 Poderes de Combate (DB #227), Licantropia Artoniana (DB #232), 20 Divinas Organizações (DB #228), Arsenal da Alvorada (DB #221), As 10 Lâminas de Sir Duncan (DB #222), Bússola da Sina (DB #217), Origens de Halak-Tûr e Canção da Pedra (DB #231), condições automáticas + 28 condições extras e melhorias/encantos/maldições.",
+  "version": "0.15.0",
   "authors": [
     {
       "name": "ASCUNCAO"
@@ -66,9 +66,20 @@
     },
     {
       "name": "itens",
-      "label": "Classes Extras – Itens e Magias",
+      "label": "Classes Extras – Itens, Raças e Magias",
       "system": "tormenta20",
       "path": "packs/itens",
+      "type": "Item",
+      "ownership": {
+        "PLAYER": "OBSERVER",
+        "ASSISTANT": "OWNER"
+      }
+    },
+    {
+      "name": "poderes",
+      "label": "Classes Extras – Poderes e Origens (DB)",
+      "system": "tormenta20",
+      "path": "packs/poderes",
       "type": "Item",
       "ownership": {
         "PLAYER": "OBSERVER",
@@ -96,6 +107,7 @@
         "classes",
         "distincoes",
         "itens",
+        "poderes",
         "complicacoes"
       ]
     }
