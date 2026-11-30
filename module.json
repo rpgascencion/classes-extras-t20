@@ -1,8 +1,8 @@
 {
   "id": "classes-extras-t20",
   "title": "Classes e Extras (T20)",
-  "description": "Classes, distinções, raças variantes, origens, poderes, armas, itens mágicos, magias e conteúdo extra exclusivo das Dragão Brasil (#211 a #233) para o Tormenta20, com Active Effects automatizados. Classes: Sentinela, Comandante (DB #222), Cruzado, Capanga (DB #223), Miragem (DB #211/#231) e Místico (DB #233). Distinções: Campeão das Guildas, Centurião, Explorador Destemido (DB #215), Andarilho do Ocaso (DB #232), Gêmeo do Trovão, Retalhador Panzajiri e Senhor das Chamas (DB #233). Inclui 8 Raças Variantes (DB #224/#231/#233), 38 Poderes de Combate (DB #227), Licantropia Artoniana (DB #232), 20 Divinas Organizações (DB #228), Arsenal da Alvorada (DB #221), As 10 Lâminas de Sir Duncan (DB #222), Bússola da Sina (DB #217), Origens de Halak-Tûr e Canção da Pedra (DB #231), condições automáticas + 28 condições extras e melhorias/encantos/maldições.",
-  "version": "0.15.1",
+  "description": "Classes, distinções, raças variantes, origens, poderes, armas, itens mágicos, magias, 93 ameaças com tokens oficiais T20 e conteúdo extra exclusivo das Dragão Brasil (#211 a #233) para o Tormenta20, com Active Effects automatizados. Classes: Sentinela, Comandante (DB #222), Cruzado, Capanga (DB #223), Miragem (DB #211/#231) e Místico (DB #233). Distinções: Campeão das Guildas, Centurião, Explorador Destemido (DB #215), Andarilho do Ocaso (DB #232), Gêmeo do Trovão, Retalhador Panzajiri e Senhor das Chamas (DB #233). Ameaças (DB #215–#233): Licantropos Artonianos (10), Halak-Tûr (6), Criaturas do Pesadelo (10), Expedição Escarlate (3), Vampiros (6), Breves Jornadas (50) e Chefes de Fase (8). Inclui ainda 8 Raças Variantes, 38 Poderes de Combate, Licantropia Artoniana, 20 Divinas Organizações, Arsenal da Alvorada, As 10 Lâminas de Sir Duncan, Bússola da Sina, Origens de Halak-Tûr, condições automáticas + 28 condições extras e melhorias/encantos/maldições.",
+  "version": "0.16.0",
   "authors": [
     {
       "name": "ASCUNCAO"
@@ -96,6 +96,17 @@
         "PLAYER": "OBSERVER",
         "ASSISTANT": "OWNER"
       }
+    },
+    {
+      "name": "ameacas",
+      "label": "Classes Extras – Ameaças (DB)",
+      "system": "tormenta20",
+      "path": "packs/ameacas",
+      "type": "Actor",
+      "ownership": {
+        "PLAYER": "NONE",
+        "ASSISTANT": "OWNER"
+      }
     }
   ],
   "packFolders": [
@@ -108,7 +119,8 @@
         "distincoes",
         "itens",
         "poderes",
-        "complicacoes"
+        "complicacoes",
+        "ameacas"
       ]
     }
   ],
