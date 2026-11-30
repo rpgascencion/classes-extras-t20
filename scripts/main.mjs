@@ -9,7 +9,7 @@ import { ligarEnricherStatus } from "./enricher-status.mjs";
  * JSON em /data. Se o compêndio já tem conteúdo, nada é feito.
  */
 const MODULE_ID = "classes-extras-t20";
-const PACKS = ["classes", "distincoes", "itens", "poderes"];
+const PACKS = ["classes", "distincoes", "itens", "poderes", "ameacas"];
 
 /* Melhorias de itens superiores: registra no sistema antes de qualquer ficha de item ser aberta */
 Hooks.once("setup", () => { try { registrarMelhorias(); } catch (e) { console.warn("classes-extras-t20 | registrarMelhorias falhou", e); } });
@@ -26,7 +26,11 @@ Hooks.once("ready", async () => {
 			if (pack.locked) await pack.configure({ locked: false });
 			const opts = { pack: pack.collection, keepId: true };
 			if (data.folders?.length) await Folder.createDocuments(data.folders, opts);
-			await Item.createDocuments(data.items, opts);
+			if (pack.documentName === "Actor") {
+				await Actor.createDocuments(data.actors ?? [], opts);
+			} else {
+				await Item.createDocuments(data.items ?? [], opts);
+			}
 			console.log(`Classes e Extras (T20) | Compêndio "${name}" preenchido a partir de /data.`);
 		} catch (err) {
 			console.error(`Classes e Extras (T20) | Falha ao preencher o compêndio "${name}":`, err);
