@@ -1,8 +1,8 @@
 {
   "id": "classes-extras-t20",
   "title": "Classes e Extras (T20)",
-  "description": "Classes, distinções, raças variantes, origens, poderes, armas, itens mágicos, magias, 93 ameaças com tokens oficiais T20 e conteúdo extra exclusivo das Dragão Brasil (#211 a #233) para o Tormenta20, com Active Effects automatizados. Classes: Sentinela, Comandante (DB #222), Cruzado, Capanga (DB #223), Miragem (DB #211/#231) e Místico (DB #233). Distinções: Campeão das Guildas, Centurião, Explorador Destemido (DB #215), Andarilho do Ocaso (DB #232), Gêmeo do Trovão, Retalhador Panzajiri e Senhor das Chamas (DB #233). Ameaças (DB #215–#233): Licantropos Artonianos (10), Halak-Tûr (6), Criaturas do Pesadelo (10), Expedição Escarlate (3), Vampiros (6), Breves Jornadas (50) e Chefes de Fase (8). Inclui ainda 8 Raças Variantes, 38 Poderes de Combate, Licantropia Artoniana, 20 Divinas Organizações, Arsenal da Alvorada, As 10 Lâminas de Sir Duncan, Bússola da Sina, Origens de Halak-Tûr, condições automáticas + 28 condições extras e melhorias/encantos/maldições.",
-  "version": "0.16.0",
+  "description": "Classes, distinções, raças, origens, poderes, armas, itens mágicos, magias, parceiros, 262 ameaças (80 exclusivas das DBs #215–#233 + 182 do Bestiário de Arton v1.1 & Baú Secreto dos Monstros) e regras extras para Tormenta20 no Foundry VTT (v13 & v14), com Active Effects automatizados. Inclui 6 classes (Sentinela, Comandante, Cruzado, Capanga, Miragem, Místico), 7 distinções, 7 raças do Bestiário de Arton + 7 variantes de DB, 11 Bênçãos Vampíricas, 26 parceiros/familiares, 11 itens/magias do Bestiário (com Errata v1.1), 4 diários de regras (Chefes Finais, Licantropia, Engenhômatos, Baú Secreto), condições automáticas e ponte com t20-hayd-itens.",
+  "version": "0.17.0",
   "authors": [
     {
       "name": "ASCUNCAO"
@@ -107,6 +107,61 @@
         "PLAYER": "NONE",
         "ASSISTANT": "OWNER"
       }
+    },
+    {
+      "name": "bestiario-ameacas",
+      "label": "Bestiário de Arton – Ameaças",
+      "system": "tormenta20",
+      "path": "packs/bestiario-ameacas",
+      "type": "Actor",
+      "ownership": {
+        "PLAYER": "NONE",
+        "ASSISTANT": "OWNER"
+      }
+    },
+    {
+      "name": "bestiario-racas",
+      "label": "Bestiário de Arton – Raças e Poderes",
+      "system": "tormenta20",
+      "path": "packs/bestiario-racas",
+      "type": "Item",
+      "ownership": {
+        "PLAYER": "OBSERVER",
+        "ASSISTANT": "OWNER"
+      }
+    },
+    {
+      "name": "bestiario-parceiros",
+      "label": "Bestiário de Arton – Parceiros e Familiares",
+      "system": "tormenta20",
+      "path": "packs/bestiario-parceiros",
+      "type": "Item",
+      "ownership": {
+        "PLAYER": "OBSERVER",
+        "ASSISTANT": "OWNER"
+      }
+    },
+    {
+      "name": "bestiario-itens",
+      "label": "Bestiário de Arton – Itens, Materiais e Magias",
+      "system": "tormenta20",
+      "path": "packs/bestiario-itens",
+      "type": "Item",
+      "ownership": {
+        "PLAYER": "OBSERVER",
+        "ASSISTANT": "OWNER"
+      }
+    },
+    {
+      "name": "bestiario-diarios",
+      "label": "Bestiário de Arton – Regras e Apêndices",
+      "system": "tormenta20",
+      "path": "packs/bestiario-diarios",
+      "type": "JournalEntry",
+      "ownership": {
+        "PLAYER": "OBSERVER",
+        "ASSISTANT": "OWNER"
+      }
     }
   ],
   "packFolders": [
@@ -121,6 +176,18 @@
         "poderes",
         "complicacoes",
         "ameacas"
+      ]
+    },
+    {
+      "name": "Bestiário de Arton",
+      "sorting": "m",
+      "color": "#7a1c1c",
+      "packs": [
+        "bestiario-ameacas",
+        "bestiario-racas",
+        "bestiario-parceiros",
+        "bestiario-itens",
+        "bestiario-diarios"
       ]
     }
   ],

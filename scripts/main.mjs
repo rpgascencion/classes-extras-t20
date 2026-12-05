@@ -9,7 +9,10 @@ import { ligarEnricherStatus } from "./enricher-status.mjs";
  * JSON em /data. Se o compêndio já tem conteúdo, nada é feito.
  */
 const MODULE_ID = "classes-extras-t20";
-const PACKS = ["classes", "distincoes", "itens", "poderes", "ameacas"];
+const PACKS = [
+	"classes", "distincoes", "itens", "poderes", "ameacas",
+	"bestiario-ameacas", "bestiario-racas", "bestiario-parceiros", "bestiario-itens", "bestiario-diarios"
+];
 
 /* Melhorias de itens superiores: registra no sistema antes de qualquer ficha de item ser aberta */
 Hooks.once("setup", () => { try { registrarMelhorias(); } catch (e) { console.warn("classes-extras-t20 | registrarMelhorias falhou", e); } });
@@ -28,6 +31,8 @@ Hooks.once("ready", async () => {
 			if (data.folders?.length) await Folder.createDocuments(data.folders, opts);
 			if (pack.documentName === "Actor") {
 				await Actor.createDocuments(data.actors ?? [], opts);
+			} else if (pack.documentName === "JournalEntry") {
+				await JournalEntry.createDocuments(data.journals ?? [], opts);
 			} else {
 				await Item.createDocuments(data.items ?? [], opts);
 			}

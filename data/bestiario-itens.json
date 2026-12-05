@@ -1,0 +1,575 @@
+{
+  "folders": [
+    {
+      "_id": "3E9nhwdV5tJcvdAb",
+      "name": "Magias (2)",
+      "type": "Item",
+      "folder": null,
+      "sorting": "a",
+      "sort": 400000,
+      "color": "#283593",
+      "description": "",
+      "flags": {},
+      "_stats": {
+        "systemId": "tormenta20",
+        "systemVersion": "1.5.0",
+        "coreVersion": "13.346"
+      }
+    },
+    {
+      "_id": "QaO2NLcVyp69g349",
+      "name": "Alquímicos, Venenos e Catalisadores (4)",
+      "type": "Item",
+      "folder": null,
+      "sorting": "a",
+      "sort": 300000,
+      "color": "#00695c",
+      "description": "",
+      "flags": {},
+      "_stats": {
+        "systemId": "tormenta20",
+        "systemVersion": "1.5.0",
+        "coreVersion": "13.346"
+      }
+    },
+    {
+      "_id": "Y8nut76oRF7I9kJa",
+      "name": "Armas (2)",
+      "type": "Item",
+      "folder": null,
+      "sorting": "a",
+      "sort": 100000,
+      "color": "#c62828",
+      "description": "",
+      "flags": {},
+      "_stats": {
+        "systemId": "tormenta20",
+        "systemVersion": "1.5.0",
+        "coreVersion": "13.346"
+      }
+    },
+    {
+      "_id": "fZJAnAKwkWWTsqPr",
+      "name": "Materiais Especiais (3)",
+      "type": "Item",
+      "folder": null,
+      "sorting": "a",
+      "sort": 200000,
+      "color": "#5d4037",
+      "description": "",
+      "flags": {},
+      "_stats": {
+        "systemId": "tormenta20",
+        "systemVersion": "1.5.0",
+        "coreVersion": "13.346"
+      }
+    }
+  ],
+  "items": [
+    {
+      "_id": "HCaBosFoIq6Mr9uH",
+      "name": "Mel de Abelha-Grifo",
+      "type": "consumivel",
+      "img": "systems/tormenta20/icons/svg/potion-ball.svg",
+      "folder": "QaO2NLcVyp69g349",
+      "sort": 0,
+      "effects": [],
+      "flags": {
+        "bestiario-de-arton-t20": {
+          "slug": "cons-mel-abelha-grifo"
+        }
+      },
+      "_stats": {
+        "systemId": "tormenta20",
+        "systemVersion": "1.5.0",
+        "coreVersion": "13.346"
+      },
+      "system": {
+        "description": {
+          "value": "<p><strong>Alimentação · T$ 43 · 0,5 espaço.</strong> Dura indefinidamente. Funciona como um <strong>prato especial</strong> que aumenta seu <strong>limite de PM em +2</strong>.</p>",
+          "chat": "",
+          "unidentified": ""
+        },
+        "source": "Bestiário de Arton, p. 20",
+        "qtd": 1,
+        "espacos": 0.5,
+        "preco": 43,
+        "tipo": "alquimico",
+        "ativacao": {
+          "execucao": "action",
+          "custo": 0,
+          "qtd": "",
+          "condicao": "",
+          "special": ""
+        },
+        "rolls": []
+      }
+    },
+    {
+      "_id": "YgAcRPLAKQOsnMOI",
+      "name": "Osso Entalhado (Material Especial Drigg)",
+      "type": "tesouro",
+      "img": "modules/classes-extras-t20/tokens/bestiario/drigg-artesao.webp",
+      "folder": "fZJAnAKwkWWTsqPr",
+      "sort": 0,
+      "effects": [],
+      "flags": {
+        "bestiario-de-arton-t20": {
+          "slug": "mat-osso-entalhado"
+        }
+      },
+      "_stats": {
+        "systemId": "tormenta20",
+        "systemVersion": "1.5.0",
+        "coreVersion": "13.346"
+      },
+      "system": {
+        "description": {
+          "value": "<p>Ossos tratados pelas técnicas de artesanato drigg (requer poder <em>Artesão de Ossos</em>). <strong>Arma (+T$ 300):</strong> um veneno aplicado na arma não desaparece ao fim da cena (acaba ao acertar um ataque). <strong>Armadura e Escudo:</strong> permite aplicar veneno de contato; ao sofrer ataque corpo a corpo, pode gastar o veneno para aplicá-lo no atacante.</p>",
+          "chat": "",
+          "unidentified": ""
+        },
+        "source": "Baú Secreto dos Monstros, p. 2",
+        "qtd": 1,
+        "espacos": 1,
+        "preco": 300,
+        "tipo": "material"
+      }
+    },
+    {
+      "_id": "g8SXDa43X3fd7uxI",
+      "name": "Línguas Amaldiçoadas (Catalisador)",
+      "type": "consumivel",
+      "img": "modules/classes-extras-t20/tokens/bestiario/fera-da-desgraca.webp",
+      "folder": "QaO2NLcVyp69g349",
+      "sort": 0,
+      "effects": [],
+      "flags": {
+        "bestiario-de-arton-t20": {
+          "slug": "cons-linguas-amaldicoadas"
+        }
+      },
+      "_stats": {
+        "systemId": "tormenta20",
+        "systemVersion": "1.5.0",
+        "coreVersion": "13.346"
+      },
+      "system": {
+        "description": {
+          "value": "<p><strong>Catalisador · T$ 150 · 0,5 espaço.</strong> Extraída do cadáver de uma Fera-da-Desgraça (CD 27). Fornece <strong>+2 na CD de magias de necromancia</strong> e, se usada para lançar <em>Rogar Maldição</em>, também <strong>diminui seu custo em –2 PM</strong>.</p>",
+          "chat": "",
+          "unidentified": ""
+        },
+        "source": "Bestiário de Arton, p. 79",
+        "qtd": 1,
+        "espacos": 0.5,
+        "preco": 150,
+        "tipo": "alquimico",
+        "ativacao": {
+          "execucao": "action",
+          "custo": 0,
+          "qtd": "",
+          "condicao": "",
+          "special": ""
+        },
+        "rolls": []
+      }
+    },
+    {
+      "_id": "lUDwcJhGYJMthJ6b",
+      "name": "Cera de Abelha-Grifo (Material Especial)",
+      "type": "tesouro",
+      "img": "modules/classes-extras-t20/tokens/bestiario/abelha-grifo.webp",
+      "folder": "fZJAnAKwkWWTsqPr",
+      "sort": 0,
+      "effects": [],
+      "flags": {
+        "bestiario-de-arton-t20": {
+          "slug": "mat-cera-abelha-grifo"
+        }
+      },
+      "_stats": {
+        "systemId": "tormenta20",
+        "systemVersion": "1.5.0",
+        "coreVersion": "13.346"
+      },
+      "system": {
+        "description": {
+          "value": "<p>Material especial leve, resistente e silencioso extraído das colmeias de abelhas-grifo. Pode ser empregado em <strong>armaduras leves e escudos</strong> (+T$ 1.500): itens feitos desta cera <strong>não aplicam sua penalidade de armadura em Furtividade</strong>.</p>",
+          "chat": "",
+          "unidentified": ""
+        },
+        "source": "Bestiário de Arton, p. 20",
+        "qtd": 1,
+        "espacos": 1,
+        "preco": 1500,
+        "tipo": "material"
+      }
+    },
+    {
+      "_id": "n9YfxcDLD7b2WLdX",
+      "name": "Conjurar Noggs",
+      "type": "magia",
+      "img": "systems/tormenta20/icons/poderes/magia.webp",
+      "folder": "3E9nhwdV5tJcvdAb",
+      "sort": 0,
+      "effects": [],
+      "flags": {
+        "bestiario-de-arton-t20": {
+          "slug": "magia-conjurar-noggs"
+        }
+      },
+      "_stats": {
+        "systemId": "tormenta20",
+        "systemVersion": "1.5.0",
+        "coreVersion": "13.346"
+      },
+      "system": {
+        "description": {
+          "value": "<p><strong>Arcana 2 (Convocação)</strong> · <em>Execução:</em> completa; <em>Alcance:</em> curto; <em>Efeito:</em> 4 noggs conjurados; <em>Duração:</em> sustentada.</p><p>Conjura <strong>4 noggs capangas Médios</strong> (construtos: For 3, Des 1, Def 15, 11 PV, imunes a ácido, RD corte/perfuração 5). Movimento para fazê-los andar (9m) ou padrão para causar <strong>2d6 de corte</strong> cada a criaturas adjacentes.</p><ul><li><strong>+2 PM:</strong> aumenta o número de noggs conjurados em +1.</li><li><strong>+2 PM:</strong> noggs atacam em equipe (somam dano em uma única fonte contra o mesmo alvo; requer 3º círculo).</li></ul>",
+          "chat": "",
+          "unidentified": ""
+        },
+        "source": "Bestiário de Arton, p. 126",
+        "ativacao": {
+          "execucao": "full",
+          "custo": 3,
+          "qtd": "",
+          "condicao": "",
+          "special": ""
+        },
+        "duracao": {
+          "value": 0,
+          "units": "sust",
+          "special": ""
+        },
+        "alcance": "short",
+        "alvo": "",
+        "area": "",
+        "resistencia": {
+          "txt": "",
+          "pericia": "",
+          "atributo": "",
+          "bonus": 0
+        },
+        "circulo": "2",
+        "escola": "conv",
+        "tipo": "arc",
+        "rolls": []
+      }
+    },
+    {
+      "_id": "nlvhN9lhtAIDRXni",
+      "name": "Gládio",
+      "type": "arma",
+      "img": "systems/tormenta20/icons/poderes/combate.webp",
+      "folder": "Y8nut76oRF7I9kJa",
+      "sort": 0,
+      "effects": [],
+      "flags": {
+        "bestiario-de-arton-t20": {
+          "slug": "arma-gladio"
+        }
+      },
+      "_stats": {
+        "systemId": "tormenta20",
+        "systemVersion": "1.5.0",
+        "coreVersion": "13.346"
+      },
+      "system": {
+        "description": {
+          "value": "<p>Uma espada de lâmina curta, mas pesada e sem guarda, com ponta muito afiada. Arma padrão dos legionários do Império de Tauron.</p><p><strong>Arma Marcial de Uma Mão</strong> · T$ 12 · Dano 1d6 · Crítico 19/x3 · Perfuração · 1 espaço.</p>",
+          "chat": "",
+          "unidentified": ""
+        },
+        "source": "Bestiário de Arton, p. 105",
+        "qtd": 1,
+        "espacos": 1,
+        "preco": 12,
+        "equipado": 0,
+        "proficiencia": "marciais",
+        "proposito": "corpo-a-corpo",
+        "empunhadura": "uma",
+        "dano": "1d6",
+        "criticoM": 19,
+        "criticoX": 3,
+        "tipoDano": "perfuracao",
+        "rolls": [
+          {
+            "name": "Ataque",
+            "key": "ataque0",
+            "type": "ataque",
+            "parts": [
+              [
+                "1d20",
+                "",
+                ""
+              ],
+              [
+                "",
+                "",
+                ""
+              ],
+              [
+                "",
+                "",
+                ""
+              ]
+            ],
+            "versatil": ""
+          },
+          {
+            "name": "Dano",
+            "key": "dano1",
+            "type": "dano",
+            "parts": [
+              [
+                "1d6",
+                "perfuracao",
+                ""
+              ]
+            ],
+            "versatil": ""
+          }
+        ]
+      }
+    },
+    {
+      "_id": "oYa6CiR7I1BttmfR",
+      "name": "Carapaça de Ankthyr (Material Especial)",
+      "type": "tesouro",
+      "img": "modules/classes-extras-t20/tokens/bestiario/ankthyr.webp",
+      "folder": "fZJAnAKwkWWTsqPr",
+      "sort": 0,
+      "effects": [],
+      "flags": {
+        "bestiario-de-arton-t20": {
+          "slug": "mat-carapaca-ankthyr"
+        }
+      },
+      "_stats": {
+        "systemId": "tormenta20",
+        "systemVersion": "1.5.0",
+        "coreVersion": "13.346"
+      },
+      "system": {
+        "description": {
+          "value": "<p>Material especial (T$ 2.000/peça) aplicável a armaduras de placas (couraça, meia armadura, armadura de placas, quitina) e escudos. <strong>Armadura leve ou escudo (1 peça):</strong> RD 1. <strong>Armadura pesada (3 peças):</strong> RD 2.</p>",
+          "chat": "",
+          "unidentified": ""
+        },
+        "source": "Bestiário de Arton, p. 25",
+        "qtd": 1,
+        "espacos": 1,
+        "preco": 2000,
+        "tipo": "material"
+      }
+    },
+    {
+      "_id": "rTUIppUnlTJsdjji",
+      "name": "Megalon",
+      "type": "magia",
+      "img": "systems/tormenta20/icons/poderes/magia.webp",
+      "folder": "3E9nhwdV5tJcvdAb",
+      "sort": 0,
+      "effects": [],
+      "flags": {
+        "bestiario-de-arton-t20": {
+          "slug": "magia-megalon"
+        }
+      },
+      "_stats": {
+        "systemId": "tormenta20",
+        "systemVersion": "1.5.0",
+        "coreVersion": "13.346"
+      },
+      "system": {
+        "description": {
+          "value": "<p><strong>Universal 3 (Transmutação)</strong> · <em>Execução:</em> padrão; <em>Alcance:</em> toque; <em>Alvo:</em> 1 animal ou monstro irracional (Int –5 ou –4); <em>Duração:</em> cena; <em>Resistência:</em> Vontade evita.</p><p>Aumenta o tamanho do alvo em uma categoria e fornece <strong>Força +4</strong> e <strong>RD 5</strong>. Se o alvo for um parceiro, ele passa a fornecer <strong>+2 na Defesa</strong> e, 1/rodada, <strong>+1d12 em uma rolagem de dano corpo a corpo</strong> (cumulativo com outros benefícios do parceiro).</p><ul><li><strong>+2 PM:</strong> muda o bônus de dano do parceiro para +2d8.</li><li><strong>+2 PM:</strong> muda o bônus na Defesa do parceiro para +5.</li><li><strong>+4 PM:</strong> além do normal, o parceiro fornece RD 5.</li><li><strong>+4 PM:</strong> muda aumento de tamanho para duas categorias e Força para +6 (requer 4º círculo).</li></ul>",
+          "chat": "",
+          "unidentified": ""
+        },
+        "source": "Bestiário de Arton, p. 117 (Errata v1.1: Transmutação)",
+        "ativacao": {
+          "execucao": "action",
+          "custo": 6,
+          "qtd": "",
+          "condicao": "",
+          "special": ""
+        },
+        "duracao": {
+          "value": 0,
+          "units": "scene",
+          "special": ""
+        },
+        "alcance": "touch",
+        "alvo": "",
+        "area": "",
+        "resistencia": {
+          "txt": "",
+          "pericia": "",
+          "atributo": "",
+          "bonus": 0
+        },
+        "circulo": "3",
+        "escola": "trans",
+        "tipo": "universal",
+        "rolls": []
+      }
+    },
+    {
+      "_id": "uHaOYqp8LAWM2dWA",
+      "name": "Machado de Lenha",
+      "type": "arma",
+      "img": "systems/tormenta20/icons/poderes/combate.webp",
+      "folder": "Y8nut76oRF7I9kJa",
+      "sort": 0,
+      "effects": [],
+      "flags": {
+        "bestiario-de-arton-t20": {
+          "slug": "arma-machado-lenha"
+        }
+      },
+      "_stats": {
+        "systemId": "tormenta20",
+        "systemVersion": "1.5.0",
+        "coreVersion": "13.346"
+      },
+      "system": {
+        "description": {
+          "value": "<p>Uma ferramenta comum cuja lâmina projetada para cortar madeira rígida <strong>ignora 5 pontos de RD de objetos e construtos</strong>.</p><p><strong>Arma Simples de Uma Mão</strong> · T$ 15 · Dano 1d6 · Crítico x3 · Corte · 1 espaço.</p>",
+          "chat": "",
+          "unidentified": ""
+        },
+        "source": "Bestiário de Arton, p. 71",
+        "qtd": 1,
+        "espacos": 1,
+        "preco": 15,
+        "equipado": 0,
+        "proficiencia": "simples",
+        "proposito": "corpo-a-corpo",
+        "empunhadura": "uma",
+        "dano": "1d6",
+        "criticoM": 20,
+        "criticoX": 3,
+        "tipoDano": "corte",
+        "rolls": [
+          {
+            "name": "Ataque",
+            "key": "ataque0",
+            "type": "ataque",
+            "parts": [
+              [
+                "1d20",
+                "",
+                ""
+              ],
+              [
+                "",
+                "",
+                ""
+              ],
+              [
+                "",
+                "",
+                ""
+              ]
+            ],
+            "versatil": ""
+          },
+          {
+            "name": "Dano",
+            "key": "dano1",
+            "type": "dano",
+            "parts": [
+              [
+                "1d6",
+                "corte",
+                ""
+              ]
+            ],
+            "versatil": ""
+          }
+        ]
+      }
+    },
+    {
+      "_id": "xkoGQSpKHGCSsEg8",
+      "name": "Veneno Ósseo (Drigg)",
+      "type": "consumivel",
+      "img": "systems/tormenta20/icons/svg/potion-ball.svg",
+      "folder": "QaO2NLcVyp69g349",
+      "sort": 0,
+      "effects": [],
+      "flags": {
+        "bestiario-de-arton-t20": {
+          "slug": "cons-veneno-osseo"
+        }
+      },
+      "_stats": {
+        "systemId": "tormenta20",
+        "systemVersion": "1.5.0",
+        "coreVersion": "13.346"
+      },
+      "system": {
+        "description": {
+          "value": "<p><strong>Veneno · T$ 20 · 0,5 espaço.</strong> Pó ósseo drigg. <strong>Inalação:</strong> vítima perde <strong>4d4 PV</strong> e fica <strong>sangrando</strong> (perde 2d4 PV).</p>",
+          "chat": "",
+          "unidentified": ""
+        },
+        "source": "Bestiário de Arton, p. 61",
+        "qtd": 1,
+        "espacos": 0.5,
+        "preco": 20,
+        "tipo": "alquimico",
+        "ativacao": {
+          "execucao": "action",
+          "custo": 0,
+          "qtd": "",
+          "condicao": "",
+          "special": ""
+        },
+        "rolls": []
+      }
+    },
+    {
+      "_id": "z2iyD4CRlSq4RUnX",
+      "name": "Bomba Óssea (Drigg)",
+      "type": "consumivel",
+      "img": "systems/tormenta20/icons/svg/potion-ball.svg",
+      "folder": "QaO2NLcVyp69g349",
+      "sort": 0,
+      "effects": [],
+      "flags": {
+        "bestiario-de-arton-t20": {
+          "slug": "cons-bomba-ossea"
+        }
+      },
+      "_stats": {
+        "systemId": "tormenta20",
+        "systemVersion": "1.5.0",
+        "coreVersion": "13.346"
+      },
+      "system": {
+        "description": {
+          "value": "<p><strong>Veneno · T$ 30 · 0,5 espaço.</strong> Ação padrão, arremesso em ponto em alcance curto: criaturas a até 3m perdem <strong>4d4 PV por veneno</strong> e ficam <strong>sangrando</strong> (Fortitude CD Des reduz à metade e evita a condição).</p>",
+          "chat": "",
+          "unidentified": ""
+        },
+        "source": "Baú Secreto dos Monstros, p. 2",
+        "qtd": 1,
+        "espacos": 0.5,
+        "preco": 30,
+        "tipo": "alquimico",
+        "ativacao": {
+          "execucao": "action",
+          "custo": 0,
+          "qtd": "",
+          "condicao": "",
+          "special": ""
+        },
+        "rolls": []
+      }
+    }
+  ]
+}
