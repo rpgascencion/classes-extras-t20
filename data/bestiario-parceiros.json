@@ -1,0 +1,1214 @@
+{
+  "folders": [
+    {
+      "_id": "LPqLa4Oy0OozQ6ld",
+      "name": "Aspectos Divinos",
+      "type": "Item",
+      "folder": null,
+      "sorting": "a",
+      "sort": 300000,
+      "color": "#f9a825",
+      "description": "",
+      "flags": {},
+      "_stats": {
+        "systemId": "tormenta20",
+        "systemVersion": "1.5.0",
+        "coreVersion": "13.346"
+      }
+    },
+    {
+      "_id": "MJausIcT8AM36So4",
+      "name": "Engenhômatos",
+      "type": "Item",
+      "folder": null,
+      "sorting": "a",
+      "sort": 200000,
+      "color": "#e65100",
+      "description": "",
+      "flags": {},
+      "_stats": {
+        "systemId": "tormenta20",
+        "systemVersion": "1.5.0",
+        "coreVersion": "13.346"
+      }
+    },
+    {
+      "_id": "Sh2jIFGLGLw5mroe",
+      "name": "Vestígios Feéricos (Familiares)",
+      "type": "Item",
+      "folder": null,
+      "sorting": "a",
+      "sort": 400000,
+      "color": "#00838f",
+      "description": "",
+      "flags": {},
+      "_stats": {
+        "systemId": "tormenta20",
+        "systemVersion": "1.5.0",
+        "coreVersion": "13.346"
+      }
+    },
+    {
+      "_id": "npdxa2uTBmwoDnWG",
+      "name": "Montarias e Parceiros Especiais",
+      "type": "Item",
+      "folder": null,
+      "sorting": "a",
+      "sort": 100000,
+      "color": "#2e7d32",
+      "description": "",
+      "flags": {},
+      "_stats": {
+        "systemId": "tormenta20",
+        "systemVersion": "1.5.0",
+        "coreVersion": "13.346"
+      }
+    }
+  ],
+  "items": [
+    {
+      "_id": "4IVRoDM052pIXoND",
+      "name": "Aranha Engenhoca",
+      "type": "poder",
+      "img": "modules/classes-extras-t20/tokens/bestiario/aranha-engenhoca.webp",
+      "folder": "MJausIcT8AM36So4",
+      "sort": 0,
+      "system": {
+        "description": {
+          "value": "<p><strong>Tipo:</strong> Engenhômato · <em>Bestiário de Arton, p. 67.</em></p><p>Aranha Engenhoca Construto Minúsculo Iniciativa +4, Percepção +2, visão no escuro Defesa 11, Fort +0, Ref +3, Von –2, redução de eletricidade e fogo 5 Pontos de Vida 7 Deslocamento 6m (4q), escalada 6m (4q) Corpo a Corpo Mordida +4 (1d4+2). Teia (Padrão) A aranha engenhoca dispara teia em um cubo com 6m de lado em alcance curto. Criaturas na área ficam enredadas (Ref CD 14 evita). Uma criatura enredada pode se soltar com uma ação padrão e um teste de Força ou Acrobacia (CD 14). A área ocupada pela teia é terren</p>",
+          "chat": "",
+          "unidentified": ""
+        },
+        "source": "Bestiário de Arton, p. 67",
+        "ativacao": {
+          "execucao": "",
+          "custo": 0,
+          "qtd": "",
+          "condicao": "",
+          "special": ""
+        },
+        "duracao": {
+          "value": 0,
+          "units": "",
+          "special": ""
+        },
+        "alcance": "",
+        "tipo": "geral",
+        "subtipo": "parceiro",
+        "rolls": []
+      },
+      "effects": [],
+      "flags": {
+        "bestiario-de-arton-t20": {
+          "slug": "parceiro-aranha-engenhoca",
+          "partnerType": "Engenhômato"
+        }
+      },
+      "_stats": {
+        "systemId": "tormenta20",
+        "systemVersion": "1.5.0",
+        "coreVersion": "13.346"
+      }
+    },
+    {
+      "_id": "5VoWCH5KBUFuEKWO",
+      "name": "Chacal",
+      "type": "poder",
+      "img": "modules/classes-extras-t20/tokens/bestiario/chacal.webp",
+      "folder": "npdxa2uTBmwoDnWG",
+      "sort": 0,
+      "system": {
+        "description": {
+          "value": "<p><strong>Tipo:</strong> Montaria (Pequeno) · <em>Bestiário de Arton, p. 47.</em></p><p>chacal como mascote ou mesmo como montaria para criaturas muito pequenas, como duendes ou sílfides. Chacal Animal Pequeno Iniciativa +5, Percepção +6, faro, visão na penumbra Defesa 13, Fort +0, Ref +3, Von –1 Pontos de Vida 7 Deslocamento 12m (8q) Corpo a Corpo Mordida +6 (1d4+4). Derrubar (livre) Se o chacal acerta um ataque de mordida, pode fazer a manobra derrubar (teste +6). Táticas de Alcateia Quando flanqueia um inimigo, o chacal recebe +2 no teste de ataque e na rolagem de dano (além do bônus </p>",
+          "chat": "",
+          "unidentified": ""
+        },
+        "source": "Bestiário de Arton, p. 47",
+        "ativacao": {
+          "execucao": "",
+          "custo": 0,
+          "qtd": "",
+          "condicao": "",
+          "special": ""
+        },
+        "duracao": {
+          "value": 0,
+          "units": "",
+          "special": ""
+        },
+        "alcance": "",
+        "tipo": "geral",
+        "subtipo": "parceiro",
+        "rolls": []
+      },
+      "effects": [],
+      "flags": {
+        "bestiario-de-arton-t20": {
+          "slug": "parceiro-chacal",
+          "partnerType": "Montaria (Pequeno)"
+        }
+      },
+      "_stats": {
+        "systemId": "tormenta20",
+        "systemVersion": "1.5.0",
+        "coreVersion": "13.346"
+      }
+    },
+    {
+      "_id": "8of7dn9zUQntVqZn",
+      "name": "Vestígio da Encruzilhada",
+      "type": "poder",
+      "img": "modules/classes-extras-t20/tokens/bestiario/vestigio-da-encruzilhada.webp",
+      "folder": "Sh2jIFGLGLw5mroe",
+      "sort": 0,
+      "system": {
+        "description": {
+          "value": "<p><strong>Tipo:</strong> Familiar · <em>Bestiário de Arton, p. 167.</em></p><p>Vestígio da Encruzilhada Espírito Minúsculo Iniciativa +5, Percepção +6, percepção às cegas, visão no escuro Defesa 12, Fort –1, Ref +3, Von +6, imunidade a surpreendido Pontos de Vida 11 Deslocamento 6m (4q), sem redução por terreno difícil natural Enxurrada de Possibilidades (Padrão) O vestígio da encruzilhada inunda de possibilidades a mente de uma criatura em alcance curto. A vítima sofre 2d6+3 pontos de dano psíquico e fica confusa por 1 rodada (Von CD 15 reduz à metade e evita a condição). Uma criatura só pode fi</p>",
+          "chat": "",
+          "unidentified": ""
+        },
+        "source": "Bestiário de Arton, p. 167",
+        "ativacao": {
+          "execucao": "",
+          "custo": 0,
+          "qtd": "",
+          "condicao": "",
+          "special": ""
+        },
+        "duracao": {
+          "value": 0,
+          "units": "",
+          "special": ""
+        },
+        "alcance": "",
+        "tipo": "geral",
+        "subtipo": "parceiro",
+        "rolls": []
+      },
+      "effects": [],
+      "flags": {
+        "bestiario-de-arton-t20": {
+          "slug": "parceiro-vestigio-da-encruzilhada",
+          "partnerType": "Familiar"
+        }
+      },
+      "_stats": {
+        "systemId": "tormenta20",
+        "systemVersion": "1.5.0",
+        "coreVersion": "13.346"
+      }
+    },
+    {
+      "_id": "FqvZceuGEXBitQdz",
+      "name": "Aspecto de Sszzaas",
+      "type": "poder",
+      "img": "modules/classes-extras-t20/tokens/bestiario/aspecto-de-sszzaas.webp",
+      "folder": "LPqLa4Oy0OozQ6ld",
+      "sort": 0,
+      "system": {
+        "description": {
+          "value": "<p><strong>Tipo:</strong> Aspecto Divino · <em>Bestiário de Arton, p. 32.</em></p><p>Aspecto de Sszzaas Com um sorriso largo e olhar inocente, o desconhecido cumprimenta o grupo. Tudo nele é amigável e acolhedor, projetando a imagem de alguém digno de confiança e amizade. Alguém acima de qualquer suspeita. Aspectos de Sszzaas são duplos, seres capazes de assumir a aparência de indivíduos de qualquer raça, profissão ou classe social. Qualquer que seja a forma que ele adote, ela será sempre adequada à situação e ao momento, cuidadosa e divinamente projetada para não levantar suspeitas e parecer ami</p>",
+          "chat": "",
+          "unidentified": ""
+        },
+        "source": "Bestiário de Arton, p. 32",
+        "ativacao": {
+          "execucao": "",
+          "custo": 0,
+          "qtd": "",
+          "condicao": "",
+          "special": ""
+        },
+        "duracao": {
+          "value": 0,
+          "units": "",
+          "special": ""
+        },
+        "alcance": "",
+        "tipo": "geral",
+        "subtipo": "parceiro",
+        "rolls": []
+      },
+      "effects": [],
+      "flags": {
+        "bestiario-de-arton-t20": {
+          "slug": "parceiro-aspecto-de-sszzaas",
+          "partnerType": "Aspecto Divino"
+        }
+      },
+      "_stats": {
+        "systemId": "tormenta20",
+        "systemVersion": "1.5.0",
+        "coreVersion": "13.346"
+      }
+    },
+    {
+      "_id": "IBmM68x8dzl1Lq2T",
+      "name": "Canifado",
+      "type": "poder",
+      "img": "systems/tormenta20/icons/poderes/destino.webp",
+      "folder": "npdxa2uTBmwoDnWG",
+      "sort": 0,
+      "system": {
+        "description": {
+          "value": "<p><strong>Tipo:</strong> Especial (vigilante) ou Familiar · <em>Bestiário de Arton, p. 39.</em></p><p>Canifado Simpática e brincalhona, a criatura assemelha-se a um cãozinho de pelo curto e colorido, orelhas caídas e um permanente sorriso do qual pende uma língua babona. Revelando sua natureza feérica, possui patas semelhantes às de um coelho, vistosas asas de borboleta e um cintilante par de antenas na cabeça. Diz a lenda que, em um dia distante, um nobre escriba e uma talentosa feiticeira decidiram ter um filho. Preocupados com a segurança da criança — eram tempos conturbados no Reinado —, os amorosos</p>",
+          "chat": "",
+          "unidentified": ""
+        },
+        "source": "Bestiário de Arton, p. 39",
+        "ativacao": {
+          "execucao": "",
+          "custo": 0,
+          "qtd": "",
+          "condicao": "",
+          "special": ""
+        },
+        "duracao": {
+          "value": 0,
+          "units": "",
+          "special": ""
+        },
+        "alcance": "",
+        "tipo": "geral",
+        "subtipo": "parceiro",
+        "rolls": []
+      },
+      "effects": [],
+      "flags": {
+        "bestiario-de-arton-t20": {
+          "slug": "parceiro-canifado",
+          "partnerType": "Especial (vigilante) ou Familiar"
+        }
+      },
+      "_stats": {
+        "systemId": "tormenta20",
+        "systemVersion": "1.5.0",
+        "coreVersion": "13.346"
+      }
+    },
+    {
+      "_id": "LqmYSRinL592wPRG",
+      "name": "Cão Engenhoca",
+      "type": "poder",
+      "img": "modules/classes-extras-t20/tokens/bestiario/cao-engenhoca.webp",
+      "folder": "MJausIcT8AM36So4",
+      "sort": 0,
+      "system": {
+        "description": {
+          "value": "<p><strong>Tipo:</strong> Engenhômato · <em>Bestiário de Arton, p. 67.</em></p><p>Cão engenhoca Cão engenhoca Aranha Aranha engenhoca engenhoca Coruja Coruja engenhoca engenhoca Criaturas Cão Engenhoca Construto Pequeno Iniciativa +5, Percepção +4, faro, visão no escuro Defesa 16, Fort +11, Ref +5, Von +0, redução de eletricidade e fogo 5 Pontos de Vida 35 Deslocamento 12m (8q) Corpo a Corpo Mordida +9 (1d8+4 mais 2d6 eletricidade). Chamado da Matilha (Padrão) Uma vez por cena, o cão engenhoca cria uma cópia sua feita de eletricidade que dura até o fim da cena ou até ele morrer. Uma vez p</p>",
+          "chat": "",
+          "unidentified": ""
+        },
+        "source": "Bestiário de Arton, p. 67",
+        "ativacao": {
+          "execucao": "",
+          "custo": 0,
+          "qtd": "",
+          "condicao": "",
+          "special": ""
+        },
+        "duracao": {
+          "value": 0,
+          "units": "",
+          "special": ""
+        },
+        "alcance": "",
+        "tipo": "geral",
+        "subtipo": "parceiro",
+        "rolls": []
+      },
+      "effects": [],
+      "flags": {
+        "bestiario-de-arton-t20": {
+          "slug": "parceiro-cao-engenhoca",
+          "partnerType": "Engenhômato"
+        }
+      },
+      "_stats": {
+        "systemId": "tormenta20",
+        "systemVersion": "1.5.0",
+        "coreVersion": "13.346"
+      }
+    },
+    {
+      "_id": "MoRQeksl0c4tYDBu",
+      "name": "Aspecto de Azgher",
+      "type": "poder",
+      "img": "modules/classes-extras-t20/tokens/bestiario/aspecto-de-azgher.webp",
+      "folder": "LPqLa4Oy0OozQ6ld",
+      "sort": 0,
+      "system": {
+        "description": {
+          "value": "<p><strong>Tipo:</strong> Aspecto Divino · <em>Bestiário de Arton, p. 27.</em></p><p>Aspecto de Azgher O guerreiro sar-allan traja as vestes típicas de seu povo e ostenta as tradicionais cimitarra e arco. Um lenço leve, enrolado de forma elaborada, cobre a cabeça e o rosto, revelando apenas olhos castanhos profundos que, por vezes, parecem cintilar com o brilho do sol. Seus movimentos são ágeis e firmes, e sua voz carrega ao mesmo tempo sabedoria e franqueza. Aspectos de Azgher sempre se apresentam como habitantes de Halak-Tûr, embora possam adotar a aparência de qualquer um dos povos do deserto</p>",
+          "chat": "",
+          "unidentified": ""
+        },
+        "source": "Bestiário de Arton, p. 27",
+        "ativacao": {
+          "execucao": "",
+          "custo": 0,
+          "qtd": "",
+          "condicao": "",
+          "special": ""
+        },
+        "duracao": {
+          "value": 0,
+          "units": "",
+          "special": ""
+        },
+        "alcance": "",
+        "tipo": "geral",
+        "subtipo": "parceiro",
+        "rolls": []
+      },
+      "effects": [],
+      "flags": {
+        "bestiario-de-arton-t20": {
+          "slug": "parceiro-aspecto-de-azgher",
+          "partnerType": "Aspecto Divino"
+        }
+      },
+      "_stats": {
+        "systemId": "tormenta20",
+        "systemVersion": "1.5.0",
+        "coreVersion": "13.346"
+      }
+    },
+    {
+      "_id": "NRDrLbNjNvoroxFO",
+      "name": "Golfinho",
+      "type": "poder",
+      "img": "systems/tormenta20/icons/poderes/destino.webp",
+      "folder": "npdxa2uTBmwoDnWG",
+      "sort": 0,
+      "system": {
+        "description": {
+          "value": "<p><strong>Tipo:</strong> Especial (combatente) · <em>Bestiário de Arton, p. 86.</em></p><p>Golfinho Subitamente, várias cabeças acinzentadas de focinho alongado e liso surgem na superfície do mar. São golfinhos, que batem suas caudas com força na água, avisando que alguma ameaça está por vir. Encontrados em todos os mares e oceanos de Arton, estes mamíferos marinhos são mansos, sociáveis e muito inteligentes. Gostam da presença de humanoides, acompanhando suas embarcações enquanto saltam e fazem piruetas. Alguns bandos vivem próximos a comunidades costeiras, acompanhando barcos de pesca e ind</p>",
+          "chat": "",
+          "unidentified": ""
+        },
+        "source": "Bestiário de Arton, p. 86",
+        "ativacao": {
+          "execucao": "",
+          "custo": 0,
+          "qtd": "",
+          "condicao": "",
+          "special": ""
+        },
+        "duracao": {
+          "value": 0,
+          "units": "",
+          "special": ""
+        },
+        "alcance": "",
+        "tipo": "geral",
+        "subtipo": "parceiro",
+        "rolls": []
+      },
+      "effects": [],
+      "flags": {
+        "bestiario-de-arton-t20": {
+          "slug": "parceiro-golfinho",
+          "partnerType": "Especial (combatente)"
+        }
+      },
+      "_stats": {
+        "systemId": "tormenta20",
+        "systemVersion": "1.5.0",
+        "coreVersion": "13.346"
+      }
+    },
+    {
+      "_id": "QXvnIgusxEL7HdMZ",
+      "name": "Aspecto de Tenebra",
+      "type": "poder",
+      "img": "modules/classes-extras-t20/tokens/bestiario/aspecto-de-tenebra.webp",
+      "folder": "LPqLa4Oy0OozQ6ld",
+      "sort": 0,
+      "system": {
+        "description": {
+          "value": "<p><strong>Tipo:</strong> Aspecto Divino · <em>Bestiário de Arton, p. 33.</em></p><p>Aspecto de Tenebra Em meio à escuridão, dois pontos prateados se tornam visíveis. Logo, eles se revelam ser os olhos de uma pequena gata negra que se aproxima, manhosa e sorrateira. Um observador mais atento pode notar o que parece uma certa malícia na forma de um sorriso astuto, reforçado pelo andar firme e decidido. A natureza mágica da criatura se torna evidente quando ela fala, com uma voz aveludada e quase sensual. Embora geralmente escolha formas mais imponentes para seu avatar, quando se trata de manifesta</p>",
+          "chat": "",
+          "unidentified": ""
+        },
+        "source": "Bestiário de Arton, p. 33",
+        "ativacao": {
+          "execucao": "",
+          "custo": 0,
+          "qtd": "",
+          "condicao": "",
+          "special": ""
+        },
+        "duracao": {
+          "value": 0,
+          "units": "",
+          "special": ""
+        },
+        "alcance": "",
+        "tipo": "geral",
+        "subtipo": "parceiro",
+        "rolls": []
+      },
+      "effects": [],
+      "flags": {
+        "bestiario-de-arton-t20": {
+          "slug": "parceiro-aspecto-de-tenebra",
+          "partnerType": "Aspecto Divino"
+        }
+      },
+      "_stats": {
+        "systemId": "tormenta20",
+        "systemVersion": "1.5.0",
+        "coreVersion": "13.346"
+      }
+    },
+    {
+      "_id": "RoTLejVl2zZIngM5",
+      "name": "Aspecto de Thwor",
+      "type": "poder",
+      "img": "modules/classes-extras-t20/tokens/bestiario/aspecto-de-thwor.webp",
+      "folder": "LPqLa4Oy0OozQ6ld",
+      "sort": 0,
+      "system": {
+        "description": {
+          "value": "<p><strong>Tipo:</strong> Aspecto Divino · <em>Bestiário de Arton, p. 33.</em></p><p>Aspecto de Thwor A manifestação tem o aspecto inconfundível de um punho fechado, escuro, inteiramente feito de ferro. Grande como um boi, parece perfeitamente capaz de derrubar a mais grossa muralha ou nocautear o maior dos dragões. Os aspectos são seres de existência breve invocados em batalha por conjuradores divinos, ou surgindo espontaneamente em qualquer parte quando um deus assim deseja. Quase todos têm a aparência da divindade original, às vezes em versão caricata, exagerada. Não é o caso de Thwor. O asp</p>",
+          "chat": "",
+          "unidentified": ""
+        },
+        "source": "Bestiário de Arton, p. 33",
+        "ativacao": {
+          "execucao": "",
+          "custo": 0,
+          "qtd": "",
+          "condicao": "",
+          "special": ""
+        },
+        "duracao": {
+          "value": 0,
+          "units": "",
+          "special": ""
+        },
+        "alcance": "",
+        "tipo": "geral",
+        "subtipo": "parceiro",
+        "rolls": []
+      },
+      "effects": [],
+      "flags": {
+        "bestiario-de-arton-t20": {
+          "slug": "parceiro-aspecto-de-thwor",
+          "partnerType": "Aspecto Divino"
+        }
+      },
+      "_stats": {
+        "systemId": "tormenta20",
+        "systemVersion": "1.5.0",
+        "coreVersion": "13.346"
+      }
+    },
+    {
+      "_id": "Y6DrzJ7By0Oknup4",
+      "name": "Texugo",
+      "type": "poder",
+      "img": "systems/tormenta20/icons/poderes/destino.webp",
+      "folder": "npdxa2uTBmwoDnWG",
+      "sort": 0,
+      "system": {
+        "description": {
+          "value": "<p><strong>Tipo:</strong> Especial (combatente) · <em>Bestiário de Arton, p. 155.</em></p><p>Texugo A criaturinha de pelos curtos e escuros exibe as garras dianteiras e a boca repleta de dentes. Apesar do tamanho diminuto, não parece nem um pouco intimidada pela presença de vocês. Texugos são pequenos animais de pernas curtas e atarracadas, pelagem em tons de preto, cinza e branco e dotados de garras curtas, mas poderosas. Vivem em pequenas cavernas, tocas sob as raízes de árvores ou frestas de ruínas abandonadas. Exímios caçadores, são conhecidos por sua coragem e fúria, bem como pela capaci</p>",
+          "chat": "",
+          "unidentified": ""
+        },
+        "source": "Bestiário de Arton, p. 155",
+        "ativacao": {
+          "execucao": "",
+          "custo": 0,
+          "qtd": "",
+          "condicao": "",
+          "special": ""
+        },
+        "duracao": {
+          "value": 0,
+          "units": "",
+          "special": ""
+        },
+        "alcance": "",
+        "tipo": "geral",
+        "subtipo": "parceiro",
+        "rolls": []
+      },
+      "effects": [],
+      "flags": {
+        "bestiario-de-arton-t20": {
+          "slug": "parceiro-texugo",
+          "partnerType": "Especial (combatente)"
+        }
+      },
+      "_stats": {
+        "systemId": "tormenta20",
+        "systemVersion": "1.5.0",
+        "coreVersion": "13.346"
+      }
+    },
+    {
+      "_id": "aPsWsSIx00VyZ34c",
+      "name": "Aspecto de Megalokk",
+      "type": "poder",
+      "img": "modules/classes-extras-t20/tokens/bestiario/aspecto-de-megalokk.webp",
+      "folder": "LPqLa4Oy0OozQ6ld",
+      "sort": 0,
+      "system": {
+        "description": {
+          "value": "<p><strong>Tipo:</strong> Aspecto Divino · <em>Bestiário de Arton, p. 28.</em></p><p>Aspecto de Megalokk O monstro quadrúpede parece feito com partes de muitos outros, mas é difícil dizer quais. São tantas cabeças, patas, caudas e asas que não se consegue contar. A única certeza é que ele parece enlouquecido de ódio, como se a própria presença de outros seres fosse intolerável. Como outros aspectos dos deuses, este monstro quimérico enfurecido é uma criatura mortal de existência breve, enviada por Megalokk para atender às preces de seus servos — ou, quando ele assim deseja, para destruir inimigos.</p>",
+          "chat": "",
+          "unidentified": ""
+        },
+        "source": "Bestiário de Arton, p. 28",
+        "ativacao": {
+          "execucao": "",
+          "custo": 0,
+          "qtd": "",
+          "condicao": "",
+          "special": ""
+        },
+        "duracao": {
+          "value": 0,
+          "units": "",
+          "special": ""
+        },
+        "alcance": "",
+        "tipo": "geral",
+        "subtipo": "parceiro",
+        "rolls": []
+      },
+      "effects": [],
+      "flags": {
+        "bestiario-de-arton-t20": {
+          "slug": "parceiro-aspecto-de-megalokk",
+          "partnerType": "Aspecto Divino"
+        }
+      },
+      "_stats": {
+        "systemId": "tormenta20",
+        "systemVersion": "1.5.0",
+        "coreVersion": "13.346"
+      }
+    },
+    {
+      "_id": "bVvWl66iSlYtkSWf",
+      "name": "Lagarto-Elétrico",
+      "type": "poder",
+      "img": "modules/classes-extras-t20/tokens/bestiario/lagarto-eletrico.webp",
+      "folder": "npdxa2uTBmwoDnWG",
+      "sort": 0,
+      "system": {
+        "description": {
+          "value": "<p><strong>Tipo:</strong> Especial (destruidor) ou Familiar · <em>Bestiário de Arton, p. 100.</em></p><p>Lagarto-Elétrico Monstro Pequeno Iniciativa +5, Percepção +5, faro, visão na penumbra Defesa 15, Fort +5, Ref +10, Von +1, evasão, imunidade a eletricidade Pontos de Vida 24 Deslocamento 12m (8q), natação 9m (6q) Corpo a Corpo Mordida +7 (1d6+3). Choque (Padrão) O lagarto-elétrico dispara uma descarga elétrica em uma criatura em alcance curto. O alvo fica atordoado por 1 rodada (apenas uma vez por cena) e sofre 3d6+3 pontos de dano de eletricidade (Ref CD 16 reduz à metade e evita a condição). Relâmpago Conjunt</p>",
+          "chat": "",
+          "unidentified": ""
+        },
+        "source": "Bestiário de Arton, p. 100",
+        "ativacao": {
+          "execucao": "",
+          "custo": 0,
+          "qtd": "",
+          "condicao": "",
+          "special": ""
+        },
+        "duracao": {
+          "value": 0,
+          "units": "",
+          "special": ""
+        },
+        "alcance": "",
+        "tipo": "geral",
+        "subtipo": "parceiro",
+        "rolls": []
+      },
+      "effects": [],
+      "flags": {
+        "bestiario-de-arton-t20": {
+          "slug": "parceiro-lagarto-eletrico",
+          "partnerType": "Especial (destruidor) ou Familiar"
+        }
+      },
+      "_stats": {
+        "systemId": "tormenta20",
+        "systemVersion": "1.5.0",
+        "coreVersion": "13.346"
+      }
+    },
+    {
+      "_id": "bkuAB8eEjhC9smv8",
+      "name": "Grifo Celestial",
+      "type": "poder",
+      "img": "modules/classes-extras-t20/tokens/bestiario/grifo-celestial.webp",
+      "folder": "npdxa2uTBmwoDnWG",
+      "sort": 0,
+      "system": {
+        "description": {
+          "value": "<p><strong>Tipo:</strong> Montaria (Enorme) · <em>Bestiário de Arton, p. 88.</em></p><p>Grifo Celestial A fera imponente lembra outros grifos que vocês já viram, mas maior, com uma pelagem ainda mais dourada e reluzente. Tem dois pares de asas brancas e luminosas, como as de anjos. Apesar da aparência de predador, seu olhar é calmo e repleto de serenidade. Enquanto grifos comuns existem em estado selvagem e são mais ou menos acessíveis, o grifo celestial é uma versão extraplanar do animal — maior, mais inteligente e ainda mais majestoso. São encontrados facilmente apenas em Arbória, o Reino de Al</p>",
+          "chat": "",
+          "unidentified": ""
+        },
+        "source": "Bestiário de Arton, p. 88",
+        "ativacao": {
+          "execucao": "",
+          "custo": 0,
+          "qtd": "",
+          "condicao": "",
+          "special": ""
+        },
+        "duracao": {
+          "value": 0,
+          "units": "",
+          "special": ""
+        },
+        "alcance": "",
+        "tipo": "geral",
+        "subtipo": "parceiro",
+        "rolls": []
+      },
+      "effects": [],
+      "flags": {
+        "bestiario-de-arton-t20": {
+          "slug": "parceiro-grifo-celestial",
+          "partnerType": "Montaria (Enorme)"
+        }
+      },
+      "_stats": {
+        "systemId": "tormenta20",
+        "systemVersion": "1.5.0",
+        "coreVersion": "13.346"
+      }
+    },
+    {
+      "_id": "eVS04VBt4e0FPXrI",
+      "name": "Alce",
+      "type": "poder",
+      "img": "systems/tormenta20/icons/poderes/destino.webp",
+      "folder": "npdxa2uTBmwoDnWG",
+      "sort": 0,
+      "system": {
+        "description": {
+          "value": "<p><strong>Tipo:</strong> Montaria (Grande) · <em>Bestiário de Arton, p. 21.</em></p><p>Alce O pacato animal, maior que um cavalo, é um herbívoro dotado de uma grande galhada larga e achatada. Sem parar de mordiscar os brotos de um arbusto, olha para vocês de forma complacente. A calma em seu olhar contrasta com seu tamanho e imponência. Alces vivem em florestas, bosques e próximo de rios e lagos, onde se alimentam de brotos e folhas de árvores ou de vegetação aquática. Pacatos e tímidos, preferem fugir a lutar. Entretanto, se necessário, vão se defender usando seus poderosos chifres, </p>",
+          "chat": "",
+          "unidentified": ""
+        },
+        "source": "Bestiário de Arton, p. 21",
+        "ativacao": {
+          "execucao": "",
+          "custo": 0,
+          "qtd": "",
+          "condicao": "",
+          "special": ""
+        },
+        "duracao": {
+          "value": 0,
+          "units": "",
+          "special": ""
+        },
+        "alcance": "",
+        "tipo": "geral",
+        "subtipo": "parceiro",
+        "rolls": []
+      },
+      "effects": [],
+      "flags": {
+        "bestiario-de-arton-t20": {
+          "slug": "parceiro-alce",
+          "partnerType": "Montaria (Grande)"
+        }
+      },
+      "_stats": {
+        "systemId": "tormenta20",
+        "systemVersion": "1.5.0",
+        "coreVersion": "13.346"
+      }
+    },
+    {
+      "_id": "fYeXQHd1jxvUgQuN",
+      "name": "Hipogrifo",
+      "type": "poder",
+      "img": "modules/classes-extras-t20/tokens/bestiario/hipogrifo.webp",
+      "folder": "npdxa2uTBmwoDnWG",
+      "sort": 0,
+      "system": {
+        "description": {
+          "value": "<p><strong>Tipo:</strong> Montaria (Grande) · <em>Bestiário de Arton, p. 94.</em></p><p>Hipogrifo Monstro Grande Iniciativa +9, Percepção +6, visão no escuro Defesa 18, Fort +7, Ref +13, Von +3, imunidade a confusão Pontos de Vida 75 Deslocamento 15m (10q), voo 30m (20q) Corpo a Corpo Mordida +12 (1d8+4) e duas garras +12 (1d4+4) ou cascos +12 (2d4+4). Coice (Movimento) Se estiver flanqueado, o hipogrifo faz um ataque com seus cascos. For 4, Des 4, Con 3, Int –4, Sab 1, Car –1 Perícias Atletismo +9. Tesouro Metade. Parceiro O hipogrifo é um parceiro montaria (Grande) que fornece os benefíci</p>",
+          "chat": "",
+          "unidentified": ""
+        },
+        "source": "Bestiário de Arton, p. 94",
+        "ativacao": {
+          "execucao": "",
+          "custo": 0,
+          "qtd": "",
+          "condicao": "",
+          "special": ""
+        },
+        "duracao": {
+          "value": 0,
+          "units": "",
+          "special": ""
+        },
+        "alcance": "",
+        "tipo": "geral",
+        "subtipo": "parceiro",
+        "rolls": []
+      },
+      "effects": [],
+      "flags": {
+        "bestiario-de-arton-t20": {
+          "slug": "parceiro-hipogrifo",
+          "partnerType": "Montaria (Grande)"
+        }
+      },
+      "_stats": {
+        "systemId": "tormenta20",
+        "systemVersion": "1.5.0",
+        "coreVersion": "13.346"
+      }
+    },
+    {
+      "_id": "ghLR7DS6lLQXZtxL",
+      "name": "Corcel das Trevas",
+      "type": "poder",
+      "img": "modules/classes-extras-t20/tokens/bestiario/corcel-das-trevas.webp",
+      "folder": "npdxa2uTBmwoDnWG",
+      "sort": 0,
+      "system": {
+        "description": {
+          "value": "<p><strong>Tipo:</strong> Montaria (Grande) · <em>Bestiário de Arton, p. 50.</em></p><p>Corcel das Trevas O enorme corcel ergue a cabeça desafiadoramente. Seu pelo negro emoldurado por crina e cauda feitas de filamentos de ar congelado. Seus olhos são cristalinos, azulados e expressivos, e os cascos e narinas emanam sombras frias e profanas. A cada respiração, uma energia sombria pulsa de seu peito semitranslúcido, revelando o gélido coração de trevas em seu interior. Corcéis das trevas são poderosos espíritos com a forma de cavalos negros nativos de Sombria. Criados por Tenebra para servir de mont</p>",
+          "chat": "",
+          "unidentified": ""
+        },
+        "source": "Bestiário de Arton, p. 50",
+        "ativacao": {
+          "execucao": "",
+          "custo": 0,
+          "qtd": "",
+          "condicao": "",
+          "special": ""
+        },
+        "duracao": {
+          "value": 0,
+          "units": "",
+          "special": ""
+        },
+        "alcance": "",
+        "tipo": "geral",
+        "subtipo": "parceiro",
+        "rolls": []
+      },
+      "effects": [],
+      "flags": {
+        "bestiario-de-arton-t20": {
+          "slug": "parceiro-corcel-das-trevas",
+          "partnerType": "Montaria (Grande)"
+        }
+      },
+      "_stats": {
+        "systemId": "tormenta20",
+        "systemVersion": "1.5.0",
+        "coreVersion": "13.346"
+      }
+    },
+    {
+      "_id": "l5FwjV1JzRneRNvB",
+      "name": "Urso Engenhoca",
+      "type": "poder",
+      "img": "modules/classes-extras-t20/tokens/bestiario/urso-engenhoca.webp",
+      "folder": "MJausIcT8AM36So4",
+      "sort": 0,
+      "system": {
+        "description": {
+          "value": "<p><strong>Tipo:</strong> Engenhômato · <em>Bestiário de Arton, p. 67.</em></p><p>Urso Engenhoca Construto Grande Iniciativa +4, Percepção +5, visão no escuro Defesa 21, Fort +15, Ref +9, Von +3, redução de dano 5, redução de eletricidade e fogo 5 Pontos de Vida 105 Deslocamento 12m (8q) Corpo a Corpo Duas garras +14 (2d6+4). Salto Defensivo (Reação) Uma vez por rodada, o urso engenhoca recebe +5 na Defesa e em testes de Reflexos contra um ataque ou efeito que esteja prestes a atingi-lo. Após a resolução do efeito, ele salta para um espaço adjacente desocupado. For 5, Des 1, Con 6, Int —, </p>",
+          "chat": "",
+          "unidentified": ""
+        },
+        "source": "Bestiário de Arton, p. 67",
+        "ativacao": {
+          "execucao": "",
+          "custo": 0,
+          "qtd": "",
+          "condicao": "",
+          "special": ""
+        },
+        "duracao": {
+          "value": 0,
+          "units": "",
+          "special": ""
+        },
+        "alcance": "",
+        "tipo": "geral",
+        "subtipo": "parceiro",
+        "rolls": []
+      },
+      "effects": [],
+      "flags": {
+        "bestiario-de-arton-t20": {
+          "slug": "parceiro-urso-engenhoca",
+          "partnerType": "Engenhômato"
+        }
+      },
+      "_stats": {
+        "systemId": "tormenta20",
+        "systemVersion": "1.5.0",
+        "coreVersion": "13.346"
+      }
+    },
+    {
+      "_id": "qRKmPXCTsUYMYS6g",
+      "name": "Hipogrifo de Nimb",
+      "type": "poder",
+      "img": "systems/tormenta20/icons/poderes/destino.webp",
+      "folder": "npdxa2uTBmwoDnWG",
+      "sort": 0,
+      "system": {
+        "description": {
+          "value": "<p><strong>Tipo:</strong> Montaria (Grande) · <em>Bestiário de Arton, p. 95.</em></p><p>Hipogrifo de Nimb Espírito (celestial) Grande Iniciativa +20, Percepção +17, visão no escuro Defesa 50, Fort +15, Ref +28, Von +22, imunidade a efeitos de adivinhação, encantamento, metamorfose, mentais e movimento, redução de dano 10, resistência a magia +5 Pontos de Vida 750 Deslocamento 15m (10q), voo 36m (24q) Pontos de Mana 5d20 Corpo a Corpo Mordida +39 (4d10+25) e duas garras +39 (2d8+25) ou cascos +39 (4d8+25). Alterar Forma (Padrão) O Hipogrifo de Nimb assume a forma de um humano com vestes leves e colo</p>",
+          "chat": "",
+          "unidentified": ""
+        },
+        "source": "Bestiário de Arton, p. 95",
+        "ativacao": {
+          "execucao": "",
+          "custo": 0,
+          "qtd": "",
+          "condicao": "",
+          "special": ""
+        },
+        "duracao": {
+          "value": 0,
+          "units": "",
+          "special": ""
+        },
+        "alcance": "",
+        "tipo": "geral",
+        "subtipo": "parceiro",
+        "rolls": []
+      },
+      "effects": [],
+      "flags": {
+        "bestiario-de-arton-t20": {
+          "slug": "parceiro-hipogrifo-de-nimb",
+          "partnerType": "Montaria (Grande)"
+        }
+      },
+      "_stats": {
+        "systemId": "tormenta20",
+        "systemVersion": "1.5.0",
+        "coreVersion": "13.346"
+      }
+    },
+    {
+      "_id": "qwN0gmzUb3YJEs9I",
+      "name": "Vestígio da Transformação",
+      "type": "poder",
+      "img": "systems/tormenta20/icons/poderes/destino.webp",
+      "folder": "Sh2jIFGLGLw5mroe",
+      "sort": 0,
+      "system": {
+        "description": {
+          "value": "<p><strong>Tipo:</strong> Familiar · <em>Bestiário de Arton, p. 167.</em></p><p>Vestígio da Transformação Espírito Minúsculo Iniciativa +3, Percepção +5, visão no escuro Defesa 12, Fort +6, Ref –1, Von +3, imunidade a efeitos de metamorfose Pontos de Vida 11 Deslocamento 6m (4q), sem redução por terreno difícil natural Corpo a Corpo Chuva de petelecos x4 +5 (1d4, impacto). Transformação Feérica (Completa) O vestígio da transformação muda de forma e aparência até o fim da cena, como no efeito básico da magia Metamorfose ( Tormenta20 , p. 198). Ele pode usar esta habilidade uma vez por cena. e For –1</p>",
+          "chat": "",
+          "unidentified": ""
+        },
+        "source": "Bestiário de Arton, p. 167",
+        "ativacao": {
+          "execucao": "",
+          "custo": 0,
+          "qtd": "",
+          "condicao": "",
+          "special": ""
+        },
+        "duracao": {
+          "value": 0,
+          "units": "",
+          "special": ""
+        },
+        "alcance": "",
+        "tipo": "geral",
+        "subtipo": "parceiro",
+        "rolls": []
+      },
+      "effects": [],
+      "flags": {
+        "bestiario-de-arton-t20": {
+          "slug": "parceiro-vestigio-da-transformacao",
+          "partnerType": "Familiar"
+        }
+      },
+      "_stats": {
+        "systemId": "tormenta20",
+        "systemVersion": "1.5.0",
+        "coreVersion": "13.346"
+      }
+    },
+    {
+      "_id": "sx2VlETpRx10UPeb",
+      "name": "Coruja-Gigante",
+      "type": "poder",
+      "img": "systems/tormenta20/icons/poderes/destino.webp",
+      "folder": "npdxa2uTBmwoDnWG",
+      "sort": 0,
+      "system": {
+        "description": {
+          "value": "<p><strong>Tipo:</strong> Montaria (Grande) · <em>Bestiário de Arton, p. 51.</em></p><p>Coruja-Gigante O ser alado possui a forma e a aparência de uma coruja branca, mas com o tamanho e o porte de um grande grifo. Seus olhos largos e amarelos transmitem uma profunda sabedoria e deixam transparecer sua natureza mística. Corujas-gigantes são grandes aves mágicas. De hábitos semelhantes aos de suas parentes menores, vivem em ninhos no topo de grandes árvores ou montanhas, de onde saem à noite para caçar e encontrar seus pares. Por sua inteligência, muitas vezes assumem um papel de protetoras das te</p>",
+          "chat": "",
+          "unidentified": ""
+        },
+        "source": "Bestiário de Arton, p. 51",
+        "ativacao": {
+          "execucao": "",
+          "custo": 0,
+          "qtd": "",
+          "condicao": "",
+          "special": ""
+        },
+        "duracao": {
+          "value": 0,
+          "units": "",
+          "special": ""
+        },
+        "alcance": "",
+        "tipo": "geral",
+        "subtipo": "parceiro",
+        "rolls": []
+      },
+      "effects": [],
+      "flags": {
+        "bestiario-de-arton-t20": {
+          "slug": "parceiro-coruja-gigante",
+          "partnerType": "Montaria (Grande)"
+        }
+      },
+      "_stats": {
+        "systemId": "tormenta20",
+        "systemVersion": "1.5.0",
+        "coreVersion": "13.346"
+      }
+    },
+    {
+      "_id": "taTnzjJkn1DlBWv3",
+      "name": "Vestígio do Limiar",
+      "type": "poder",
+      "img": "systems/tormenta20/icons/poderes/destino.webp",
+      "folder": "Sh2jIFGLGLw5mroe",
+      "sort": 0,
+      "system": {
+        "description": {
+          "value": "<p><strong>Tipo:</strong> Familiar · <em>Bestiário de Arton, p. 167.</em></p><p>Vestígio do Limiar Espírito Minúsculo Iniciativa +4, Percepção +3, visão no escuro Defesa 12, Fort +3, Ref +6, Von –1 Pontos de Vida 11 Deslocamento 6m (4q), sem redução por terreno difícil natural Natureza Dual Cada vestígio do limiar é formado por duas características do mundo natural. Escolha dois tipos de dano ( Tormenta20 , p. 230) para representar essas características. O vestígio recebe redução 10 contra dano desses tipos e cada metade do dano de seu Raio Combinado é de um desses tipos. Raio Combinado (Pad</p>",
+          "chat": "",
+          "unidentified": ""
+        },
+        "source": "Bestiário de Arton, p. 167",
+        "ativacao": {
+          "execucao": "",
+          "custo": 0,
+          "qtd": "",
+          "condicao": "",
+          "special": ""
+        },
+        "duracao": {
+          "value": 0,
+          "units": "",
+          "special": ""
+        },
+        "alcance": "",
+        "tipo": "geral",
+        "subtipo": "parceiro",
+        "rolls": []
+      },
+      "effects": [],
+      "flags": {
+        "bestiario-de-arton-t20": {
+          "slug": "parceiro-vestigio-do-limiar",
+          "partnerType": "Familiar"
+        }
+      },
+      "_stats": {
+        "systemId": "tormenta20",
+        "systemVersion": "1.5.0",
+        "coreVersion": "13.346"
+      }
+    },
+    {
+      "_id": "ufeg0piz1EGCk8J2",
+      "name": "Grifilho",
+      "type": "poder",
+      "img": "modules/classes-extras-t20/tokens/bestiario/grifilho.webp",
+      "folder": "npdxa2uTBmwoDnWG",
+      "sort": 0,
+      "system": {
+        "description": {
+          "value": "<p><strong>Tipo:</strong> Especial (perseguidor) ou Familiar · <em>Bestiário de Arton, p. 87.</em></p><p>Grifilho Inicialmente, a simpática criaturinha parece um filhote de grifo. Observando com mais atenção, porém, fica claro que se trata de outra espécie — em vez de traços de leão e águia, ela tem o corpo e as patas traseiras de um gato doméstico e as patas dianteiras, asas e cabeça de uma curiosa corujinha. Assim como grifos, grifilhos combinam características físicas e comportamentais de dois hábeis predadores. Entretanto, são menos agressivos e possuem uma natureza muito mais curiosa e brincalhona que</p>",
+          "chat": "",
+          "unidentified": ""
+        },
+        "source": "Bestiário de Arton, p. 87",
+        "ativacao": {
+          "execucao": "",
+          "custo": 0,
+          "qtd": "",
+          "condicao": "",
+          "special": ""
+        },
+        "duracao": {
+          "value": 0,
+          "units": "",
+          "special": ""
+        },
+        "alcance": "",
+        "tipo": "geral",
+        "subtipo": "parceiro",
+        "rolls": []
+      },
+      "effects": [],
+      "flags": {
+        "bestiario-de-arton-t20": {
+          "slug": "parceiro-grifilho",
+          "partnerType": "Especial (perseguidor) ou Familiar"
+        }
+      },
+      "_stats": {
+        "systemId": "tormenta20",
+        "systemVersion": "1.5.0",
+        "coreVersion": "13.346"
+      }
+    },
+    {
+      "_id": "vTCHdcpFaoTOJ9HN",
+      "name": "Aspecto de Hyninn",
+      "type": "poder",
+      "img": "modules/classes-extras-t20/tokens/bestiario/aspecto-de-hyninn.webp",
+      "folder": "LPqLa4Oy0OozQ6ld",
+      "sort": 0,
+      "system": {
+        "description": {
+          "value": "<p><strong>Tipo:</strong> Aspecto Divino · <em>Bestiário de Arton, p. 27.</em></p><p>Aspecto de Hyninn O armário diante dos aventureiros parece incrivelmente mundano. A madeira com marcas do tempo, os puxadores desgastados e as dobradiças com os primeiros sinais de ferrugem. Quando a porta é aberta, entretanto, seu interior projeta uma profusão de lâminas, laços e frascos de veneno, em uma sequência surpreendente e engenhosa de armadilhas variadas. Dos vários aspectos que Hyninn pode manifestar, um de seus preferidos são armadilhas animadas, disfarçadas sob a forma de objetos que possam ser aber</p>",
+          "chat": "",
+          "unidentified": ""
+        },
+        "source": "Bestiário de Arton, p. 27",
+        "ativacao": {
+          "execucao": "",
+          "custo": 0,
+          "qtd": "",
+          "condicao": "",
+          "special": ""
+        },
+        "duracao": {
+          "value": 0,
+          "units": "",
+          "special": ""
+        },
+        "alcance": "",
+        "tipo": "geral",
+        "subtipo": "parceiro",
+        "rolls": []
+      },
+      "effects": [],
+      "flags": {
+        "bestiario-de-arton-t20": {
+          "slug": "parceiro-aspecto-de-hyninn",
+          "partnerType": "Aspecto Divino"
+        }
+      },
+      "_stats": {
+        "systemId": "tormenta20",
+        "systemVersion": "1.5.0",
+        "coreVersion": "13.346"
+      }
+    },
+    {
+      "_id": "y53sJvZ5K5vFdtGZ",
+      "name": "Coruja Engenhoca",
+      "type": "poder",
+      "img": "modules/classes-extras-t20/tokens/bestiario/coruja-engenhoca.webp",
+      "folder": "MJausIcT8AM36So4",
+      "sort": 0,
+      "system": {
+        "description": {
+          "value": "<p><strong>Tipo:</strong> Engenhômato · <em>Bestiário de Arton, p. 67.</em></p><p>Coruja Engenhoca Construto Minúsculo Iniciativa +5, Percepção +4, visão no escuro Defesa 14, Fort –1, Ref +6, Von +3, redução de eletricidade e fogo 5 Pontos de Vida 15 Deslocamento 3m (2q), voo 18m (12q) Corpo a Corpo Garras +7 (2d4+5). Mergulho Quando faz uma investida alada, a coruja engenhoca pode continuar se movendo depois do ataque. Ela deve se mover em linha reta e seu movimento máximo ainda é limitado ao dobro do seu deslocamento. Programação Orientada (Reação) Uma vez por rodada, quando faz um teste d</p>",
+          "chat": "",
+          "unidentified": ""
+        },
+        "source": "Bestiário de Arton, p. 67",
+        "ativacao": {
+          "execucao": "",
+          "custo": 0,
+          "qtd": "",
+          "condicao": "",
+          "special": ""
+        },
+        "duracao": {
+          "value": 0,
+          "units": "",
+          "special": ""
+        },
+        "alcance": "",
+        "tipo": "geral",
+        "subtipo": "parceiro",
+        "rolls": []
+      },
+      "effects": [],
+      "flags": {
+        "bestiario-de-arton-t20": {
+          "slug": "parceiro-coruja-engenhoca",
+          "partnerType": "Engenhômato"
+        }
+      },
+      "_stats": {
+        "systemId": "tormenta20",
+        "systemVersion": "1.5.0",
+        "coreVersion": "13.346"
+      }
+    },
+    {
+      "_id": "zs1TRYl2hcPXv0B3",
+      "name": "Abelha-Grifo",
+      "type": "poder",
+      "img": "modules/classes-extras-t20/tokens/bestiario/abelha-grifo.webp",
+      "folder": "npdxa2uTBmwoDnWG",
+      "sort": 0,
+      "system": {
+        "description": {
+          "value": "<p><strong>Tipo:</strong> Montaria (Grande) · <em>Bestiário de Arton, p. 19.</em></p><p>Abelha-Grifo Diante de vocês, surge uma abelha do tamanho de um cavalo. Seu corpo amarelo e preto é protegido por uma combinação de carapaça quitinosa e pelos longos e espessos. Possui seis patas, antenas, olhos compostos e asas translúcidas. Quando se move, mantém as patas dianteiras recolhidas próximas ao pescoço, em um claro sinal de que está pronta para se defender. Abelhas-grifo guerreiras são insetos gigantes com características de abelhas e felinos. Além das patas dianteiras e da mordida poderosa, se</p>",
+          "chat": "",
+          "unidentified": ""
+        },
+        "source": "Bestiário de Arton, p. 19",
+        "ativacao": {
+          "execucao": "",
+          "custo": 0,
+          "qtd": "",
+          "condicao": "",
+          "special": ""
+        },
+        "duracao": {
+          "value": 0,
+          "units": "",
+          "special": ""
+        },
+        "alcance": "",
+        "tipo": "geral",
+        "subtipo": "parceiro",
+        "rolls": []
+      },
+      "effects": [],
+      "flags": {
+        "bestiario-de-arton-t20": {
+          "slug": "parceiro-abelha-grifo",
+          "partnerType": "Montaria (Grande)"
+        }
+      },
+      "_stats": {
+        "systemId": "tormenta20",
+        "systemVersion": "1.5.0",
+        "coreVersion": "13.346"
+      }
+    }
+  ]
+}

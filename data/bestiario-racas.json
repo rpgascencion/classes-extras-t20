@@ -1,0 +1,1970 @@
+{
+  "folders": [
+    {
+      "_id": "4144lgWftap80NvT",
+      "name": "Licantropia / Lobisomem (3)",
+      "type": "Item",
+      "folder": null,
+      "sorting": "a",
+      "sort": 500000,
+      "color": "#37474f",
+      "description": "",
+      "flags": {},
+      "_stats": {
+        "systemId": "tormenta20",
+        "systemVersion": "1.5.0",
+        "coreVersion": "13.346"
+      }
+    },
+    {
+      "_id": "FOFCT8UiWKCw4Std",
+      "name": "Chassis de Golens (2)",
+      "type": "Item",
+      "folder": null,
+      "sorting": "a",
+      "sort": 400000,
+      "color": "#4e342e",
+      "description": "",
+      "flags": {},
+      "_stats": {
+        "systemId": "tormenta20",
+        "systemVersion": "1.5.0",
+        "coreVersion": "13.346"
+      }
+    },
+    {
+      "_id": "YwPdPjj2wihdmb1k",
+      "name": "Poderes de Raça (9)",
+      "type": "Item",
+      "folder": null,
+      "sorting": "a",
+      "sort": 300000,
+      "color": "#4527a0",
+      "description": "",
+      "flags": {},
+      "_stats": {
+        "systemId": "tormenta20",
+        "systemVersion": "1.5.0",
+        "coreVersion": "13.346"
+      }
+    },
+    {
+      "_id": "fYVg1Fjyjq1pjwi5",
+      "name": "Bênçãos Vampíricas (11)",
+      "type": "Item",
+      "folder": null,
+      "sorting": "a",
+      "sort": 200000,
+      "color": "#880e4f",
+      "description": "",
+      "flags": {},
+      "_stats": {
+        "systemId": "tormenta20",
+        "systemVersion": "1.5.0",
+        "coreVersion": "13.346"
+      }
+    },
+    {
+      "_id": "vS60HUs3BNSbIpNt",
+      "name": "Raças Jogáveis (7)",
+      "type": "Item",
+      "folder": null,
+      "sorting": "a",
+      "sort": 100000,
+      "color": "#7b1fa2",
+      "description": "",
+      "flags": {},
+      "_stats": {
+        "systemId": "tormenta20",
+        "systemVersion": "1.5.0",
+        "coreVersion": "13.346"
+      }
+    }
+  ],
+  "items": [
+    {
+      "_id": "3kPNgBOdgEBm45AC",
+      "name": "Manotauro",
+      "type": "raca",
+      "img": "modules/classes-extras-t20/tokens/bestiario/manotauro-selvagem.webp",
+      "folder": "vS60HUs3BNSbIpNt",
+      "sort": 0,
+      "system": {
+        "description": {
+          "value": "<p>Seres corpulentos que unem a parte superior de um minotauro ao corpo quadrúpede de um touro ou cavalo.</p><p><strong>Modificadores de Atributos (Errata v1.1):</strong> Força +2, Constituição +1, Inteligência –1, Sabedoria –1.</p><ul><li><strong>Cascos:</strong> Arma natural de cascos (<strong>1d8, crítico x2, impacto</strong>). 1/rodada ao usar agredir com outra arma, pode gastar 1 PM para ataque extra.</li><li><strong>Chifres:</strong> Arma natural de chifres (<strong>1d8, crítico x2, perfuração</strong>). 1/rodada ao usar agredir com outra arma, pode gastar 1 PM para ataque extra.</li><li><strong>Corpulento:</strong> Seu tamanho é <strong>Grande</strong> e seu deslocamento é <strong>12m</strong>. Você não pode se beneficiar de uma montaria; se carregar um cavaleiro, sofre –2 em testes e conta em condição ruim para lançar magias.</li><li><strong>Medo de Altura:</strong> Se estiver adjacente a uma queda de 3m ou mais, você fica <strong>abalado</strong>.</li></ul><p><strong>Longevidade:</strong> Normal · <strong>Devotos:</strong> Allihanna, Deus do Medo*, Hippion, Keenn**, Lamashtu*, Megalokk, Sszzaas, Tauron**.</p>",
+          "chat": "",
+          "unidentified": ""
+        },
+        "source": "Bestiário de Arton, p. 112–113 (Errata v1.1)",
+        "atributos": {
+          "for": 2,
+          "des": 0,
+          "con": 1,
+          "int": -1,
+          "sab": -1,
+          "car": 0
+        },
+        "tamanho": "gra",
+        "deslocamento": 12
+      },
+      "effects": [
+        {
+          "name": "Manotauro (Atributos — Errata v1.1)",
+          "icon": "modules/classes-extras-t20/tokens/bestiario/manotauro-selvagem.webp",
+          "origin": "",
+          "tint": "#ffffff",
+          "disabled": false,
+          "transfer": true,
+          "changes": [
+            {
+              "key": "system.atributos.for.racial",
+              "mode": 2,
+              "value": "2",
+              "priority": null
+            },
+            {
+              "key": "system.atributos.con.racial",
+              "mode": 2,
+              "value": "1",
+              "priority": null
+            },
+            {
+              "key": "system.atributos.int.racial",
+              "mode": 2,
+              "value": "-1",
+              "priority": null
+            },
+            {
+              "key": "system.atributos.sab.racial",
+              "mode": 2,
+              "value": "-1",
+              "priority": null
+            }
+          ],
+          "duration": {
+            "startTime": null,
+            "seconds": null,
+            "combat": null,
+            "rounds": null,
+            "turns": null,
+            "startRound": null,
+            "startTurn": null
+          },
+          "statuses": [],
+          "flags": {},
+          "_id": "VnrIGc3ZDudRRRGL"
+        }
+      ],
+      "flags": {
+        "bestiario-de-arton-t20": {
+          "slug": "raca-manotauro"
+        }
+      },
+      "_stats": {
+        "systemId": "tormenta20",
+        "systemVersion": "1.5.0",
+        "coreVersion": "13.346"
+      }
+    },
+    {
+      "_id": "3xAUQJHUHiVRjtid",
+      "name": "Bênção Vampírica: Dominação Vampírica",
+      "type": "poder",
+      "img": "systems/tormenta20/icons/poderes/concedidos-trevas.webp",
+      "folder": "fYVg1Fjyjq1pjwi5",
+      "sort": 0,
+      "system": {
+        "description": {
+          "value": "<p><em>Pré-requisito:</em> Presença Majestosa.</p><p>Ação completa e <strong>3 PM</strong>: um humanoide em alcance curto fica <strong>confuso, enfeitiçado ou fascinado</strong> até o fim da cena, ou perde suas memórias da última hora (Vontade CD Car evita). 1/cena por criatura.</p>",
+          "chat": "",
+          "unidentified": ""
+        },
+        "source": "Bestiário de Arton, p. 162",
+        "ativacao": {
+          "execucao": "full",
+          "custo": 3,
+          "qtd": "",
+          "condicao": "",
+          "special": ""
+        },
+        "duracao": {
+          "value": 0,
+          "units": "",
+          "special": ""
+        },
+        "alcance": "",
+        "tipo": "racial",
+        "subtipo": "",
+        "rolls": []
+      },
+      "effects": [],
+      "flags": {
+        "bestiario-de-arton-t20": {
+          "slug": "bencao-dominacao-vampirica"
+        }
+      },
+      "_stats": {
+        "systemId": "tormenta20",
+        "systemVersion": "1.5.0",
+        "coreVersion": "13.346"
+      }
+    },
+    {
+      "_id": "57NUn6gatS5ZUHyZ",
+      "name": "Chifrada Revidante",
+      "type": "poder",
+      "img": "systems/tormenta20/icons/poderes/combate.webp",
+      "folder": "YwPdPjj2wihdmb1k",
+      "sort": 0,
+      "system": {
+        "description": {
+          "value": "<p><em>Poder de Raça (Várias) · Pré-requisitos: Fúria ou Fúria Divina, arma natural de chifres racial.</em></p><p>1/rodada, quando sofre dano de um ataque corpo a corpo enquanto está em fúria, pode gastar <strong>1 PM</strong> para fazer um ataque de chifres contra o atacante.</p>",
+          "chat": "",
+          "unidentified": ""
+        },
+        "source": "Baú Secreto dos Monstros, p. 3",
+        "ativacao": {
+          "execucao": "reaction",
+          "custo": 1,
+          "qtd": "",
+          "condicao": "",
+          "special": ""
+        },
+        "duracao": {
+          "value": 0,
+          "units": "",
+          "special": ""
+        },
+        "alcance": "",
+        "tipo": "racial",
+        "subtipo": "",
+        "rolls": []
+      },
+      "effects": [],
+      "flags": {
+        "bestiario-de-arton-t20": {
+          "slug": "poder-chifrada-revidante"
+        }
+      },
+      "_stats": {
+        "systemId": "tormenta20",
+        "systemVersion": "1.5.0",
+        "coreVersion": "13.346"
+      }
+    },
+    {
+      "_id": "7o55ib9e8Zy5eXa1",
+      "name": "Khelk’kar",
+      "type": "raca",
+      "img": "modules/classes-extras-t20/tokens/bestiario/khelk-kar-bruto.webp",
+      "folder": "vS60HUs3BNSbIpNt",
+      "sort": 0,
+      "system": {
+        "description": {
+          "value": "<p>Homens-escorpião imponentes oriundos das Montanhas Sanguinárias, dotados de pinças cortantes e ferrão peçonhento.</p><p><strong>Modificadores de Atributos:</strong> Força +2, Constituição +1, Carisma –2.</p><ul><li><strong>Fera das Sanguinárias:</strong> Tipo <strong>monstro</strong>, <strong>imunidade a veneno</strong> e <strong>visão no escuro</strong>.</li><li><strong>Ferrão:</strong> Arma natural de ferrão (<strong>1d6, crítico x2, perfuração, mais veneno que causa perda de 1d6 PV</strong>). 1/rodada ao usar agredir com outra arma, pode gastar 1 PM para ataque extra.</li><li><strong>Pinças:</strong> Duas pinças no lugar das mãos (–2 em testes para manipular itens); se ambas livres, contam como arma natural (<strong>1d10, crítico x2, corte</strong>; 1 PM para ataque extra ao usar agredir com outra arma).</li><li><strong>Anatomia Incomum:</strong> Tamanho <strong>Grande</strong>, deslocamento <strong>12m</strong> e <strong>escalada igual ao terrestre</strong>. Só veste itens mágicos ou adaptados (+50% do preço, 1 dia).</li></ul><p><strong>Longevidade:</strong> x2 · <strong>Devotos:</strong> Altair*, Kallyadranoch, Lamashtu*, Megalokk, O Deus do Medo*.</p>",
+          "chat": "",
+          "unidentified": ""
+        },
+        "source": "Bestiário de Arton — Baú Secreto dos Monstros, p. 2",
+        "atributos": {
+          "for": 2,
+          "des": 0,
+          "con": 1,
+          "int": 0,
+          "sab": 0,
+          "car": -2
+        },
+        "tamanho": "gra",
+        "deslocamento": 12
+      },
+      "effects": [
+        {
+          "name": "Khelk'kar (Atributos)",
+          "icon": "modules/classes-extras-t20/tokens/bestiario/khelk-kar-bruto.webp",
+          "origin": "",
+          "tint": "#ffffff",
+          "disabled": false,
+          "transfer": true,
+          "changes": [
+            {
+              "key": "system.atributos.for.racial",
+              "mode": 2,
+              "value": "2",
+              "priority": null
+            },
+            {
+              "key": "system.atributos.con.racial",
+              "mode": 2,
+              "value": "1",
+              "priority": null
+            },
+            {
+              "key": "system.atributos.car.racial",
+              "mode": 2,
+              "value": "-2",
+              "priority": null
+            }
+          ],
+          "duration": {
+            "startTime": null,
+            "seconds": null,
+            "combat": null,
+            "rounds": null,
+            "turns": null,
+            "startRound": null,
+            "startTurn": null
+          },
+          "statuses": [],
+          "flags": {},
+          "_id": "ns0RdCQrGUs2Fwt9"
+        }
+      ],
+      "flags": {
+        "bestiario-de-arton-t20": {
+          "slug": "raca-khelkkar"
+        }
+      },
+      "_stats": {
+        "systemId": "tormenta20",
+        "systemVersion": "1.5.0",
+        "coreVersion": "13.346"
+      }
+    },
+    {
+      "_id": "A3vWDkY6wesYlUCs",
+      "name": "Bênção Vampírica: Manto das Sombras",
+      "type": "poder",
+      "img": "systems/tormenta20/icons/poderes/magia.webp",
+      "folder": "fYVg1Fjyjq1pjwi5",
+      "sort": 0,
+      "system": {
+        "description": {
+          "value": "<p><em>Pré-requisito:</em> 5º nível de personagem.</p><p>Você pode lançar <strong>Invisibilidade</strong>, mas apenas em você. Caso aprenda novamente essa magia, seu custo diminui em –1 PM.</p>",
+          "chat": "",
+          "unidentified": ""
+        },
+        "source": "Bestiário de Arton, p. 162",
+        "ativacao": {
+          "execucao": "action",
+          "custo": 0,
+          "qtd": "",
+          "condicao": "",
+          "special": ""
+        },
+        "duracao": {
+          "value": 0,
+          "units": "",
+          "special": ""
+        },
+        "alcance": "",
+        "tipo": "racial",
+        "subtipo": "",
+        "rolls": []
+      },
+      "effects": [],
+      "flags": {
+        "bestiario-de-arton-t20": {
+          "slug": "bencao-manto-sombras"
+        }
+      },
+      "_stats": {
+        "systemId": "tormenta20",
+        "systemVersion": "1.5.0",
+        "coreVersion": "13.346"
+      }
+    },
+    {
+      "_id": "A4E2ZRbPTN3Dl0TQ",
+      "name": "Lâmia",
+      "type": "raca",
+      "img": "modules/classes-extras-t20/tokens/bestiario/lamia.webp",
+      "folder": "vS60HUs3BNSbIpNt",
+      "sort": 0,
+      "system": {
+        "description": {
+          "value": "<p>Criaturas de torso humanoide e corpo inferior felino, dotadas de magnetismo sobrenatural e poderes psíquicos.</p><p><strong>Modificadores de Atributos:</strong> Carisma +2, Sabedoria +1, Constituição –1.</p><ul><li><strong>Corpo Felino:</strong> Seu tamanho é <strong>Grande</strong> e seu deslocamento é <strong>12m</strong>. Entretanto, devido ao porte de sua metade humanoide, você conta como <strong>Média</strong> para fins das armas que usa.</li><li><strong>Magia das Lâmias:</strong> Você pode lançar duas entre <em>Criar Ilusão</em>, <em>Compreensão</em>, <em>Disfarce Ilusório</em> ou <em>Visão Mística</em> (atributo-chave Carisma). Caso aprenda novamente uma delas, seu custo diminui em –1 PM.</li><li><strong>Natureza Predadora:</strong> Você é uma criatura do tipo <strong>monstro</strong> e recebe <strong>visão no escuro</strong> e <strong>+2 em Enganação e Furtividade</strong>.</li><li><strong>Toque Psíquico:</strong> Você possui uma arma natural de toque psíquico (<strong>dano 1d6, crítico x2, psíquico</strong>). Uma vez por rodada, quando usa agredir para atacar com outra arma, pode gastar 1 PM para fazer um ataque extra com o toque psíquico (exige mão livre não usada no turno).</li></ul><p><strong>Longevidade:</strong> x2 · <strong>Devotos:</strong> Canastra*, Hyninn, Irione*, Kallyadranoch, Sszzaas.</p>",
+          "chat": "",
+          "unidentified": ""
+        },
+        "source": "Bestiário de Arton, p. 101",
+        "atributos": {
+          "for": 0,
+          "des": 0,
+          "con": -1,
+          "int": 0,
+          "sab": 1,
+          "car": 2
+        },
+        "tamanho": "gra",
+        "deslocamento": 12
+      },
+      "effects": [
+        {
+          "name": "Lâmia (Atributos & Natureza Predadora)",
+          "icon": "modules/classes-extras-t20/tokens/bestiario/lamia.webp",
+          "origin": "",
+          "tint": "#ffffff",
+          "disabled": false,
+          "transfer": true,
+          "changes": [
+            {
+              "key": "system.atributos.car.racial",
+              "mode": 2,
+              "value": "2",
+              "priority": null
+            },
+            {
+              "key": "system.atributos.sab.racial",
+              "mode": 2,
+              "value": "1",
+              "priority": null
+            },
+            {
+              "key": "system.atributos.con.racial",
+              "mode": 2,
+              "value": "-1",
+              "priority": null
+            },
+            {
+              "key": "system.pericias.enga.bonus",
+              "mode": 2,
+              "value": "2",
+              "priority": null
+            },
+            {
+              "key": "system.pericias.furt.bonus",
+              "mode": 2,
+              "value": "2",
+              "priority": null
+            }
+          ],
+          "duration": {
+            "startTime": null,
+            "seconds": null,
+            "combat": null,
+            "rounds": null,
+            "turns": null,
+            "startRound": null,
+            "startTurn": null
+          },
+          "statuses": [],
+          "flags": {},
+          "_id": "fg5tqII1usZNrBLI"
+        }
+      ],
+      "flags": {
+        "bestiario-de-arton-t20": {
+          "slug": "raca-lamia"
+        }
+      },
+      "_stats": {
+        "systemId": "tormenta20",
+        "systemVersion": "1.5.0",
+        "coreVersion": "13.346"
+      }
+    },
+    {
+      "_id": "AmVutja6Ut6dmzLz",
+      "name": "Pressionar (Khelk’kar)",
+      "type": "poder",
+      "img": "systems/tormenta20/icons/poderes/combate.webp",
+      "folder": "YwPdPjj2wihdmb1k",
+      "sort": 0,
+      "system": {
+        "description": {
+          "value": "<p><em>Poder de Raça (Khelk’kar).</em></p><p>Se estiver agarrando uma criatura com suas pinças, no início de cada um de seus turnos você causa o dano das pinças automaticamente; cada resultado máximo no dado explode em um dado extra (até um total de vezes igual ao valor máximo do dado).</p>",
+          "chat": "",
+          "unidentified": ""
+        },
+        "source": "Baú Secreto dos Monstros, p. 3",
+        "ativacao": {
+          "execucao": "",
+          "custo": 0,
+          "qtd": "",
+          "condicao": "",
+          "special": ""
+        },
+        "duracao": {
+          "value": 0,
+          "units": "",
+          "special": ""
+        },
+        "alcance": "",
+        "tipo": "racial",
+        "subtipo": "",
+        "rolls": []
+      },
+      "effects": [],
+      "flags": {
+        "bestiario-de-arton-t20": {
+          "slug": "poder-pressionar"
+        }
+      },
+      "_stats": {
+        "systemId": "tormenta20",
+        "systemVersion": "1.5.0",
+        "coreVersion": "13.346"
+      }
+    },
+    {
+      "_id": "BaNMprZbmp5wFaD0",
+      "name": "Vampiro",
+      "type": "raca",
+      "img": "modules/classes-extras-t20/tokens/bestiario/vampiro-fidalgo.webp",
+      "folder": "vS60HUs3BNSbIpNt",
+      "sort": 0,
+      "system": {
+        "description": {
+          "value": "<p>Filhos da noite que lutam contra sua fome ancestral para preservar a humanidade ou dominar sua fera interior.</p><p><strong>Modificadores de Atributos (Errata v1.1):</strong> Carisma +1, <strong>+1 em dois atributos à escolha (exceto Constituição)</strong>, Constituição –1.</p><ul><li><strong>Bênçãos Vampíricas:</strong> Escolha uma das <strong>11 Bênçãos Vampíricas</strong> (disponíveis na pasta <em>Poderes de Raça e Bênçãos Vampíricas</em>). Você pode escolher outras no lugar de poderes de classe.</li><li><strong>Resquícios da Outra Vida:</strong> Torna-se treinado em uma perícia ou recebe um poder geral à escolha (ou, se for vampiro de outra raça, recebe uma habilidade dessa raça e sua categoria de tamanho).</li><li><strong>Natureza Não Viva:</strong> Tipo <strong>morto-vivo</strong>, <strong>visão no escuro</strong>, imunidade a cansaço, efeitos metabólicos, trevas e veneno; não respira; alimenta-se apenas de sangue; cura mágica de luz causa dano e dano de trevas recupera PV.</li><li><strong>Perda da Humanidade:</strong> Fraquezas escaláveis por bênção vampírica: <em>Chamado das Trevas</em> (repousar 8h na terra ou –1 em perícias/bênção), <em>Sede de Sangue</em> (1 dose/semana, –1 dia por bênção extra) e <em>Sensibilidade ao Sol</em> (ofuscado e perde 1d6 PV/rodada por bênção sob luz solar direta).</li></ul>",
+          "chat": "",
+          "unidentified": ""
+        },
+        "source": "Bestiário de Arton, p. 160–163 (Errata v1.1)",
+        "atributos": {
+          "for": 0,
+          "des": 0,
+          "con": -1,
+          "int": 0,
+          "sab": 0,
+          "car": 1
+        },
+        "tamanho": "med",
+        "deslocamento": 9
+      },
+      "effects": [
+        {
+          "name": "Vampiro (Car +1, Con -1 & Imunidade Trevas)",
+          "icon": "modules/classes-extras-t20/tokens/bestiario/vampiro-fidalgo.webp",
+          "origin": "",
+          "tint": "#ffffff",
+          "disabled": false,
+          "transfer": true,
+          "changes": [
+            {
+              "key": "system.atributos.car.racial",
+              "mode": 2,
+              "value": "1",
+              "priority": null
+            },
+            {
+              "key": "system.atributos.con.racial",
+              "mode": 2,
+              "value": "-1",
+              "priority": null
+            },
+            {
+              "key": "system.tracos.resistencias.trevas.imunidade",
+              "mode": 5,
+              "value": "true",
+              "priority": null
+            }
+          ],
+          "duration": {
+            "startTime": null,
+            "seconds": null,
+            "combat": null,
+            "rounds": null,
+            "turns": null,
+            "startRound": null,
+            "startTurn": null
+          },
+          "statuses": [],
+          "flags": {},
+          "_id": "RZXyxprEEL6sZ9h0"
+        }
+      ],
+      "flags": {
+        "bestiario-de-arton-t20": {
+          "slug": "raca-vampiro"
+        }
+      },
+      "_stats": {
+        "systemId": "tormenta20",
+        "systemVersion": "1.5.0",
+        "coreVersion": "13.346"
+      }
+    },
+    {
+      "_id": "C3zycsGV5T6sfCtG",
+      "name": "Licantropia: Formas Híbrida e de Lobo",
+      "type": "poder",
+      "img": "modules/classes-extras-t20/tokens/bestiario/lobisomem-barbaro.webp",
+      "folder": "4144lgWftap80NvT",
+      "sort": 0,
+      "system": {
+        "description": {
+          "value": "<p><strong>Forma Híbrida:</strong> Equipamento vestido desaparece mantendo efeitos; <strong>Força +2</strong>, mordida (1d6) e duas garras (1d6 cada; 1 PM ataque extra com mordida e/ou garra ao usar agredir).</p><p><strong>Forma de Lobo:</strong> Não pode falar/empunhar/lançar magias; tamanho Médio, deslocamento <strong>15m</strong>, <strong>Força +2</strong>, mordida (1d6; 1 PM derrubar ao acertar); +10 Enganação para parecer animal comum.</p>",
+          "chat": "",
+          "unidentified": ""
+        },
+        "source": "Bestiário de Arton, p. 111",
+        "ativacao": {
+          "execucao": "full",
+          "custo": 3,
+          "qtd": "",
+          "condicao": "",
+          "special": ""
+        },
+        "duracao": {
+          "value": 0,
+          "units": "",
+          "special": ""
+        },
+        "alcance": "",
+        "tipo": "racial",
+        "subtipo": "",
+        "rolls": []
+      },
+      "effects": [
+        {
+          "name": "Forma de Lobisomem (+2 Força)",
+          "icon": "modules/classes-extras-t20/tokens/bestiario/lobisomem-barbaro.webp",
+          "origin": "",
+          "tint": "#ffffff",
+          "disabled": true,
+          "transfer": true,
+          "changes": [
+            {
+              "key": "system.atributos.for.bonus",
+              "mode": 2,
+              "value": "2",
+              "priority": null
+            }
+          ],
+          "duration": {
+            "startTime": null,
+            "seconds": null,
+            "combat": null,
+            "rounds": null,
+            "turns": null,
+            "startRound": null,
+            "startTurn": null
+          },
+          "statuses": [],
+          "flags": {},
+          "_id": "bHTmOzBPcL8nBoaJ"
+        }
+      ],
+      "flags": {
+        "bestiario-de-arton-t20": {
+          "slug": "licantropia-formas"
+        }
+      },
+      "_stats": {
+        "systemId": "tormenta20",
+        "systemVersion": "1.5.0",
+        "coreVersion": "13.346"
+      }
+    },
+    {
+      "_id": "DuhmWZrEk43idkdC",
+      "name": "Galope Atropelador",
+      "type": "poder",
+      "img": "systems/tormenta20/icons/poderes/combate.webp",
+      "folder": "YwPdPjj2wihdmb1k",
+      "sort": 0,
+      "system": {
+        "description": {
+          "value": "<p><em>Poder de Raça (Várias) · Pré-requisito: arma natural de cascos racial.</em></p><p>Ação completa e <strong>2 PM</strong>: percorre até o dobro do deslocamento passando por espaços de inimigos menores (sem repetir espaços). Criaturas nos espaços percorridos sofrem dano igual ao ataque de cascos e ficam <strong>caídas</strong> (Ref CD For reduz à metade e evita a condição).</p>",
+          "chat": "",
+          "unidentified": ""
+        },
+        "source": "Baú Secreto dos Monstros, p. 3",
+        "ativacao": {
+          "execucao": "full",
+          "custo": 2,
+          "qtd": "",
+          "condicao": "",
+          "special": ""
+        },
+        "duracao": {
+          "value": 0,
+          "units": "",
+          "special": ""
+        },
+        "alcance": "",
+        "tipo": "racial",
+        "subtipo": "",
+        "rolls": []
+      },
+      "effects": [],
+      "flags": {
+        "bestiario-de-arton-t20": {
+          "slug": "poder-galope-atropelador"
+        }
+      },
+      "_stats": {
+        "systemId": "tormenta20",
+        "systemVersion": "1.5.0",
+        "coreVersion": "13.346"
+      }
+    },
+    {
+      "_id": "GPNlNAcNYYwSRfRV",
+      "name": "Braços Mutantes (Khelk’kar)",
+      "type": "poder",
+      "img": "systems/tormenta20/icons/poderes/combate.webp",
+      "folder": "YwPdPjj2wihdmb1k",
+      "sort": 0,
+      "system": {
+        "description": {
+          "value": "<p><em>Poder de Raça (Khelk’kar).</em></p><p>Você desenvolveu <strong>dois braços extras com mãos funcionais</strong>. Eles podem empunhar itens normalmente, mas não fornecem ações ou ataques extras.</p>",
+          "chat": "",
+          "unidentified": ""
+        },
+        "source": "Baú Secreto dos Monstros, p. 3",
+        "ativacao": {
+          "execucao": "",
+          "custo": 0,
+          "qtd": "",
+          "condicao": "",
+          "special": ""
+        },
+        "duracao": {
+          "value": 0,
+          "units": "",
+          "special": ""
+        },
+        "alcance": "",
+        "tipo": "racial",
+        "subtipo": "",
+        "rolls": []
+      },
+      "effects": [],
+      "flags": {
+        "bestiario-de-arton-t20": {
+          "slug": "poder-bracos-mutantes"
+        }
+      },
+      "_stats": {
+        "systemId": "tormenta20",
+        "systemVersion": "1.5.0",
+        "coreVersion": "13.346"
+      }
+    },
+    {
+      "_id": "JlnQxoUGG0ZOXC4H",
+      "name": "Bênção Vampírica: Predador Sorrateiro",
+      "type": "poder",
+      "img": "systems/tormenta20/icons/poderes/destino.webp",
+      "folder": "fYVg1Fjyjq1pjwi5",
+      "sort": 0,
+      "system": {
+        "description": {
+          "value": "<p>Você recebe <strong>+5 em testes de Furtividade</strong> e não sofre penalidade de armadura nesta perícia.</p>",
+          "chat": "",
+          "unidentified": ""
+        },
+        "source": "Bestiário de Arton, p. 162",
+        "ativacao": {
+          "execucao": "",
+          "custo": 0,
+          "qtd": "",
+          "condicao": "",
+          "special": ""
+        },
+        "duracao": {
+          "value": 0,
+          "units": "",
+          "special": ""
+        },
+        "alcance": "",
+        "tipo": "racial",
+        "subtipo": "",
+        "rolls": []
+      },
+      "effects": [
+        {
+          "name": "Predador Sorrateiro (+5 Furtividade)",
+          "icon": "systems/tormenta20/icons/poderes/destino.webp",
+          "origin": "",
+          "tint": "#ffffff",
+          "disabled": false,
+          "transfer": true,
+          "changes": [
+            {
+              "key": "system.pericias.furt.bonus",
+              "mode": 2,
+              "value": "5",
+              "priority": null
+            }
+          ],
+          "duration": {
+            "startTime": null,
+            "seconds": null,
+            "combat": null,
+            "rounds": null,
+            "turns": null,
+            "startRound": null,
+            "startTurn": null
+          },
+          "statuses": [],
+          "flags": {},
+          "_id": "EhW5B2D6O3iCoWMd"
+        }
+      ],
+      "flags": {
+        "bestiario-de-arton-t20": {
+          "slug": "bencao-predador-sorrateiro"
+        }
+      },
+      "_stats": {
+        "systemId": "tormenta20",
+        "systemVersion": "1.5.0",
+        "coreVersion": "13.346"
+      }
+    },
+    {
+      "_id": "KF18keZL2AuwW6GD",
+      "name": "Marca de Beluhga (Elfo-do-Gelo)",
+      "type": "poder",
+      "img": "systems/tormenta20/icons/poderes/magia.webp",
+      "folder": "YwPdPjj2wihdmb1k",
+      "sort": 0,
+      "system": {
+        "description": {
+          "value": "<p><em>Poder de Raça (Elfo-do-Gelo).</em></p><p>Você pode gastar <strong>1 PM</strong> para criar uma camada de gelo sobre um de seus itens até o fim da cena, concedendo os benefícios da melhoria <strong>gelo eterno</strong> (cumulativo com outros materiais especiais).</p>",
+          "chat": "",
+          "unidentified": ""
+        },
+        "source": "Baú Secreto dos Monstros, p. 3",
+        "ativacao": {
+          "execucao": "action",
+          "custo": 1,
+          "qtd": "",
+          "condicao": "",
+          "special": ""
+        },
+        "duracao": {
+          "value": 0,
+          "units": "",
+          "special": ""
+        },
+        "alcance": "",
+        "tipo": "racial",
+        "subtipo": "",
+        "rolls": []
+      },
+      "effects": [],
+      "flags": {
+        "bestiario-de-arton-t20": {
+          "slug": "poder-marca-beluhga"
+        }
+      },
+      "_stats": {
+        "systemId": "tormenta20",
+        "systemVersion": "1.5.0",
+        "coreVersion": "13.346"
+      }
+    },
+    {
+      "_id": "M34YPj68By5871ZC",
+      "name": "Bênção Vampírica: Passo Vampírico",
+      "type": "poder",
+      "img": "systems/tormenta20/icons/poderes/destino.webp",
+      "folder": "fYVg1Fjyjq1pjwi5",
+      "sort": 0,
+      "system": {
+        "description": {
+          "value": "<p>Você recebe <strong>+3m em seu deslocamento</strong> e <strong>deslocamento de escalada igual ao seu deslocamento padrão</strong>.</p>",
+          "chat": "",
+          "unidentified": ""
+        },
+        "source": "Bestiário de Arton, p. 162",
+        "ativacao": {
+          "execucao": "",
+          "custo": 0,
+          "qtd": "",
+          "condicao": "",
+          "special": ""
+        },
+        "duracao": {
+          "value": 0,
+          "units": "",
+          "special": ""
+        },
+        "alcance": "",
+        "tipo": "racial",
+        "subtipo": "",
+        "rolls": []
+      },
+      "effects": [
+        {
+          "name": "Passo Vampírico (+3m Deslocamento)",
+          "icon": "systems/tormenta20/icons/poderes/destino.webp",
+          "origin": "",
+          "tint": "#ffffff",
+          "disabled": false,
+          "transfer": true,
+          "changes": [
+            {
+              "key": "system.attributes.movement.walk.bonus",
+              "mode": 2,
+              "value": "3",
+              "priority": null
+            }
+          ],
+          "duration": {
+            "startTime": null,
+            "seconds": null,
+            "combat": null,
+            "rounds": null,
+            "turns": null,
+            "startRound": null,
+            "startTurn": null
+          },
+          "statuses": [],
+          "flags": {},
+          "_id": "n7LXaXk9eWtBpQSX"
+        }
+      ],
+      "flags": {
+        "bestiario-de-arton-t20": {
+          "slug": "bencao-passo-vampirico"
+        }
+      },
+      "_stats": {
+        "systemId": "tormenta20",
+        "systemVersion": "1.5.0",
+        "coreVersion": "13.346"
+      }
+    },
+    {
+      "_id": "MJMHnEqGIYDcWjiK",
+      "name": "Magia Sedutora (Lâmia, Nagah)",
+      "type": "poder",
+      "img": "systems/tormenta20/icons/poderes/magia.webp",
+      "folder": "YwPdPjj2wihdmb1k",
+      "sort": 0,
+      "system": {
+        "description": {
+          "value": "<p><em>Poder de Raça (Lâmia, Nagah) · Pré-requisito: Car 1.</em></p><p>Criaturas que possam se sentir fisicamente atraídas por você sofrem <strong>–2 em testes de resistência contra suas magias</strong>.</p>",
+          "chat": "",
+          "unidentified": ""
+        },
+        "source": "Baú Secreto dos Monstros, p. 3",
+        "ativacao": {
+          "execucao": "",
+          "custo": 0,
+          "qtd": "",
+          "condicao": "",
+          "special": ""
+        },
+        "duracao": {
+          "value": 0,
+          "units": "",
+          "special": ""
+        },
+        "alcance": "",
+        "tipo": "racial",
+        "subtipo": "",
+        "rolls": []
+      },
+      "effects": [],
+      "flags": {
+        "bestiario-de-arton-t20": {
+          "slug": "poder-magia-sedutora"
+        }
+      },
+      "_stats": {
+        "systemId": "tormenta20",
+        "systemVersion": "1.5.0",
+        "coreVersion": "13.346"
+      }
+    },
+    {
+      "_id": "NIQlbL0QxZUEgMh3",
+      "name": "Bênção Vampírica: Forma de Morcego",
+      "type": "poder",
+      "img": "systems/tormenta20/icons/poderes/concedidos-trevas.webp",
+      "folder": "fYVg1Fjyjq1pjwi5",
+      "sort": 0,
+      "system": {
+        "description": {
+          "value": "<p>Ação padrão e <strong>3 PM</strong>: transforma-se em morcego (como Forma Selvagem Veloz, mas Minúsculo, deslocamento 3m, <strong>voo 12m</strong>, sem arma natural; termina se atacar, lançar magia ou sofrer dano).</p>",
+          "chat": "",
+          "unidentified": ""
+        },
+        "source": "Bestiário de Arton, p. 162",
+        "ativacao": {
+          "execucao": "action",
+          "custo": 3,
+          "qtd": "",
+          "condicao": "",
+          "special": ""
+        },
+        "duracao": {
+          "value": 0,
+          "units": "",
+          "special": ""
+        },
+        "alcance": "",
+        "tipo": "racial",
+        "subtipo": "",
+        "rolls": []
+      },
+      "effects": [],
+      "flags": {
+        "bestiario-de-arton-t20": {
+          "slug": "bencao-forma-morcego"
+        }
+      },
+      "_stats": {
+        "systemId": "tormenta20",
+        "systemVersion": "1.5.0",
+        "coreVersion": "13.346"
+      }
+    },
+    {
+      "_id": "NilTS06arAlnnLY7",
+      "name": "Bênção Vampírica: Drenar Sangue",
+      "type": "poder",
+      "img": "systems/tormenta20/icons/poderes/concedidos-trevas.webp",
+      "folder": "fYVg1Fjyjq1pjwi5",
+      "sort": 0,
+      "system": {
+        "description": {
+          "value": "<p>Ação padrão contra criatura viva que esteja agarrando: causa <strong>2d6 pontos de dano de perfuração por patamar</strong> e recupera a mesma quantidade de PV (não conta como se alimentar).</p>",
+          "chat": "",
+          "unidentified": ""
+        },
+        "source": "Bestiário de Arton, p. 162",
+        "ativacao": {
+          "execucao": "action",
+          "custo": 0,
+          "qtd": "",
+          "condicao": "",
+          "special": ""
+        },
+        "duracao": {
+          "value": 0,
+          "units": "",
+          "special": ""
+        },
+        "alcance": "",
+        "tipo": "racial",
+        "subtipo": "",
+        "rolls": []
+      },
+      "effects": [],
+      "flags": {
+        "bestiario-de-arton-t20": {
+          "slug": "bencao-drenar-sangue"
+        }
+      },
+      "_stats": {
+        "systemId": "tormenta20",
+        "systemVersion": "1.5.0",
+        "coreVersion": "13.346"
+      }
+    },
+    {
+      "_id": "QdqchOuvFSB5nnHY",
+      "name": "Salamandra",
+      "type": "raca",
+      "img": "modules/classes-extras-t20/tokens/bestiario/salamandra-guerreira.webp",
+      "folder": "vS60HUs3BNSbIpNt",
+      "sort": 0,
+      "system": {
+        "description": {
+          "value": "<p>Espíritos serpentinos forjados pelo calor vulcânico, mestres ferreiros de cidadelas incandescentes em Ubani e Halak-Tûr.</p><p><strong>Modificadores de Atributos:</strong> Constituição +2, Destreza +1, Carisma –1.</p><ul><li><strong>Calor Natural:</strong> Você recebe <strong>+2 em Ofício (ferreiro)</strong> e pode gastar <strong>2 PM</strong> para causar <strong>+1d6 pontos de dano de fogo</strong> com seus ataques até o fim da cena.</li><li><strong>Cauda:</strong> Arma natural de cauda (<strong>1d6, crítico x2, perfuração</strong>). 1/rodada ao usar agredir com outra arma, pode gastar 1 PM para ataque extra.</li><li><strong>Cria das Chamas:</strong> Você é uma criatura do tipo <strong>espírito</strong> e recebe <strong>redução de fogo 10</strong> e <strong>visão no escuro</strong>.</li><li><strong>Fraqueza Glacial:</strong> Você sofre <strong>–5 em testes contra efeitos de frio</strong> e sofre <strong>+1 ponto de dano por dado de dano de frio</strong>.</li></ul><p><strong>Longevidade:</strong> x2 · <strong>Devotos:</strong> Azgher, Kallyadranoch, Klangor*, Kurur Lianth*, Rhond*, Sckhar*, Thyatis.</p>",
+          "chat": "",
+          "unidentified": ""
+        },
+        "source": "Bestiário de Arton, p. 151",
+        "atributos": {
+          "for": 0,
+          "des": 1,
+          "con": 2,
+          "int": 0,
+          "sab": 0,
+          "car": -1
+        },
+        "tamanho": "med",
+        "deslocamento": 9
+      },
+      "effects": [
+        {
+          "name": "Salamandra (Atributos & RD Fogo 10)",
+          "icon": "modules/classes-extras-t20/tokens/bestiario/salamandra-guerreira.webp",
+          "origin": "",
+          "tint": "#ffffff",
+          "disabled": false,
+          "transfer": true,
+          "changes": [
+            {
+              "key": "system.atributos.con.racial",
+              "mode": 2,
+              "value": "2",
+              "priority": null
+            },
+            {
+              "key": "system.atributos.des.racial",
+              "mode": 2,
+              "value": "1",
+              "priority": null
+            },
+            {
+              "key": "system.atributos.car.racial",
+              "mode": 2,
+              "value": "-1",
+              "priority": null
+            },
+            {
+              "key": "system.tracos.resistencias.fogo.base",
+              "mode": 2,
+              "value": "10",
+              "priority": null
+            }
+          ],
+          "duration": {
+            "startTime": null,
+            "seconds": null,
+            "combat": null,
+            "rounds": null,
+            "turns": null,
+            "startRound": null,
+            "startTurn": null
+          },
+          "statuses": [],
+          "flags": {},
+          "_id": "Q6nvpHqFk3FoTmYX"
+        }
+      ],
+      "flags": {
+        "bestiario-de-arton-t20": {
+          "slug": "raca-salamandra"
+        }
+      },
+      "_stats": {
+        "systemId": "tormenta20",
+        "systemVersion": "1.5.0",
+        "coreVersion": "13.346"
+      }
+    },
+    {
+      "_id": "URNWzlk0seSrDhTb",
+      "name": "Bênção Vampírica: Presença Majestosa",
+      "type": "poder",
+      "img": "systems/tormenta20/icons/poderes/destino.webp",
+      "folder": "fYVg1Fjyjq1pjwi5",
+      "sort": 0,
+      "system": {
+        "description": {
+          "value": "<p>Você recebe a habilidade <strong>Presença Aristocrática</strong> (<em>Tormenta20</em>, p. 80). Se já possuir, seu custo diminui em –1 PM e a CD para resistir aumenta em +2.</p>",
+          "chat": "",
+          "unidentified": ""
+        },
+        "source": "Bestiário de Arton, p. 162",
+        "ativacao": {
+          "execucao": "",
+          "custo": 0,
+          "qtd": "",
+          "condicao": "",
+          "special": ""
+        },
+        "duracao": {
+          "value": 0,
+          "units": "",
+          "special": ""
+        },
+        "alcance": "",
+        "tipo": "racial",
+        "subtipo": "",
+        "rolls": []
+      },
+      "effects": [],
+      "flags": {
+        "bestiario-de-arton-t20": {
+          "slug": "bencao-presenca-majestosa"
+        }
+      },
+      "_stats": {
+        "systemId": "tormenta20",
+        "systemVersion": "1.5.0",
+        "coreVersion": "13.346"
+      }
+    },
+    {
+      "_id": "Xs86VA0JxnQ9bOyC",
+      "name": "Chassi de Golem: Palha",
+      "type": "poder",
+      "img": "modules/classes-extras-t20/tokens/bestiario/guardiao-de-palha.webp",
+      "folder": "FOFCT8UiWKCw4Std",
+      "sort": 0,
+      "system": {
+        "description": {
+          "value": "<p><strong>Chassi de Golem (Ameaças de Arton):</strong> <strong>Força +1, Destreza +1</strong>. Recebe <strong>RD 5/corte ou fogo</strong>, <strong>+2 em Furtividade em florestas</strong> e pode lançar <strong>Controlar Plantas</strong> (CD For; –1 PM se aprender novamente). Não pode escolher tamanho inicial maior que Médio.</p>",
+          "chat": "",
+          "unidentified": ""
+        },
+        "source": "Baú Secreto dos Monstros, p. 4",
+        "ativacao": {
+          "execucao": "",
+          "custo": 0,
+          "qtd": "",
+          "condicao": "",
+          "special": ""
+        },
+        "duracao": {
+          "value": 0,
+          "units": "",
+          "special": ""
+        },
+        "alcance": "",
+        "tipo": "racial",
+        "subtipo": "",
+        "rolls": []
+      },
+      "effects": [
+        {
+          "name": "Chassi: Palha (For +1, Des +1)",
+          "icon": "modules/classes-extras-t20/tokens/bestiario/guardiao-de-palha.webp",
+          "origin": "",
+          "tint": "#ffffff",
+          "disabled": false,
+          "transfer": true,
+          "changes": [
+            {
+              "key": "system.atributos.for.racial",
+              "mode": 2,
+              "value": "1",
+              "priority": null
+            },
+            {
+              "key": "system.atributos.des.racial",
+              "mode": 2,
+              "value": "1",
+              "priority": null
+            }
+          ],
+          "duration": {
+            "startTime": null,
+            "seconds": null,
+            "combat": null,
+            "rounds": null,
+            "turns": null,
+            "startRound": null,
+            "startTurn": null
+          },
+          "statuses": [],
+          "flags": {},
+          "_id": "JJOjkcMBJ1V31ZER"
+        }
+      ],
+      "flags": {
+        "bestiario-de-arton-t20": {
+          "slug": "chassi-golem-palha"
+        }
+      },
+      "_stats": {
+        "systemId": "tormenta20",
+        "systemVersion": "1.5.0",
+        "coreVersion": "13.346"
+      }
+    },
+    {
+      "_id": "YXzSoCPgkNT0wmOP",
+      "name": "Bênção Vampírica: Forma de Lobo",
+      "type": "poder",
+      "img": "systems/tormenta20/icons/poderes/concedidos-trevas.webp",
+      "folder": "fYVg1Fjyjq1pjwi5",
+      "sort": 0,
+      "system": {
+        "description": {
+          "value": "<p>Ação padrão e <strong>3 PM</strong>: transforma-se em lobo (como Forma Selvagem Feroz, mas Médio, +3m deslocamento e mordida 1d6 ou +1 passo se já possuir mordida).</p>",
+          "chat": "",
+          "unidentified": ""
+        },
+        "source": "Bestiário de Arton, p. 162",
+        "ativacao": {
+          "execucao": "action",
+          "custo": 3,
+          "qtd": "",
+          "condicao": "",
+          "special": ""
+        },
+        "duracao": {
+          "value": 0,
+          "units": "",
+          "special": ""
+        },
+        "alcance": "",
+        "tipo": "racial",
+        "subtipo": "",
+        "rolls": []
+      },
+      "effects": [],
+      "flags": {
+        "bestiario-de-arton-t20": {
+          "slug": "bencao-forma-lobo"
+        }
+      },
+      "_stats": {
+        "systemId": "tormenta20",
+        "systemVersion": "1.5.0",
+        "coreVersion": "13.346"
+      }
+    },
+    {
+      "_id": "aZvsxhdRrztuqIG4",
+      "name": "Bênção Vampírica: Resiliência Sombria",
+      "type": "poder",
+      "img": "systems/tormenta20/icons/poderes/concedidos-trevas.webp",
+      "folder": "fYVg1Fjyjq1pjwi5",
+      "sort": 0,
+      "system": {
+        "description": {
+          "value": "<p><em>Pré-requisitos:</em> Presença Majestosa, 5º nível de personagem.</p><p>Você recebe <strong>Redução de Dano 5/luz</strong>.</p>",
+          "chat": "",
+          "unidentified": ""
+        },
+        "source": "Bestiário de Arton, p. 162",
+        "ativacao": {
+          "execucao": "",
+          "custo": 0,
+          "qtd": "",
+          "condicao": "",
+          "special": ""
+        },
+        "duracao": {
+          "value": 0,
+          "units": "",
+          "special": ""
+        },
+        "alcance": "",
+        "tipo": "racial",
+        "subtipo": "",
+        "rolls": []
+      },
+      "effects": [
+        {
+          "name": "Resiliência Sombria (RD 5/luz)",
+          "icon": "systems/tormenta20/icons/poderes/concedidos-trevas.webp",
+          "origin": "",
+          "tint": "#ffffff",
+          "disabled": false,
+          "transfer": true,
+          "changes": [
+            {
+              "key": "system.tracos.resistencias.dano.base",
+              "mode": 2,
+              "value": "5",
+              "priority": null
+            }
+          ],
+          "duration": {
+            "startTime": null,
+            "seconds": null,
+            "combat": null,
+            "rounds": null,
+            "turns": null,
+            "startRound": null,
+            "startTurn": null
+          },
+          "statuses": [],
+          "flags": {},
+          "_id": "IIDV5fHYSQMTiGaE"
+        }
+      ],
+      "flags": {
+        "bestiario-de-arton-t20": {
+          "slug": "bencao-resiliencia-sombria"
+        }
+      },
+      "_stats": {
+        "systemId": "tormenta20",
+        "systemVersion": "1.5.0",
+        "coreVersion": "13.346"
+      }
+    },
+    {
+      "_id": "cJaMfrifGSrgScY8",
+      "name": "Artesão de Ossos (Drigg)",
+      "type": "poder",
+      "img": "systems/tormenta20/icons/poderes/destino.webp",
+      "folder": "YwPdPjj2wihdmb1k",
+      "sort": 0,
+      "system": {
+        "description": {
+          "value": "<p><em>Poder de Raça (Drigg).</em></p><p>Você sabe empregar as técnicas de <strong>Artesanato de Ossos Drigg</strong> em qualquer item que consiga fabricar (<em>Veneno Ósseo</em>, <em>Bomba Óssea</em> e material especial <em>Osso Entalhado</em>).</p>",
+          "chat": "",
+          "unidentified": ""
+        },
+        "source": "Baú Secreto dos Monstros, p. 3",
+        "ativacao": {
+          "execucao": "",
+          "custo": 0,
+          "qtd": "",
+          "condicao": "",
+          "special": ""
+        },
+        "duracao": {
+          "value": 0,
+          "units": "",
+          "special": ""
+        },
+        "alcance": "",
+        "tipo": "racial",
+        "subtipo": "",
+        "rolls": []
+      },
+      "effects": [],
+      "flags": {
+        "bestiario-de-arton-t20": {
+          "slug": "poder-artesao-ossos"
+        }
+      },
+      "_stats": {
+        "systemId": "tormenta20",
+        "systemVersion": "1.5.0",
+        "coreVersion": "13.346"
+      }
+    },
+    {
+      "_id": "cxIxPjNPqglwIpx7",
+      "name": "Drigg",
+      "type": "raca",
+      "img": "modules/classes-extras-t20/tokens/bestiario/drigg-artesao.webp",
+      "folder": "vS60HUs3BNSbIpNt",
+      "sort": 0,
+      "system": {
+        "description": {
+          "value": "<p>Pequenos humanoides ribeirinhos mestres do artesanato de ossos e de venenos primitivos.</p><p><strong>Modificadores de Atributos:</strong> Destreza +2, Sabedoria +1, Força –1.</p><ul><li><strong>Arsenal Primitivo:</strong> A CD para resistir aos venenos usados por você aumenta em <strong>+2</strong> e você trata todas as armas primitivas (sem custo em T$, como bordão) ou de <em>osso entalhado</em> como <strong>ágeis</strong>.</li><li><strong>Faro:</strong> Olfato apurado; contra inimigos em alcance curto que não possa perceber, não fica desprevenido e camuflagem total causa apenas 20% de chance de falha.</li><li><strong>Ribeirinho Diminuto:</strong> Tamanho <strong>Pequeno</strong>, deslocamento <strong>6m</strong>, <strong>deslocamento de natação igual ao terrestre</strong> e não sofre redução por terreno difícil natural.</li></ul><p><strong>Longevidade:</strong> Normal · <strong>Devotos:</strong> Allihanna, Canastra*, Hyninn, Megalokk, Nerelim*, Oceano.</p>",
+          "chat": "",
+          "unidentified": ""
+        },
+        "source": "Bestiário de Arton — Baú Secreto dos Monstros, p. 2",
+        "atributos": {
+          "for": -1,
+          "des": 2,
+          "con": 0,
+          "int": 0,
+          "sab": 1,
+          "car": 0
+        },
+        "tamanho": "peq",
+        "deslocamento": 6
+      },
+      "effects": [
+        {
+          "name": "Drigg (Atributos)",
+          "icon": "modules/classes-extras-t20/tokens/bestiario/drigg-artesao.webp",
+          "origin": "",
+          "tint": "#ffffff",
+          "disabled": false,
+          "transfer": true,
+          "changes": [
+            {
+              "key": "system.atributos.des.racial",
+              "mode": 2,
+              "value": "2",
+              "priority": null
+            },
+            {
+              "key": "system.atributos.sab.racial",
+              "mode": 2,
+              "value": "1",
+              "priority": null
+            },
+            {
+              "key": "system.atributos.for.racial",
+              "mode": 2,
+              "value": "-1",
+              "priority": null
+            }
+          ],
+          "duration": {
+            "startTime": null,
+            "seconds": null,
+            "combat": null,
+            "rounds": null,
+            "turns": null,
+            "startRound": null,
+            "startTurn": null
+          },
+          "statuses": [],
+          "flags": {},
+          "_id": "O2DonbzM8CubDKyJ"
+        }
+      ],
+      "flags": {
+        "bestiario-de-arton-t20": {
+          "slug": "raca-drigg"
+        }
+      },
+      "_stats": {
+        "systemId": "tormenta20",
+        "systemVersion": "1.5.0",
+        "coreVersion": "13.346"
+      }
+    },
+    {
+      "_id": "dz9gBHFpsnpTemIR",
+      "name": "Elfo-do-Gelo",
+      "type": "raca",
+      "img": "modules/classes-extras-t20/tokens/bestiario/elfo-do-gelo-cacador.webp",
+      "folder": "vS60HUs3BNSbIpNt",
+      "sort": 0,
+      "system": {
+        "description": {
+          "value": "<p>Descendentes de elfos que migraram para as Montanhas Uivantes após a queda de Glórienn, abençoados pela proteção de Beluhga.</p><p><strong>Modificadores de Atributos:</strong> Sabedoria +2, Destreza +1, Constituição –1.</p><ul><li><strong>Graça de Beluhga:</strong> Seu deslocamento é <strong>12m</strong> (em vez de 9m) e não é reduzido por terreno difícil natural.</li><li><strong>Herança Gélida:</strong> Você recebe <strong>redução de frio 10</strong> e, quando causa dano, causa <strong>+1d4 pontos de dano de frio</strong>.</li><li><strong>Sentidos Glaciais:</strong> Você recebe <strong>visão na penumbra</strong> e <strong>+2 em Percepção e Sobrevivência</strong>.</li></ul><p><strong>Longevidade:</strong> x5 · <strong>Devotos:</strong> Allihanna, Beluhga*, Kallyadranoch, Marah, Megalokk.</p>",
+          "chat": "",
+          "unidentified": ""
+        },
+        "source": "Bestiário de Arton, p. 61",
+        "atributos": {
+          "for": 0,
+          "des": 1,
+          "con": -1,
+          "int": 0,
+          "sab": 2,
+          "car": 0
+        },
+        "tamanho": "med",
+        "deslocamento": 12
+      },
+      "effects": [
+        {
+          "name": "Elfo-do-Gelo (Atributos, RD Frio 10 & Perícias)",
+          "icon": "modules/classes-extras-t20/tokens/bestiario/elfo-do-gelo-cacador.webp",
+          "origin": "",
+          "tint": "#ffffff",
+          "disabled": false,
+          "transfer": true,
+          "changes": [
+            {
+              "key": "system.atributos.sab.racial",
+              "mode": 2,
+              "value": "2",
+              "priority": null
+            },
+            {
+              "key": "system.atributos.des.racial",
+              "mode": 2,
+              "value": "1",
+              "priority": null
+            },
+            {
+              "key": "system.atributos.con.racial",
+              "mode": 2,
+              "value": "-1",
+              "priority": null
+            },
+            {
+              "key": "system.tracos.resistencias.frio.base",
+              "mode": 2,
+              "value": "10",
+              "priority": null
+            },
+            {
+              "key": "system.pericias.perc.bonus",
+              "mode": 2,
+              "value": "2",
+              "priority": null
+            },
+            {
+              "key": "system.pericias.sobr.bonus",
+              "mode": 2,
+              "value": "2",
+              "priority": null
+            }
+          ],
+          "duration": {
+            "startTime": null,
+            "seconds": null,
+            "combat": null,
+            "rounds": null,
+            "turns": null,
+            "startRound": null,
+            "startTurn": null
+          },
+          "statuses": [],
+          "flags": {},
+          "_id": "P3hVvGIAcI0Gn6fX"
+        }
+      ],
+      "flags": {
+        "bestiario-de-arton-t20": {
+          "slug": "raca-elfo-do-gelo"
+        }
+      },
+      "_stats": {
+        "systemId": "tormenta20",
+        "systemVersion": "1.5.0",
+        "coreVersion": "13.346"
+      }
+    },
+    {
+      "_id": "ehgQVg5sK3iqCMYQ",
+      "name": "Alma da Fornalha (Salamandra)",
+      "type": "poder",
+      "img": "systems/tormenta20/icons/poderes/concedidos-deus-sol.webp",
+      "folder": "YwPdPjj2wihdmb1k",
+      "sort": 0,
+      "system": {
+        "description": {
+          "value": "<p><em>Poder de Raça (Salamandra) · Pré-requisito: 7º nível de personagem.</em></p><p>Sua redução de fogo se torna <strong>imunidade a fogo</strong> e, quando usa <em>Calor Natural</em>, você pode pagar +2 PM para aumentar o dano de fogo dos ataques para <strong>+2d6</strong>.</p>",
+          "chat": "",
+          "unidentified": ""
+        },
+        "source": "Bestiário de Arton, p. 151",
+        "ativacao": {
+          "execucao": "",
+          "custo": 0,
+          "qtd": "",
+          "condicao": "",
+          "special": ""
+        },
+        "duracao": {
+          "value": 0,
+          "units": "",
+          "special": ""
+        },
+        "alcance": "",
+        "tipo": "racial",
+        "subtipo": "",
+        "rolls": []
+      },
+      "effects": [
+        {
+          "name": "Alma da Fornalha (Imunidade a Fogo)",
+          "icon": "systems/tormenta20/icons/poderes/concedidos-deus-sol.webp",
+          "origin": "",
+          "tint": "#ffffff",
+          "disabled": false,
+          "transfer": true,
+          "changes": [
+            {
+              "key": "system.tracos.resistencias.fogo.imunidade",
+              "mode": 5,
+              "value": "true",
+              "priority": null
+            }
+          ],
+          "duration": {
+            "startTime": null,
+            "seconds": null,
+            "combat": null,
+            "rounds": null,
+            "turns": null,
+            "startRound": null,
+            "startTurn": null
+          },
+          "statuses": [],
+          "flags": {},
+          "_id": "QfMFMyQPX0VaOiEx"
+        }
+      ],
+      "flags": {
+        "bestiario-de-arton-t20": {
+          "slug": "poder-alma-fornalha"
+        }
+      },
+      "_stats": {
+        "systemId": "tormenta20",
+        "systemVersion": "1.5.0",
+        "coreVersion": "13.346"
+      }
+    },
+    {
+      "_id": "gW4dfUbKSyboP6Tq",
+      "name": "Controlar Licantropia (Poder de Destino)",
+      "type": "poder",
+      "img": "systems/tormenta20/icons/poderes/destino.webp",
+      "folder": "4144lgWftap80NvT",
+      "sort": 0,
+      "system": {
+        "description": {
+          "value": "<p><em>Poder de Destino · Pré-requisito: saber que contraiu licantropia.</em></p><p>Rola dois dados (usa o melhor) em testes de Vontade para impedir transformação. Pode gastar <strong>ação completa e 3 PM</strong> para assumir forma híbrida ou de animal mantendo controle (dura até reverter, ficar inconsciente ou morrer). Habilidades que afetam Forma Selvagem se aplicam.</p>",
+          "chat": "",
+          "unidentified": ""
+        },
+        "source": "Bestiário de Arton, p. 111",
+        "ativacao": {
+          "execucao": "full",
+          "custo": 3,
+          "qtd": "",
+          "condicao": "",
+          "special": ""
+        },
+        "duracao": {
+          "value": 0,
+          "units": "",
+          "special": ""
+        },
+        "alcance": "",
+        "tipo": "racial",
+        "subtipo": "",
+        "rolls": []
+      },
+      "effects": [],
+      "flags": {
+        "bestiario-de-arton-t20": {
+          "slug": "licantropia-controlar"
+        }
+      },
+      "_stats": {
+        "systemId": "tormenta20",
+        "systemVersion": "1.5.0",
+        "coreVersion": "13.346"
+      }
+    },
+    {
+      "_id": "js05diCAKEvqEFe5",
+      "name": "Chassi de Golem: Topiaria",
+      "type": "poder",
+      "img": "modules/classes-extras-t20/tokens/bestiario/gargula-de-topiaria-grande.webp",
+      "folder": "FOFCT8UiWKCw4Std",
+      "sort": 0,
+      "system": {
+        "description": {
+          "value": "<p><strong>Chassi de Golem (Ameaças de Arton):</strong> <strong>Destreza +2, Sabedoria +1, Inteligência –1</strong>. Recebe <em>Natureza Vegetal</em> e <strong>+2 em testes para agarrar e desarmar</strong>. Ação de movimento para posicionar-se como planta imóvel (+10 Enganação/Furtividade contra Percepção). Não pode escolher elemental (fogo) ou vapor como fonte de energia.</p>",
+          "chat": "",
+          "unidentified": ""
+        },
+        "source": "Baú Secreto dos Monstros, p. 4",
+        "ativacao": {
+          "execucao": "",
+          "custo": 0,
+          "qtd": "",
+          "condicao": "",
+          "special": ""
+        },
+        "duracao": {
+          "value": 0,
+          "units": "",
+          "special": ""
+        },
+        "alcance": "",
+        "tipo": "racial",
+        "subtipo": "",
+        "rolls": []
+      },
+      "effects": [
+        {
+          "name": "Chassi: Topiaria (Des +2, Sab +1, Int -1)",
+          "icon": "modules/classes-extras-t20/tokens/bestiario/gargula-de-topiaria-grande.webp",
+          "origin": "",
+          "tint": "#ffffff",
+          "disabled": false,
+          "transfer": true,
+          "changes": [
+            {
+              "key": "system.atributos.des.racial",
+              "mode": 2,
+              "value": "2",
+              "priority": null
+            },
+            {
+              "key": "system.atributos.sab.racial",
+              "mode": 2,
+              "value": "1",
+              "priority": null
+            },
+            {
+              "key": "system.atributos.int.racial",
+              "mode": 2,
+              "value": "-1",
+              "priority": null
+            }
+          ],
+          "duration": {
+            "startTime": null,
+            "seconds": null,
+            "combat": null,
+            "rounds": null,
+            "turns": null,
+            "startRound": null,
+            "startTurn": null
+          },
+          "statuses": [],
+          "flags": {},
+          "_id": "PX7vc4eCT9MCVIjJ"
+        }
+      ],
+      "flags": {
+        "bestiario-de-arton-t20": {
+          "slug": "chassi-golem-topiaria"
+        }
+      },
+      "_stats": {
+        "systemId": "tormenta20",
+        "systemVersion": "1.5.0",
+        "coreVersion": "13.346"
+      }
+    },
+    {
+      "_id": "mOUbSj43vUynmKyB",
+      "name": "Bênção Vampírica: Cura Acelerada",
+      "type": "poder",
+      "img": "systems/tormenta20/icons/poderes/concedidos-trevas.webp",
+      "folder": "fYVg1Fjyjq1pjwi5",
+      "sort": 0,
+      "system": {
+        "description": {
+          "value": "<p>No início de cada um dos seus turnos, você pode gastar <strong>1 PM</strong> para recuperar <strong>5 PV</strong>. A partir do 11º nível, a cura aumenta para <strong>10 PV</strong> por PM gasto.</p>",
+          "chat": "",
+          "unidentified": ""
+        },
+        "source": "Bestiário de Arton, p. 162",
+        "ativacao": {
+          "execucao": "free",
+          "custo": 1,
+          "qtd": "",
+          "condicao": "",
+          "special": ""
+        },
+        "duracao": {
+          "value": 0,
+          "units": "",
+          "special": ""
+        },
+        "alcance": "",
+        "tipo": "racial",
+        "subtipo": "",
+        "rolls": []
+      },
+      "effects": [],
+      "flags": {
+        "bestiario-de-arton-t20": {
+          "slug": "bencao-cura-acelerada"
+        }
+      },
+      "_stats": {
+        "systemId": "tormenta20",
+        "systemVersion": "1.5.0",
+        "coreVersion": "13.346"
+      }
+    },
+    {
+      "_id": "ng1NcgBlaxfMwLpI",
+      "name": "Cauda Preênsil (Nagah, Salamandra)",
+      "type": "poder",
+      "img": "systems/tormenta20/icons/poderes/combate.webp",
+      "folder": "YwPdPjj2wihdmb1k",
+      "sort": 0,
+      "system": {
+        "description": {
+          "value": "<p><em>Poder de Raça (Nagah, Salamandra).</em></p><p>Sua cauda funciona como um braço adicional (permite empunhar um objeto, sem ações extras). Se empunhar uma arma leve, ao atacar com a cauda pode substituir o ataque por um ataque com a arma empunhada.</p>",
+          "chat": "",
+          "unidentified": ""
+        },
+        "source": "Baú Secreto dos Monstros, p. 3",
+        "ativacao": {
+          "execucao": "",
+          "custo": 0,
+          "qtd": "",
+          "condicao": "",
+          "special": ""
+        },
+        "duracao": {
+          "value": 0,
+          "units": "",
+          "special": ""
+        },
+        "alcance": "",
+        "tipo": "racial",
+        "subtipo": "",
+        "rolls": []
+      },
+      "effects": [],
+      "flags": {
+        "bestiario-de-arton-t20": {
+          "slug": "poder-cauda-preensil"
+        }
+      },
+      "_stats": {
+        "systemId": "tormenta20",
+        "systemVersion": "1.5.0",
+        "coreVersion": "13.346"
+      }
+    },
+    {
+      "_id": "qzdpo6H0kfwkAHwz",
+      "name": "Bênção Vampírica: Garras",
+      "type": "poder",
+      "img": "systems/tormenta20/icons/poderes/combate.webp",
+      "folder": "fYVg1Fjyjq1pjwi5",
+      "sort": 0,
+      "system": {
+        "description": {
+          "value": "<p>Duas armas naturais de garras (<strong>1d6 cada, crítico x2, corte</strong>). 1/rodada ao usar agredir com uma arma, pode gastar 1 PM para ataque extra com uma garra livre (também funciona com Estilo de Duas Armas).</p>",
+          "chat": "",
+          "unidentified": ""
+        },
+        "source": "Bestiário de Arton, p. 162",
+        "ativacao": {
+          "execucao": "free",
+          "custo": 1,
+          "qtd": "",
+          "condicao": "",
+          "special": ""
+        },
+        "duracao": {
+          "value": 0,
+          "units": "",
+          "special": ""
+        },
+        "alcance": "",
+        "tipo": "racial",
+        "subtipo": "",
+        "rolls": []
+      },
+      "effects": [],
+      "flags": {
+        "bestiario-de-arton-t20": {
+          "slug": "bencao-garras"
+        }
+      },
+      "_stats": {
+        "systemId": "tormenta20",
+        "systemVersion": "1.5.0",
+        "coreVersion": "13.346"
+      }
+    },
+    {
+      "_id": "x8qYOGsw1aDbZA3E",
+      "name": "Licantropia: Habilidades de Lobisomem",
+      "type": "poder",
+      "img": "modules/classes-extras-t20/tokens/bestiario/lobisomem-barbaro.webp",
+      "folder": "4144lgWftap80NvT",
+      "sort": 0,
+      "system": {
+        "description": {
+          "value": "<ul><li><strong>Aversão a Mitral:</strong> Sofre +1 dano/dado de armas de mitral e perde 1d6 PV/rodada se empunhar ou vestir item de mitral.</li><li><strong>Empatia com Lobos:</strong> +5 em Adestramento com lobos e lobos-das-cavernas (pode usar para mudar atitude/persuasão).</li><li><strong>Maldição da Licantropia:</strong> Humanoide que sofra dano de sua mordida contrai licantropia (Fort CD Con evita).</li><li><strong>Sentidos Aguçados:</strong> Faro e visão na penumbra.</li><li><strong>Transformação Incontrolável:</strong> Durante transformação involuntária, fica sob controle do mestre (forma híbrida).</li></ul>",
+          "chat": "",
+          "unidentified": ""
+        },
+        "source": "Bestiário de Arton, p. 111",
+        "ativacao": {
+          "execucao": "",
+          "custo": 0,
+          "qtd": "",
+          "condicao": "",
+          "special": ""
+        },
+        "duracao": {
+          "value": 0,
+          "units": "",
+          "special": ""
+        },
+        "alcance": "",
+        "tipo": "racial",
+        "subtipo": "",
+        "rolls": []
+      },
+      "effects": [],
+      "flags": {
+        "bestiario-de-arton-t20": {
+          "slug": "licantropia-habilidades"
+        }
+      },
+      "_stats": {
+        "systemId": "tormenta20",
+        "systemVersion": "1.5.0",
+        "coreVersion": "13.346"
+      }
+    }
+  ]
+}
