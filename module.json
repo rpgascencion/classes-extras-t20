@@ -2,7 +2,7 @@
   "id": "classes-extras-t20",
   "title": "Classes e Extras (T20)",
   "description": "Classes, distinções, raças, origens, poderes, armas, itens mágicos, magias, parceiros, 262 ameaças (80 exclusivas das DBs #215–#233 + 182 do Bestiário de Arton v1.1 & Baú Secreto dos Monstros) e regras extras para Tormenta20 no Foundry VTT (v13 & v14), com Active Effects automatizados. Inclui 6 classes (Sentinela, Comandante, Cruzado, Capanga, Miragem, Místico), 7 distinções, 7 raças do Bestiário de Arton + 7 variantes de DB, 11 Bênçãos Vampíricas, 26 parceiros/familiares, 11 itens/magias do Bestiário (com Errata v1.1), 4 diários de regras (Chefes Finais, Licantropia, Engenhômatos, Baú Secreto), condições automáticas e ponte com t20-hayd-itens.",
-  "version": "0.17.0",
+  "version": "0.17.1",
   "authors": [
     {
       "name": "ASCUNCAO"
