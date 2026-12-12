@@ -85,7 +85,7 @@
     {
       "_id": "3kPNgBOdgEBm45AC",
       "name": "Manotauro",
-      "type": "raca",
+      "type": "race",
       "img": "modules/classes-extras-t20/tokens/bestiario/manotauro-selvagem.webp",
       "folder": "vS60HUs3BNSbIpNt",
       "sort": 0,
@@ -105,7 +105,22 @@
           "car": 0
         },
         "tamanho": "gra",
-        "deslocamento": 12
+        "deslocamento": 12,
+        "origin": "",
+        "tags": [
+          "Bestiário de Arton",
+          "Raça"
+        ],
+        "rolltags": [],
+        "automationtags": [],
+        "chatFlavor": "",
+        "chatGif": "",
+        "atributosDinamicos": {
+          "value": [],
+          "description": ""
+        },
+        "grants": [],
+        "skills": []
       },
       "effects": [
         {
@@ -255,7 +270,7 @@
     {
       "_id": "7o55ib9e8Zy5eXa1",
       "name": "Khelk’kar",
-      "type": "raca",
+      "type": "race",
       "img": "modules/classes-extras-t20/tokens/bestiario/khelk-kar-bruto.webp",
       "folder": "vS60HUs3BNSbIpNt",
       "sort": 0,
@@ -275,7 +290,22 @@
           "car": -2
         },
         "tamanho": "gra",
-        "deslocamento": 12
+        "deslocamento": 12,
+        "origin": "",
+        "tags": [
+          "Bestiário de Arton",
+          "Raça"
+        ],
+        "rolltags": [],
+        "automationtags": [],
+        "chatFlavor": "",
+        "chatGif": "",
+        "atributosDinamicos": {
+          "value": [],
+          "description": ""
+        },
+        "grants": [],
+        "skills": []
       },
       "effects": [
         {
@@ -376,7 +406,7 @@
     {
       "_id": "A4E2ZRbPTN3Dl0TQ",
       "name": "Lâmia",
-      "type": "raca",
+      "type": "race",
       "img": "modules/classes-extras-t20/tokens/bestiario/lamia.webp",
       "folder": "vS60HUs3BNSbIpNt",
       "sort": 0,
@@ -396,7 +426,22 @@
           "car": 2
         },
         "tamanho": "gra",
-        "deslocamento": 12
+        "deslocamento": 12,
+        "origin": "",
+        "tags": [
+          "Bestiário de Arton",
+          "Raça"
+        ],
+        "rolltags": [],
+        "automationtags": [],
+        "chatFlavor": "",
+        "chatGif": "",
+        "atributosDinamicos": {
+          "value": [],
+          "description": ""
+        },
+        "grants": [],
+        "skills": []
       },
       "effects": [
         {
@@ -509,7 +554,7 @@
     {
       "_id": "BaNMprZbmp5wFaD0",
       "name": "Vampiro",
-      "type": "raca",
+      "type": "race",
       "img": "modules/classes-extras-t20/tokens/bestiario/vampiro-fidalgo.webp",
       "folder": "vS60HUs3BNSbIpNt",
       "sort": 0,
@@ -529,7 +574,22 @@
           "car": 1
         },
         "tamanho": "med",
-        "deslocamento": 9
+        "deslocamento": 9,
+        "origin": "",
+        "tags": [
+          "Bestiário de Arton",
+          "Raça"
+        ],
+        "rolltags": [],
+        "automationtags": [],
+        "chatFlavor": "",
+        "chatGif": "",
+        "atributosDinamicos": {
+          "value": [],
+          "description": ""
+        },
+        "grants": [],
+        "skills": []
       },
       "effects": [
         {
@@ -1061,7 +1121,7 @@
     {
       "_id": "QdqchOuvFSB5nnHY",
       "name": "Salamandra",
-      "type": "raca",
+      "type": "race",
       "img": "modules/classes-extras-t20/tokens/bestiario/salamandra-guerreira.webp",
       "folder": "vS60HUs3BNSbIpNt",
       "sort": 0,
@@ -1081,7 +1141,22 @@
           "car": -1
         },
         "tamanho": "med",
-        "deslocamento": 9
+        "deslocamento": 9,
+        "origin": "",
+        "tags": [
+          "Bestiário de Arton",
+          "Raça"
+        ],
+        "rolltags": [],
+        "automationtags": [],
+        "chatFlavor": "",
+        "chatGif": "",
+        "atributosDinamicos": {
+          "value": [],
+          "description": ""
+        },
+        "grants": [],
+        "skills": []
       },
       "effects": [
         {
@@ -1424,7 +1499,7 @@
     {
       "_id": "cxIxPjNPqglwIpx7",
       "name": "Drigg",
-      "type": "raca",
+      "type": "race",
       "img": "modules/classes-extras-t20/tokens/bestiario/drigg-artesao.webp",
       "folder": "vS60HUs3BNSbIpNt",
       "sort": 0,
@@ -1444,7 +1519,22 @@
           "car": 0
         },
         "tamanho": "peq",
-        "deslocamento": 6
+        "deslocamento": 6,
+        "origin": "",
+        "tags": [
+          "Bestiário de Arton",
+          "Raça"
+        ],
+        "rolltags": [],
+        "automationtags": [],
+        "chatFlavor": "",
+        "chatGif": "",
+        "atributosDinamicos": {
+          "value": [],
+          "description": ""
+        },
+        "grants": [],
+        "skills": []
       },
       "effects": [
         {
@@ -1502,7 +1592,7 @@
     {
       "_id": "dz9gBHFpsnpTemIR",
       "name": "Elfo-do-Gelo",
-      "type": "raca",
+      "type": "race",
       "img": "modules/classes-extras-t20/tokens/bestiario/elfo-do-gelo-cacador.webp",
       "folder": "vS60HUs3BNSbIpNt",
       "sort": 0,
@@ -1522,7 +1612,22 @@
           "car": 0
         },
         "tamanho": "med",
-        "deslocamento": 12
+        "deslocamento": 12,
+        "origin": "",
+        "tags": [
+          "Bestiário de Arton",
+          "Raça"
+        ],
+        "rolltags": [],
+        "automationtags": [],
+        "chatFlavor": "",
+        "chatGif": "",
+        "atributosDinamicos": {
+          "value": [],
+          "description": ""
+        },
+        "grants": [],
+        "skills": []
       },
       "effects": [
         {
